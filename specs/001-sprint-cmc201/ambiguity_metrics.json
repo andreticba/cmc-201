@@ -1,0 +1,11 @@
+{
+  "schema_version": "1.0.0",
+  "spec_file": "specs/001-sprint-cmc201/spec.md",
+  "total_lines": 123,
+  "total_ambiguities": 0,
+  "resolved_ambiguities": 3,
+  "defect_density": 0.0,
+  "categories_breakdown": {},
+  "severity_breakdown": {},
+  "detected_ambiguities": []
+}

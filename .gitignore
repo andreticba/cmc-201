@@ -1,0 +1,15 @@
+.env
+.vitalia/
+.agents/*
+__pycache__/
+*.pyc
+.venv/
+frontend/node_modules/
+frontend/dist/
+.vitalia/config.yml
+.vitalia/memory/
+.vitalia/backups/
+.vitalia/install.log
+.vitalia/end_payload.json
+.vitalia/grounding_decisions_payload.json
+.vitalia/*.tmp

@@ -1,0 +1,52 @@
+{
+  "schema_version": "1.0.0",
+  "spec_file": "specs/001-sprint-cmc201/spec.md",
+  "ambiguities": [
+    {
+      "id": "AMB-001",
+      "category": "Incompleteness",
+      "topic": "Navegacao entre dias/sessoes e tratamento de erro no carregamento de seed_dia_XX.json",
+      "spec_lines": [
+        52,
+        87,
+        92
+      ],
+      "target_text": "FR-001: O frontend DEVE implementar a máquina de estados PRE_SESSAO -> BATERIA_ATIVA -> DEBRIEFING_E_RADAR para as Sessões 1 e 2.",
+      "domain": "architecture",
+      "impact": "high",
+      "uncertainty": "medium",
+      "status": "resolved",
+      "resolution": "Seletor de Dia (01-12) e Abas Sessao 1/2 via public/data/seed_dia_XX.json + importacao manual de JSON + estado de erro explicito na UI"
+    },
+    {
+      "id": "AMB-002",
+      "category": "Semantic",
+      "topic": "Formula deterministica do contador de linhas (6-8 micro-escrita vs 20-30 discursiva)",
+      "spec_lines": [
+        63,
+        90
+      ],
+      "target_text": "FR-004: Na Sessão 2 (DEBRIEFING_E_RADAR), o frontend DEVE exibir o radar_atualidades e uma caixa de texto com contador simulado de linhas (20 a 30 linhas, ~65-75 caracteres/linha).",
+      "domain": "general",
+      "impact": "medium",
+      "uncertainty": "medium",
+      "status": "resolved",
+      "resolution": "Formula 70 chars/linha por paragrafo (\\n) com modo configuravel em seed_dia_XX.json (micro_escrita 6-8 vs discursiva_completa 20-30)"
+    },
+    {
+      "id": "AMB-003",
+      "category": "Boundary",
+      "topic": "Origem dos arquivos do Lote 1 e configuracao de conexao PostgreSQL/Ollama (.env vs CLI)",
+      "spec_lines": [
+        94,
+        95
+      ],
+      "target_text": "FR-008 e FR-009: Ingestao na tabela conhecimento_cmc201 com PostgreSQL pgvector(768) e Ollama local (embeddinggemma).",
+      "domain": "architecture",
+      "impact": "high",
+      "uncertainty": "medium",
+      "status": "resolved",
+      "resolution": "Configuracao via .env (.env.example versionado) e ingestao a partir de data/fontes_legislacao/ (.pdf, .html, .md, .txt)"
+    }
+  ]
+}

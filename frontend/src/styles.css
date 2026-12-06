@@ -1,0 +1,46 @@
+/* styles.css | Vitalia Kit v0.0.1 | 06-12-2026 06:34(GMT-04:00) */
+:root {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  color: #0f172a;
+  background: #f8fafc;
+  line-height: 1.5;
+}
+body { margin: 0; }
+.container { max-width: 960px; margin: 0 auto; padding: 1.5rem; }
+.app-header { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 1rem; margin-bottom: 1.5rem; }
+.app-header h1 { margin: 0; font-size: 1.4rem; }
+.subtitle { margin: 0.25rem 0 0; color: #475569; font-size: 0.9rem; }
+.controls { display: flex; flex-wrap: wrap; align-items: center; gap: 0.75rem; }
+.tabs { display: flex; gap: 0.4rem; }
+.tab, .btn-secondary, .import-btn {
+  padding: 0.5rem 0.9rem; border: 1px solid #cbd5e1; border-radius: 6px; background: #fff; cursor: pointer; font-size: 0.85rem;
+}
+.tab.active { background: #1e293b; color: #fff; border-color: #1e293b; }
+.btn-primary {
+  padding: 0.65rem 1.2rem; border: none; border-radius: 6px; background: #2563eb; color: #fff; font-weight: 600; cursor: pointer;
+}
+.card { background: #fff; border: 1px solid #e2e8f0; border-radius: 10px; padding: 1.5rem; }
+.meta-row { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 0.75rem; }
+.badge { background: #dbeafe; color: #1e40af; padding: 0.2rem 0.6rem; border-radius: 999px; font-size: 0.8rem; font-weight: 600; }
+.badge.secondary { background: #e2e8f0; color: #334155; }
+.badge.info { background: #dcfce7; color: #166534; }
+.fontes-box { background: #f1f5f9; padding: 0.9rem; border-radius: 8px; margin: 1rem 0; font-size: 0.9rem; }
+.bateria-topbar { display: flex; justify-content: space-between; align-items: center; padding-bottom: 0.75rem; border-bottom: 1px solid #e2e8f0; font-weight: 600; }
+.timer.urgent { color: #dc2626; }
+.questao-navegacao { display: flex; flex-wrap: wrap; gap: 0.4rem; margin: 1rem 0; }
+.nav-pill { width: 2rem; height: 2rem; border-radius: 6px; border: 1px solid #cbd5e1; background: #fff; cursor: pointer; }
+.nav-pill.answered { background: #dbeafe; border-color: #60a5fa; }
+.nav-pill.active { background: #1e293b; color: #fff; }
+.alternativas-list { display: flex; flex-direction: column; gap: 0.6rem; margin: 1rem 0; }
+.alternativa-btn { text-align: left; padding: 0.75rem 1rem; border: 1px solid #cbd5e1; border-radius: 8px; background: #fff; cursor: pointer; }
+.alternativa-btn.selected { border-color: #2563eb; background: #eff6ff; }
+.actions-bar { display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: 1rem; }
+.error-banner { background: #fef2f2; color: #991b1b; border: 1px solid #fecaca; padding: 0.9rem; border-radius: 8px; margin-bottom: 1rem; }
+.radar-box, .discursiva-box { background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 8px; padding: 1rem; margin-top: 1rem; }
+.discursiva-box textarea { width: 100%; box-sizing: border-box; padding: 0.75rem; border: 1px solid #cbd5e1; border-radius: 6px; font-family: inherit; }
+.line-counter.ok { color: #15803d; font-weight: 600; }
+.line-counter.warn { color: #b45309; font-weight: 600; }
+.comentario-item { border-left: 4px solid #cbd5e1; padding: 0.75rem 1rem; margin-top: 0.75rem; background: #f8fafc; border-radius: 0 8px 8px 0; }
+.comentario-item.hit { border-left-color: #16a34a; }
+.comentario-item.miss { border-left-color: #dc2626; }
+

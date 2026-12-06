@@ -1,0 +1,187 @@
+{
+  "type": "object",
+  "required": [
+    "dia",
+    "ato",
+    "data_prevista",
+    "sessao_1",
+    "sessao_2"
+  ],
+  "properties": {
+    "dia": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 12
+    },
+    "ato": {
+      "type": "string",
+      "minLength": 1
+    },
+    "data_prevista": {
+      "type": "string",
+      "minLength": 1
+    },
+    "sessao_1": {
+      "type": "object",
+      "required": [
+        "titulo_narrativo",
+        "topicos_edital",
+        "texto_aquecimento_markdown",
+        "fontes_originais",
+        "tempo_limite_segundos",
+        "peso_unitario_edital",
+        "questoes"
+      ],
+      "properties": {
+        "titulo_narrativo": { "type": "string" },
+        "topicos_edital": {
+          "type": "array",
+          "items": { "type": "string" }
+        },
+        "texto_aquecimento_markdown": { "type": "string" },
+        "fontes_originais": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "required": ["titulo", "url"],
+            "properties": {
+              "titulo": { "type": "string", "minLength": 1 },
+              "url": { "type": "string", "minLength": 8 }
+            }
+          }
+        },
+        "tempo_limite_segundos": { "type": "integer", "minimum": 60 },
+        "peso_unitario_edital": { "type": "number" },
+        "questoes": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "required": [
+              "numero",
+              "topico",
+              "enunciado",
+              "alternativas",
+              "gabarito",
+              "comentario_tecnico",
+              "fundamentacao_legal",
+              "fonte_url"
+            ],
+            "properties": {
+              "numero": { "type": "integer" },
+              "topico": { "type": "string" },
+              "enunciado": { "type": "string" },
+              "alternativas": {
+                "type": "object",
+                "required": ["A", "B", "C", "D"],
+                "properties": {
+                  "A": { "type": "string" },
+                  "B": { "type": "string" },
+                  "C": { "type": "string" },
+                  "D": { "type": "string" }
+                }
+              },
+              "gabarito": { "type": "string", "enum": ["A", "B", "C", "D"] },
+              "comentario_tecnico": { "type": "string" },
+              "fundamentacao_legal": { "type": "string" },
+              "fonte_url": { "type": "string", "minLength": 8 }
+            }
+          }
+        }
+      }
+    },
+    "sessao_2": {
+      "type": "object",
+      "required": [
+        "titulo_narrativo",
+        "topicos_edital",
+        "texto_aquecimento_markdown",
+        "fontes_originais",
+        "tempo_limite_segundos",
+        "peso_unitario_edital",
+        "questoes",
+        "radar_atualidades",
+        "proposta_discursiva"
+      ],
+      "properties": {
+        "titulo_narrativo": { "type": "string" },
+        "topicos_edital": {
+          "type": "array",
+          "items": { "type": "string" }
+        },
+        "texto_aquecimento_markdown": { "type": "string" },
+        "fontes_originais": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "required": ["titulo", "url"],
+            "properties": {
+              "titulo": { "type": "string", "minLength": 1 },
+              "url": { "type": "string", "minLength": 8 }
+            }
+          }
+        },
+        "tempo_limite_segundos": { "type": "integer", "minimum": 60 },
+        "peso_unitario_edital": { "type": "number" },
+        "questoes": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "required": [
+              "numero",
+              "topico",
+              "enunciado",
+              "alternativas",
+              "gabarito",
+              "comentario_tecnico",
+              "fundamentacao_legal",
+              "fonte_url"
+            ],
+            "properties": {
+              "numero": { "type": "integer" },
+              "topico": { "type": "string" },
+              "enunciado": { "type": "string" },
+              "alternativas": {
+                "type": "object",
+                "required": ["A", "B", "C", "D"],
+                "properties": {
+                  "A": { "type": "string" },
+                  "B": { "type": "string" },
+                  "C": { "type": "string" },
+                  "D": { "type": "string" }
+                }
+              },
+              "gabarito": { "type": "string", "enum": ["A", "B", "C", "D"] },
+              "comentario_tecnico": { "type": "string" },
+              "fundamentacao_legal": { "type": "string" },
+              "fonte_url": { "type": "string", "minLength": 8 }
+            }
+          }
+        },
+        "radar_atualidades": {
+          "type": "object",
+          "required": ["gancho_noticia", "conexao_edital", "fonte_url"],
+          "properties": {
+            "gancho_noticia": { "type": "string" },
+            "conexao_edital": { "type": "string" },
+            "fonte_url": { "type": "string", "minLength": 8 }
+          }
+        },
+        "proposta_discursiva": {
+          "type": "object",
+          "required": ["modo", "min_linhas", "max_linhas", "enunciado"],
+          "properties": {
+            "modo": { "type": "string", "enum": ["micro_escrita", "discursiva_completa"] },
+            "min_linhas": { "type": "integer" },
+            "max_linhas": { "type": "integer" },
+            "enunciado": { "type": "string" }
+          }
+        }
+      }
+    }
+  }
+}
+

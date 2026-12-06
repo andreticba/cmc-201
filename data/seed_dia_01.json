@@ -1,0 +1,290 @@
+{
+  "dia": 1,
+  "ato": "ATO I: A Casa e o Servidor",
+  "data_prevista": "2026-12-07",
+  "sessao_1": {
+    "titulo_narrativo": "O Mapa Institucional do Técnico Legislativo",
+    "topicos_edital": [
+      "T01_ESTADO_GOVERNO_ADM_PUBLICA",
+      "T02_PRINCIPIOS_ADM_DIRETA_INDIRETA_AGENTES"
+    ],
+    "texto_aquecimento_markdown": "### O Mapa Institucional do Técnico Legislativo\n\nImagine o seu primeiro dia de posse na **Câmara Municipal de Cuiabá**, após a nomeação para o cargo efetivo de **Técnico Legislativo** (regido pela Lei Complementar nº 93/2003 e integrante do Plano de Cargos da LC nº 235/2011). Antes de protocolar qualquer documento ou dar suporte a uma Comissão Permanente, você precisa situar onde está pisando dentro da engrenagem estatal.\n\n1. **Estado, Governo e Administração Pública:** O Estado é a pessoa jurídica de direito público dotada de soberania e formada por três elementos indissociáveis: **povo, território e governo soberano**. Enquanto o **Governo** representa a cúpula diretiva, transitória e política, a **Administração Pública** é o aparato técnico, permanente e neutro que executa essas decisões. Em sentido **subjetivo (formal ou orgânico)**, é o conjunto de órgãos, entidades e agentes; em sentido **objetivo (material ou funcional)**, é a própria atividade administrativa desempenhada (fomento, polícia administrativa, serviço público e intervenção).\n\n2. **Desconcentração vs. Descentralização:** A Câmara Municipal de Cuiabá **não possui personalidade jurídica própria** — quem tem personalidade jurídica de direito público interno é o **Município de Cuiabá** (ente federativo da Administração Direta). A Câmara é um órgão público independente, criado por **desconcentração** (distribuição interna de competências dentro da mesma pessoa jurídica). Já quando o Estado cria pessoas jurídicas distintas por lei (Autarquias, Fundações Públicas, Empresas Públicas e Sociedades de Economia Mista), ocorre a **descentralização**, formando a Administração Indireta, ligada à Direta apenas por **vinculação** (controle finalístico ou tutela), jamais por subordinação hierárquica.\n\n3. **Princípios Constitucionais (Art. 37, caput, CF/88 — LIMPE):** **Legalidade** (só se faz o que a lei autoriza ou determina), **Impessoalidade** (vedação à promoção pessoal — art. 37, § 1º — e tratamento isonômico), **Moralidade** (ética, probidade e boa-fé), **Publicidade** (transparência como regra) e **Eficiência** (economicidade e rendimento funcional), além dos princípios implícitos da **supremacia** e **indisponibilidade do interesse público**.\n\n4. **Agentes Públicos:** Na Câmara convivem **agentes políticos** (Vereadores), **servidores públicos estatutários** em cargo público efetivo (criado por lei, denominação própria, vencimento pelos cofres públicos), ocupantes de **cargos em comissão** (livre nomeação e exoneração, apenas para direção, chefia e assessoramento) e **funções de confiança** (exclusivas de servidores efetivos). Vínculos pela CLT constituem **emprego público**.",
+    "fontes_originais": [
+      {
+        "titulo": "Constituição Federal de 1988 (Arts. 37 a 41)",
+        "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm"
+      },
+      {
+        "titulo": "Decreto-Lei nº 200/1967 (Organização Administrativa)",
+        "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del0200.htm"
+      },
+      {
+        "titulo": "Lei Orgânica do Município de Cuiabá",
+        "url": "https://legislativo.camaracuiaba.mt.gov.br/Arquivo/Documents/legislacao/html_impressao/O11990.html"
+      }
+    ],
+    "tempo_limite_segundos": 1200,
+    "peso_unitario_edital": 1.75,
+    "questoes": [
+      {
+        "numero": 1,
+        "topico": "T01_ESTADO_GOVERNO_ADM_PUBLICA",
+        "enunciado": "Durante uma capacitação para novos servidores da Câmara Municipal de Cuiabá, o instrutor explicou que o Estado brasileiro é constituído por elementos essenciais sem os quais não se caracteriza como tal. Assinale a alternativa que apresenta corretamente os três elementos constitutivos do Estado:",
+        "alternativas": {
+          "A": "Governo, Administração Direta e Administração Indireta.",
+          "B": "Povo, território e governo soberano.",
+          "C": "Poder Legislativo, Poder Executivo e Poder Judiciário.",
+          "D": "Legalidade, impessoalidade e moralidade administrativa."
+        },
+        "gabarito": "B",
+        "comentario_tecnico": "Os três elementos clássicos constitutivos do Estado são povo (componente humano), território (base física) e governo soberano (poder político supremo interno e independente externamente).",
+        "fundamentacao_legal": "Teoria Geral do Estado e Constituição Federal de 1988 (arts. 1º e 2º).",
+        "fonte_url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm"
+      },
+      {
+        "numero": 2,
+        "topico": "T01_ESTADO_GOVERNO_ADM_PUBLICA",
+        "enunciado": "No estudo do Direito Administrativo, a expressão \"Administração Pública\" pode ser analisada sob dois critérios principais. Quando o analista se refere ao conjunto de órgãos, entidades e agentes públicos encarregados de exercer a função administrativa, ele utiliza o sentido:",
+        "alternativas": {
+          "A": "objetivo ou material.",
+          "B": "funcional ou finalístico.",
+          "C": "subjetivo, formal ou orgânico.",
+          "D": "difuso ou descentralizado."
+        },
+        "gabarito": "C",
+        "comentario_tecnico": "Sentido subjetivo/formal/orgânico = quem faz (órgãos, entidades e agentes). Sentido objetivo/material/funcional = o que é feito (a atividade administrativa).",
+        "fundamentacao_legal": "Decreto-Lei nº 200/1967 (organização formal da Administração Federal).",
+        "fonte_url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del0200.htm"
+      },
+      {
+        "numero": 3,
+        "topico": "T02_PRINCIPIOS_ADM_DIRETA_INDIRETA_AGENTES",
+        "enunciado": "A Câmara Municipal de Cuiabá integra a estrutura do Município de Cuiabá, não possuindo personalidade jurídica própria, embora detenha autonomia funcional e administrativa para exercer suas atribuições legislativas e fiscalizadoras. A criação de órgãos públicos dentro de uma mesma pessoa jurídica de direito público denomina-se:",
+        "alternativas": {
+          "A": "descentralização administrativa por outorga.",
+          "B": "desconcentração administrativa.",
+          "C": "delegação por colaboração.",
+          "D": "tutela administrativa ou controle finalístico."
+        },
+        "gabarito": "B",
+        "comentario_tecnico": "Desconcentração é a distribuição interna de competências dentro da mesma pessoa jurídica, criando órgãos públicos (como a Câmara dentro do Município). Descentralização cria ou transfere para outra pessoa jurídica.",
+        "fundamentacao_legal": "Lei Orgânica do Município de Cuiabá (organização dos Poderes) e DL nº 200/1967.",
+        "fonte_url": "https://legislativo.camaracuiaba.mt.gov.br/Arquivo/Documents/legislacao/html_impressao/O11990.html"
+      },
+      {
+        "numero": 4,
+        "topico": "T02_PRINCIPIOS_ADM_DIRETA_INDIRETA_AGENTES",
+        "enunciado": "Determinado Município decidiu criar, mediante autorização em lei específica, uma entidade dotada de personalidade jurídica de direito privado, com capital inteiramente público, destinada à prestação de serviços públicos de tecnologia da informação. Essa nova entidade integra a Administração Indireta e classifica-se como:",
+        "alternativas": {
+          "A": "autarquia.",
+          "B": "fundação pública de direito público.",
+          "C": "empresa pública.",
+          "D": "sociedade de economia mista."
+        },
+        "gabarito": "C",
+        "comentario_tecnico": "Personalidade jurídica de direito privado + capital 100% público = Empresa Pública. Se o capital fosse misto (público e privado, sob forma de S.A.), seria Sociedade de Economia Mista.",
+        "fundamentacao_legal": "Decreto-Lei nº 200/1967, art. 5º, II, e CF/88, art. 37, XIX.",
+        "fonte_url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del0200.htm"
+      },
+      {
+        "numero": 5,
+        "topico": "T02_PRINCIPIOS_ADM_DIRETA_INDIRETA_AGENTES",
+        "enunciado": "Entre a Administração Direta e as entidades da Administração Indireta (como uma autarquia municipal), não existe relação de subordinação hierárquica, mas sim um controle finalístico exercido pelo ente criador para verificar o cumprimento dos objetivos institucionais. Esse vínculo jurídico denomina-se:",
+        "alternativas": {
+          "A": "hierarquia plena.",
+          "B": "avocação de competência.",
+          "C": "vinculação administrativa.",
+          "D": "desconcentração orgânica."
+        },
+        "gabarito": "C",
+        "comentario_tecnico": "Entre Administração Direta e Indireta há vinculação (controle finalístico ou tutela administrativa), e não subordinação hierárquica.",
+        "fundamentacao_legal": "Decreto-Lei nº 200/1967, arts. 19 e 26 (supervisão ministerial/vinculação).",
+        "fonte_url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del0200.htm"
+      },
+      {
+        "numero": 6,
+        "topico": "T02_PRINCIPIOS_ADM_DIRETA_INDIRETA_AGENTES",
+        "enunciado": "Um Técnico Legislativo da Câmara Municipal, ao elaborar o boletim informativo oficial de uma sessão solene, inseriu fotografias e elogios pessoais exaltando a figura de determinado parlamentar como \"o único responsável pelas obras do bairro\", utilizando recursos públicos na divulgação. Tal conduta viola frontalmente o princípio constitucional da:",
+        "alternativas": {
+          "A": "eficiência.",
+          "B": "impessoalidade.",
+          "C": "autotutela.",
+          "D": "razoabilidade."
+        },
+        "gabarito": "B",
+        "comentario_tecnico": "O art. 37, § 1º, da CF/88 proíbe nomes, símbolos ou imagens que caracterizem promoção pessoal de autoridades ou servidores públicos na publicidade oficial, corolário do princípio da impessoalidade.",
+        "fundamentacao_legal": "Constituição Federal de 1988, art. 37, caput e § 1º.",
+        "fonte_url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm"
+      },
+      {
+        "numero": 7,
+        "topico": "T02_PRINCIPIOS_ADM_DIRETA_INDIRETA_AGENTES",
+        "enunciado": "No âmbito da Administração Pública, o princípio da legalidade possui acepção distinta daquela aplicada aos particulares nas relações privadas. Sobre esse princípio, é correto afirmar que o agente público:",
+        "alternativas": {
+          "A": "pode fazer tudo aquilo que a lei não proíbe expressamente.",
+          "B": "atua apenas quando autorizado ou determinado pela lei.",
+          "C": "pode afastar a aplicação da lei municipal sempre que julgar conveniente ao interesse local.",
+          "D": "está sujeito exclusivamente às normas internas do Regimento Interno, dispensando observância à lei formal."
+        },
+        "gabarito": "B",
+        "comentario_tecnico": "Na Administração Pública, a legalidade é estrita (subordinação à lei): o administrador só pode agir quando a lei autoriza ou determina.",
+        "fundamentacao_legal": "Constituição Federal de 1988, art. 37, caput (vs. art. 5º, II, para particulares).",
+        "fonte_url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm"
+      },
+      {
+        "numero": 8,
+        "topico": "T02_PRINCIPIOS_ADM_DIRETA_INDIRETA_AGENTES",
+        "enunciado": "Acerca das regras constitucionais aplicáveis aos cargos, empregos e funções públicas (art. 37 da Constituição Federal), assinale a afirmativa correta:",
+        "alternativas": {
+          "A": "As funções de confiança podem ser exercidas por pessoas sem vínculo efetivo com a Administração Pública, desde que possuam nível superior.",
+          "B": "Os cargos em comissão destinam-se apenas às atribuições de direção, chefia e assessoramento, sendo de livre nomeação e exoneração.",
+          "C": "A investidura em cargo em comissão depende de aprovação prévia em concurso público de provas ou de provas e títulos.",
+          "D": "O prazo de validade do concurso público será de até três anos, prorrogável uma vez, por igual período."
+        },
+        "gabarito": "B",
+        "comentario_tecnico": "Exata redação do art. 37, V, da CF/88. Pegadinhas: funções de confiança são exclusivas de servidores efetivos; cargos em comissão são de livre nomeação e exoneração; validade de concurso é de até 2 anos, prorrogável uma vez por igual período.",
+        "fundamentacao_legal": "Constituição Federal de 1988, art. 37, incisos II, III e V.",
+        "fonte_url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm"
+      },
+      {
+        "numero": 9,
+        "topico": "T02_PRINCIPIOS_ADM_DIRETA_INDIRETA_AGENTES",
+        "enunciado": "Os Vereadores da Câmara Municipal de Cuiabá, investidos mediante eleição popular para o exercício de mandato eletivo e detentores de competências constitucionalmente traçadas, enquadram-se na categoria de agentes públicos denominada:",
+        "alternativas": {
+          "A": "servidores estatutários.",
+          "B": "empregados públicos.",
+          "C": "particulares em colaboração com o Poder Público.",
+          "D": "agentes políticos."
+        },
+        "gabarito": "D",
+        "comentario_tecnico": "Detentores de mandatos eletivos (Prefeito, Vereadores, Governadores, Parlamentares) e chefes do Executivo são agentes políticos.",
+        "fundamentacao_legal": "Constituição Federal de 1988, art. 29, e Lei Orgânica de Cuiabá.",
+        "fonte_url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm"
+      },
+      {
+        "numero": 10,
+        "topico": "T02_PRINCIPIOS_ADM_DIRETA_INDIRETA_AGENTES",
+        "enunciado": "Um servidor aprovado em concurso público para o cargo efetivo de Técnico Legislativo da Câmara Municipal de Cuiabá submete-se ao regime jurídico estatutário. Diferentemente do emprego público, o cargo público efetivo caracteriza-se por:",
+        "alternativas": {
+          "A": "ser regido pela Consolidação das Leis do Trabalho (CLT) e possuir contrato bilateral.",
+          "B": "ser criado por lei, com denominação própria, número certo e vencimento pago pelos cofres públicos.",
+          "C": "permitir a demissão imotivada a qualquer tempo pela Mesa Diretora, sem processo administrativo.",
+          "D": "ser ocupado exclusivamente por meio de transferência entre órgãos da Administração Indireta."
+        },
+        "gabarito": "B",
+        "comentario_tecnico": "Definição clássica de cargo público, sujeito ao regime estatutário (definido por lei, e não por contrato trabalhista CLT).",
+        "fundamentacao_legal": "Lei Complementar nº 93/2003 (Estatuto dos Servidores de Cuiabá) e CF/88, art. 37.",
+        "fonte_url": "https://leismunicipais.com.br/estatuto-do-servidor-funcionario-publico-cuiaba-mt"
+      }
+    ]
+  },
+  "sessao_2": {
+    "titulo_narrativo": "Do Concurso à Estabilidade em Cuiabá (LC nº 93/2003)",
+    "topicos_edital": [
+      "LC_93_2003_PROVIMENTO_POSSE_EXERCICIO",
+      "EDITAL_ITENS_16_5_A_16_8"
+    ],
+    "texto_aquecimento_markdown": "### Do Concurso à Estabilidade em Cuiabá (LC nº 93/2003)\n\nAo ser aprovado neste concurso, sua relação funcional com o Município de Cuiabá passará a ser regida pela **Lei Complementar nº 93, de 23 de junho de 2003** (Estatuto dos Servidores Públicos da Administração Pública Direta, Autárquica e Fundacional do Município de Cuiabá). A banca Selecon costuma cobrar a literalidade dos prazos e das formas de provimento dessa lei.\n\n1. **Requisitos Básicos (art. 13):** Nacionalidade brasileira (ou português equiparado), gozo dos direitos políticos, quitação militar e eleitoral, escolaridade exigida, idade mínima de **18 anos**, aptidão física e mental comprovada por junta médica oficial e quitação com o fisco municipal.\n\n2. **Investidura e Provimento:** A investidura ocorre com a **posse** (art. 14), antecedida pela **nomeação** (única forma de provimento originário; promoção, readaptação, reversão, aproveitamento, reintegração e recondução são formas derivadas).\n\n3. **Três Prazos Fatais da LC nº 93/2003:**\n   - **Posse (art. 24):** **30 dias** contados da publicação do ato de provimento, prorrogável uma vez por igual período, a critério da Administração, mediante requerimento. Se não tomar posse no prazo, o ato de nomeação é **tornado sem efeito**.\n   - **Exercício (art. 26):** Efetivo desempenho das atribuições do cargo. Prazo de **5 dias** contados da posse, prorrogável por igual período. Se tomar posse e não entrar em exercício no prazo, o servidor será **exonerado**.\n   - **Estágio Probatório (art. 28):** Período de **3 anos (36 meses)** contados da entrada em exercício (avaliando assiduidade, disciplina, iniciativa, produtividade e responsabilidade).\n\n4. **Exoneração vs. Demissão:** A **exoneração** não tem caráter punitivo (a pedido ou de ofício, como na inabilitação em estágio probatório ou não entrada em exercício). A **demissão** é penalidade disciplinar aplicada após PAD.",
+    "fontes_originais": [
+      {
+        "titulo": "Lei Complementar nº 93/2003 (Estatuto dos Servidores de Cuiabá)",
+        "url": "https://leismunicipais.com.br/estatuto-do-servidor-funcionario-publico-cuiaba-mt"
+      },
+      {
+        "titulo": "Edital nº 001/2026-CMC (Itens 16.5 a 16.8)",
+        "url": "https://selecon-mt.selecao.net.br/informacoes/102/"
+      }
+    ],
+    "tempo_limite_segundos": 600,
+    "peso_unitario_edital": 1.0,
+    "questoes": [
+      {
+        "numero": 11,
+        "topico": "LC_93_2003_PROVIMENTO_POSSE_EXERCICIO",
+        "enunciado": "De acordo com a Lei Complementar nº 93/2003 (Estatuto dos Servidores Públicos do Município de Cuiabá), a investidura em cargo público ocorrerá com a:",
+        "alternativas": {
+          "A": "nomeação publicada no meio oficial.",
+          "B": "aprovação na inspeção médica oficial.",
+          "C": "posse.",
+          "D": "entrada em efetivo exercício."
+        },
+        "gabarito": "C",
+        "comentario_tecnico": "A investidura ocorre com a posse (art. 14 da LC nº 93/2003). A nomeação é o provimento originário que antecede a posse.",
+        "fundamentacao_legal": "LC nº 93/2003, art. 14.",
+        "fonte_url": "https://leismunicipais.com.br/estatuto-do-servidor-funcionario-publico-cuiaba-mt"
+      },
+      {
+        "numero": 12,
+        "topico": "LC_93_2003_PROVIMENTO_POSSE_EXERCICIO",
+        "enunciado": "João foi nomeado para o cargo efetivo de Técnico Legislativo da Câmara Municipal de Cuiabá e tomou posse regularmente no dia 10 de março. Conforme dispõe o art. 26 da Lei Complementar nº 93/2003 e o item 16.7 do Edital, o prazo para João entrar em exercício, contados da posse, é de:",
+        "alternativas": {
+          "A": "5 (cinco) dias, prorrogável por igual período, sob pena de exoneração.",
+          "B": "10 (dez) dias, improrrogáveis, sob pena de demissão.",
+          "C": "15 (quinze) dias, prorrogável por igual período, tornando-se sem efeito a nomeação.",
+          "D": "30 (trinta) dias, prorrogável uma vez por igual período, sob pena de exoneração."
+        },
+        "gabarito": "A",
+        "comentario_tecnico": "Prazo de posse = 30 dias (+30 prorrogáveis; consequência = ato tornado sem efeito). Prazo de exercício = 5 dias (+5 prorrogáveis; consequência = exoneração).",
+        "fundamentacao_legal": "LC nº 93/2003, art. 26, e Edital nº 001/2026-CMC, item 16.7.",
+        "fonte_url": "https://leismunicipais.com.br/estatuto-do-servidor-funcionario-publico-cuiaba-mt"
+      },
+      {
+        "numero": 13,
+        "topico": "LC_93_2003_PROVIMENTO_POSSE_EXERCICIO",
+        "enunciado": "Segundo a Lei Complementar nº 93/2003, o ato administrativo pelo qual o servidor já estável retorna ao cargo anteriormente ocupado, em decorrência de inabilitação em estágio probatório relativo a outro cargo ou de reintegração do anterior ocupante, denomina-se:",
+        "alternativas": {
+          "A": "reversão.",
+          "B": "aproveitamento.",
+          "C": "readaptação.",
+          "D": "recondução."
+        },
+        "gabarito": "D",
+        "comentario_tecnico": "Recondução = retorno do servidor estável ao cargo anterior. Reversão = aposentado; Readaptação = limitação física/mental; Aproveitamento = disponibilidade.",
+        "fundamentacao_legal": "LC nº 93/2003 (formas de provimento derivado — recondução).",
+        "fonte_url": "https://leismunicipais.com.br/estatuto-do-servidor-funcionario-publico-cuiaba-mt"
+      },
+      {
+        "numero": 14,
+        "topico": "LC_93_2003_PROVIMENTO_POSSE_EXERCICIO",
+        "enunciado": "Sobre o prazo para a posse e as consequências de sua inobservância, nos termos do art. 24 da Lei Complementar nº 93/2003, assinale a alternativa correta:",
+        "alternativas": {
+          "A": "A posse dar-se-á no prazo de 15 dias contados da publicação do ato de provimento, sem possibilidade de prorrogação.",
+          "B": "A posse dar-se-á no prazo de 30 dias contados da publicação do ato de provimento, prorrogável uma vez por igual período, a critério da Administração, mediante requerimento; se não ocorrer no prazo, o ato de provimento será tornado sem efeito.",
+          "C": "Caso o candidato nomeado não tome posse no prazo legal, será aplicada a penalidade de demissão por abandono de cargo.",
+          "D": "A posse poderá ser realizada por procuração específica em qualquer hipótese, dispensando-se a declaração de bens e valores."
+        },
+        "gabarito": "B",
+        "comentario_tecnico": "Literalidade do art. 24, § 2º, da LC nº 93/2003 e do item 16.5 do Edital nº 001/2026-CMC.",
+        "fundamentacao_legal": "LC nº 93/2003, art. 24, § 2º, e Edital nº 001/2026-CMC, item 16.5.",
+        "fonte_url": "https://selecon-mt.selecao.net.br/informacoes/102/"
+      },
+      {
+        "numero": 15,
+        "topico": "LC_93_2003_PROVIMENTO_POSSE_EXERCICIO",
+        "enunciado": "Ao entrar em exercício, o servidor nomeado para o cargo de provimento efetivo de Técnico Legislativo da Câmara Municipal de Cuiabá ficará sujeito a estágio probatório, durante o qual sua aptidão e capacidade serão objeto de avaliação. Nos termos do art. 28 da Lei Complementar nº 93/2003, o período do estágio probatório é de:",
+        "alternativas": {
+          "A": "2 (dois) anos.",
+          "B": "3 (três) anos.",
+          "C": "4 (quatro) anos.",
+          "D": "5 (cinco) anos."
+        },
+        "gabarito": "B",
+        "comentario_tecnico": "3 (três) anos, em consonância com o art. 41 da Constituição Federal e o art. 28 da LC nº 93/2003.",
+        "fundamentacao_legal": "LC nº 93/2003, art. 28, e CF/88, art. 41.",
+        "fonte_url": "https://leismunicipais.com.br/estatuto-do-servidor-funcionario-publico-cuiaba-mt"
+      }
+    ],
+    "radar_atualidades": {
+      "gancho_noticia": "A abertura do concurso da Câmara Municipal de Cuiabá decorre da Lei Complementar nº 609, de 3 de julho de 2026, que alterou o Plano de Cargos, Carreiras e Vencimentos (LC nº 235/2011), criando cargos especializados (TI, Sonorização, Cerimonial) e ampliando o Controle Interno.",
+      "conexao_edital": "Modernização administrativa e profissionalização do Poder Legislativo municipal mediante concurso público (art. 37, II, da CF/88), reduzindo a dependência de cargos comissionados em atividades técnicas permanentes.",
+      "fonte_url": "https://legislativo.camaracuiaba.mt.gov.br/"
+    },
+    "proposta_discursiva": {
+      "modo": "micro_escrita",
+      "min_linhas": 6,
+      "max_linhas": 8,
+      "enunciado": "Escreva um parágrafo (6 a 8 linhas) explicando por que a exigência de concurso público (art. 37, II, da CF/88) e a vedação à promoção pessoal na publicidade oficial (art. 37, § 1º) concretizam o princípio da impessoalidade na Câmara Municipal."
+    }
+  }
+}
+

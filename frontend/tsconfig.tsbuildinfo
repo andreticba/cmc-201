@@ -1,0 +1,1 @@
+{"root":["./src/App.tsx","./src/main.tsx","./src/components/BateriaAtiva.tsx","./src/components/DebriefingRadar.tsx","./src/components/PreSessao.tsx","./src/types/sprint.ts","./src/utils/scoring.ts","./src/utils/seedValidator.ts","./tests/App.test.tsx","./tests/DebriefingRadar.test.tsx","./tests/scoring.test.ts","./tests/setup.ts"],"version":"5.9.3"}

@@ -1,0 +1,41 @@
+{
+  "type": "object",
+  "required": [
+    "dia",
+    "sessao",
+    "finalizado_em",
+    "tempo_gasto_segundos",
+    "acertos",
+    "total_questoes",
+    "peso_unitario_edital",
+    "pontuacao_ponderada",
+    "respostas"
+  ],
+  "properties": {
+    "dia": { "type": "integer", "minimum": 1, "maximum": 12 },
+    "sessao": { "type": "integer", "enum": [1, 2] },
+    "finalizado_em": { "type": "string" },
+    "tempo_gasto_segundos": { "type": "integer", "minimum": 0 },
+    "acertos": { "type": "integer", "minimum": 0 },
+    "total_questoes": { "type": "integer", "minimum": 1 },
+    "peso_unitario_edital": { "type": "number" },
+    "pontuacao_ponderada": { "type": "number" },
+    "respostas": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["numero", "topico", "marcada", "gabarito", "correta"],
+        "properties": {
+          "numero": { "type": "integer" },
+          "topico": { "type": "string" },
+          "marcada": { "type": "string" },
+          "gabarito": { "type": "string", "enum": ["A", "B", "C", "D"] },
+          "correta": { "type": "boolean" }
+        }
+      }
+    },
+    "texto_discursiva": { "type": "string" },
+    "linhas_estimadas": { "type": "integer", "minimum": 0 }
+  }
+}
+
