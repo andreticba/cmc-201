@@ -4,6 +4,9 @@
 __pycache__/
 *.pyc
 .venv/
+logs/
+data/fontes_legislacao/raw/
+data/fontes_legislacao/normalized/
 frontend/node_modules/
 frontend/dist/
 .vitalia/config.yml

@@ -1,5 +1,5 @@
-<!-- README.md | Vitalia Kit v0.0.1 | 06-12-2026 10:43(GMT-04:00) -->
-**README.md | Vitalia Kit v0.0.1 | 06-12-2026 10:43(GMT-04:00)**
+<!-- README.md | Vitalia Kit v0.0.1 | 08-12-2026 09:08(GMT-04:00) -->
+**README.md | Vitalia Kit v0.0.1 | 08-12-2026 09:08(GMT-04:00)**
 
 # Sprint CMC-201 — Técnico Legislativo (Câmara Municipal de Cuiabá)
 
@@ -40,11 +40,14 @@ Transformar o estudo de legislação seca, Direito Administrativo/Constitucional
   - Vetores de `768` dimensões (`VECTOR(768)`) com índice `HNSW` (`vector_cosine_ops`).
   - Busca textual em português (`TSVECTOR` gerado automaticamente) com índice `GIN`.
   - Deduplicação idempotente via `content_hash CHAR(64) UNIQUE` (SHA-256).
-  - Rastreabilidade obrigatória via `source_url TEXT NOT NULL`, `embedding_model`, `ativo` e `metadata JSONB`.
-- **Scripts Python comentados para desenvolvedores juniores (`--help` ilustrado):**
+  - Rastreabilidade obrigatória via `source_url TEXT NOT NULL`, `referencia_artigo`, `pagina_inicio`, `pagina_fim` (preenchidos para PDF; `NULL` para HTML), `embedding_model`, `ativo` e `metadata JSONB`.
+- **Pipeline Unificado, CLI & API Local (`scripts/`):**
   - `scripts/validate_seed_json.py`: Valida `seed_dia_XX.json` (4 alternativas, bloqueio da Retificação nº 01/2026 e URLs `http(s)://` obrigatórias).
-  - `scripts/ingest_legislacao.py`: Lê `.pdf`, `.html`, `.md` ou `.txt` de `data/fontes_legislacao/`, gera embeddings `768d` no Ollama (`/api/embed`) e faz upsert idempotente no PostgreSQL.
-  - `scripts/rag_query_768.py`: Executa busca híbrida (**HNSW + FTS via Reciprocal Rank Fusion — RRF**) filtrada por `topico_edital` e `ativo = TRUE`.
+  - `scripts/extractors.py` & `scripts/fetch_legislacao.py`: Baixa normas oficiais a partir de manifesto P03 (`data/fontes_legislacao/manifesto_lote1.json`) e extrai texto limpo por fluxo único com adaptadores (`HtmlExtractor` via BeautifulSoup e `PdfExtractor` via PyMuPDF com marcadores `[[PAGE:N]]`).
+  - `scripts/ingest_legislacao.py`: Segmenta normas no modo `--chunk-mode artigo` (preservando `Art. Xº`, `§`, incisos e páginas), gera embeddings `768d` no Ollama (`/api/embed`) e faz upsert idempotente em `conhecimento_cmc201`.
+  - `scripts/rag_query_768.py`: Executa busca híbrida (**HNSW + FTS via RRF**) ou extração direta por artigo (`--diploma`, `--artigo`) retornando trecho verbatim, artigo, página e `source_url`.
+  - `scripts/rag_api.py`: API local **FastAPI** (`127.0.0.1:8000`, sem autenticação por uso estritamente local) expondo `GET /health`, `POST /search` e `GET /artigo`.
+  - `scripts/audit_logger.py`: Emite logs estruturados em `logs/pipeline_audit.jsonl` (`GMT-04:00`) com sanitização de credenciais (P06/P15).
 
 ---
 
@@ -56,26 +59,33 @@ flowchart LR
     FE -->|"Exporta"| TEL["telemetria_dia_XX.json"]
     SKILLS["Skills Vitalia Kit (.agents/skills/)"] -->|"Gera e Valida"| DATA
     TEL --> SKILLS
-    OL["Ollama Local (embeddinggemma 768d)"] -->|"Vetores"| ING["scripts/ingest_legislacao.py"]
-    ING -->|"Upsert Idempotente"| PG["PostgreSQL + pgvector (conhecimento_cmc201)"]
+    OL["Ollama Local (embeddinggemma 768d)"] -->|"Vetores"| ING["scripts/ingest_legislacao.py (modo artigo)"]
+    MAN["manifesto_lote1.json (P03 HTTP 200)"] --> FET["scripts/fetch_legislacao.py (HTML e PDF)"]
+    FET --> ING
+    ING -->|"Upsert Idempotente"| PG["PostgreSQL concurso_cmc201 (pgvector)"]
     PG -->|"Busca Hibrida RRF"| RAG["scripts/rag_query_768.py"]
     RAG --> SKILLS
+    RAG --> API["FastAPI Local (scripts/rag_api.py)"]
 ```
 
 ```text
 test_concurso/
 ├── .env.example                          # Template de variáveis de ambiente
+├── requirements.txt                      # Dependências Python do pipeline (.venv)
 ├── .agents/skills/                       # Skills do domínio (curador, banca, avaliador, orquestrador)
 ├── data/
-│   ├── fontes_legislacao/                # Textos oficiais locais para ingestão (Lote 1: Cuiabá)
+│   ├── fontes_legislacao/                # Manifesto P03 (manifesto_lote1.json), raw/ e normalized/
 │   └── seed_dia_01.json                  # Pacote completo do Dia 1 (Sessão 1 + 2 + Radar)
 ├── docs/                                 # Documentos iniciais de planejamento e inventário de fontes
 ├── frontend/                             # Aplicação React + TypeScript + Vite + Vitest
 │   ├── public/data/seed_dia_01.json      # Cópia servida pelo app no navegador
 │   ├── src/                              # Componentes, máquina de estados, tipos e validadores
 │   └── tests/                            # Testes automatizados Vitest + Testing Library
-├── scripts/                              # DDL SQL e CLIs Python didáticas (--help)
-├── specs/001-sprint-cmc201/              # Especificação, plano, contratos, tarefas e relatórios SDD
+├── logs/                                 # Trilha de auditoria JSONL (pipeline_audit.jsonl)
+├── scripts/                              # DDL SQL, extratores, ingestão, RRF CLI e FastAPI local
+├── specs/
+│   ├── 001-sprint-cmc201/                # Especificação e implementação MVP + Skills + RAG base
+│   └── 002-pipeline-ingestao-lote1/      # Pipeline unificado HTML/PDF, chunking por artigo e API local
 └── tests/                                # Testes automatizados Python (pytest)
 ```
 
@@ -130,42 +140,52 @@ Ao abrir `http://localhost:5173/`, o **Dia 01 (Sessão 1 e Sessão 2)** será ca
    ```
    *(Alternativa de contexto longo: `ollama pull qwen3-embedding:0.6b` passando `dimensions: 768` no `/api/embed`; alternativa compacta para PT-BR: `ollama pull granite-embedding:278m`.)*
 
-2. **Crie a tabela `conhecimento_cmc201` e seus índices (`HNSW`, `GIN` e B-tree) no PostgreSQL:**
+2. **Crie o banco isolado `concurso_cmc201` e aplique o DDL (`HNSW`, `GIN`, `B-tree` e colunas de página):**
    ```bash
+   createdb -h localhost -U <usuario_postgres> concurso_cmc201
    psql "$DATABASE_URL" -f scripts/init_db.sql
    ```
 
 ---
 
-### Passo 4 — Ingerir Legislação e Testar a Busca Híbrida (RAG)
+### Passo 4 — Coletar, Ingerir o Lote 1 e Consultar (CLI + FastAPI Local)
 
-1. Instale as dependências Python necessárias no seu ambiente virtual:
+1. Crie o ambiente virtual dedicado e instale as dependências fixadas em `requirements.txt`:
    ```bash
    python3 -m venv .venv
    source .venv/bin/activate
-   pip install "psycopg[binary]" pypdf pytest
+   pip install -r requirements.txt
    ```
 
-2. Baixe os diplomas do **Lote 1 (Legislação Municipal de Cuiabá)** listados em [docs/Concurso.md](./docs/Concurso.md) para `data/fontes_legislacao/` e execute a ingestão informando a URL exata da fonte (`--source-url`):
+2. Baixe e normalize as 3 normas oficiais do **Lote 1 (Legislação Municipal de Cuiabá)** listadas em `data/fontes_legislacao/manifesto_lote1.json`:
+   ```bash
+   python3 scripts/fetch_legislacao.py --help
+   python3 scripts/fetch_legislacao.py --manifest data/fontes_legislacao/manifesto_lote1.json
+   ```
+
+3. Execute a ingestão idempotente com chunking por artigo (`Art. Xº`, `§` e incisos):
    ```bash
    python3 scripts/ingest_legislacao.py --help
-
    python3 scripts/ingest_legislacao.py \
-     --file data/fontes_legislacao/lc_93_2003.html \
-     --bloco BASICOS \
-     --topico LC_93_2003 \
-     --diploma "LC n. 93/2003 (Estatuto dos Servidores de Cuiaba)" \
-     --source-url "https://leismunicipais.com.br/estatuto-do-servidor-funcionario-publico-cuiaba-mt"
+     --manifest data/fontes_legislacao/manifesto_lote1.json \
+     --chunk-mode artigo
    ```
 
-3. Consulte trechos recuperados por busca híbrida (semântica + textual):
+4. Consulte via **CLI** (`rag_query_768.py`) ou suba a **API FastAPI local** (`127.0.0.1:8000`):
    ```bash
-   python3 scripts/rag_query_768.py --help
-
+   # Busca híbrida RRF via CLI
    python3 scripts/rag_query_768.py \
      --query "prazo posse exercicio exoneracao" \
      --topicos LC_93_2003 \
      --top-k 8
+
+   # Extração direta de um artigo específico via CLI
+   python3 scripts/rag_query_768.py \
+     --diploma "LC n. 093" \
+     --artigo "Art. 24"
+
+   # Subir servidor FastAPI local (GET /health, POST /search, GET /artigo)
+   uvicorn scripts.rag_api:app --host 127.0.0.1 --port 8000
    ```
 
 ---
@@ -187,9 +207,15 @@ Ao abrir `http://localhost:5173/`, o **Dia 01 (Sessão 1 e Sessão 2)** será ca
 
 ## 5. Documentação SDD do Projeto
 
-- Especificação formal: [specs/001-sprint-cmc201/spec.md](./specs/001-sprint-cmc201/spec.md)
-- Plano técnico de arquitetura: [specs/001-sprint-cmc201/plan.md](./specs/001-sprint-cmc201/plan.md)
-- Modelo de dados SQL (`conhecimento_cmc201`): [specs/001-sprint-cmc201/data-model.md](./specs/001-sprint-cmc201/data-model.md)
-- Tarefas e Matriz P05: [specs/001-sprint-cmc201/tasks.md](./specs/001-sprint-cmc201/tasks.md)
-- Contratos JSON: [seed_dia.schema.json](./specs/001-sprint-cmc201/contracts/seed_dia.schema.json) e [telemetria_dia.schema.json](./specs/001-sprint-cmc201/contracts/telemetria_dia.schema.json)
+- **Feature `001-sprint-cmc201` (MVP + Skills + Base RAG):**
+  - Especificação formal: [specs/001-sprint-cmc201/spec.md](./specs/001-sprint-cmc201/spec.md)
+  - Plano técnico de arquitetura: [specs/001-sprint-cmc201/plan.md](./specs/001-sprint-cmc201/plan.md)
+  - Modelo de dados SQL: [specs/001-sprint-cmc201/data-model.md](./specs/001-sprint-cmc201/data-model.md)
+  - Contratos JSON: [seed_dia.schema.json](./specs/001-sprint-cmc201/contracts/seed_dia.schema.json) e [telemetria_dia.schema.json](./specs/001-sprint-cmc201/contracts/telemetria_dia.schema.json)
+- **Feature `002-pipeline-ingestao-lote1` (Pipeline Unificado HTML/PDF + Chunking por Artigo + FastAPI Local):**
+  - Especificação formal: [specs/002-pipeline-ingestao-lote1/spec.md](./specs/002-pipeline-ingestao-lote1/spec.md)
+  - Plano técnico: [specs/002-pipeline-ingestao-lote1/plan.md](./specs/002-pipeline-ingestao-lote1/plan.md)
+  - Modelo de dados & Logs: [specs/002-pipeline-ingestao-lote1/data-model.md](./specs/002-pipeline-ingestao-lote1/data-model.md)
+  - Tarefas e Matriz P05: [specs/002-pipeline-ingestao-lote1/tasks.md](./specs/002-pipeline-ingestao-lote1/tasks.md)
+  - Contrato OpenAPI 3.0.3: [rag_api.openapi.yaml](./specs/002-pipeline-ingestao-lote1/contracts/rag_api.openapi.yaml)
 

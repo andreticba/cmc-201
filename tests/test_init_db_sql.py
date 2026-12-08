@@ -1,5 +1,5 @@
-# test_init_db_sql.py | Vitalia Kit v0.0.1 | 06-12-2026 06:37(GMT-04:00)
-"""Testes [TEST:NEW] para a DDL aprimorada scripts/init_db.sql (conhecimento_cmc201)."""
+# test_init_db_sql.py | Vitalia Kit v0.0.1 | 06-12-2026 21:05(GMT-04:00)
+"""Testes [TEST:NEW] e [TEST:MIGRATION] para scripts/init_db.sql (conhecimento_cmc201)."""
 
 from pathlib import Path
 
@@ -19,4 +19,13 @@ def test_init_db_sql_contains_hybrid_schema_and_indexes() -> None:
     assert "USING gin" in sql
     assert "(ativo, bloco, topico_edital)" in sql
     assert "CHECK (bloco IN ('BASICOS', 'GERAIS', 'ESPECIFICOS'))" in sql
+
+
+def test_init_db_sql_supports_page_tracking_migration() -> None:
+    """[TEST:MIGRATION] Garante colunas pagina_inicio/pagina_fim e migracao idempotente."""
+    sql = SQL_FILE.read_text(encoding="utf-8")
+    assert "pagina_inicio INTEGER" in sql
+    assert "pagina_fim INTEGER" in sql
+    assert "ADD COLUMN IF NOT EXISTS pagina_inicio INTEGER" in sql
+    assert "ADD COLUMN IF NOT EXISTS pagina_fim INTEGER" in sql
 

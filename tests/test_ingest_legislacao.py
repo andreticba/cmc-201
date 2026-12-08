@@ -68,3 +68,34 @@ def test_upsert_uses_parameterized_sql_and_on_conflict() -> None:
     assert "%s" in query
     assert params[0] == "BASICOS"
 
+
+def test_chunk_by_artigo_preserves_incisos_and_page_markers() -> None:
+    """[TEST:NEW] Garante chunking por artigo com referencia_artigo e pagina_inicio/pagina_fim."""
+    sys.path.insert(0, str(ROOT / "scripts"))
+    import ingest_legislacao as ing
+
+    texto = (
+        "[[PAGE:3]]\n"
+        "Art. 1º O Municipio de Cuiaba rege-se por esta Lei.\n"
+        "§ 1º Todo poder emana do povo.\n"
+        "I - soberania popular;\n"
+        "[[PAGE:4]]\n"
+        "II - cidadania.\n\n"
+        "Art. 2º Sao Poderes do Municipio o Legislativo e o Executivo."
+    )
+    chunks = ing.chunk_by_artigo(texto, max_chars=1200)
+    assert len(chunks) == 2
+
+    c1, c2 = chunks[0], chunks[1]
+    assert c1.referencia_artigo == "Art. 1º"
+    assert c1.pagina_inicio == 3
+    assert c1.pagina_fim == 4
+    assert "[[PAGE:" not in c1.conteudo
+    assert "I - soberania popular;" in c1.conteudo
+    assert "II - cidadania." in c1.conteudo
+
+    assert c2.referencia_artigo == "Art. 2º"
+    assert c2.pagina_inicio == 4
+    assert c2.pagina_fim == 4
+
+

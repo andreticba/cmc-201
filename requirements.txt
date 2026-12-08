@@ -1,0 +1,10 @@
+# requirements.txt | Vitalia Kit v0.0.1 | 06-12-2026 21:03(GMT-04:00)
+psycopg[binary]>=3.2.0
+pymupdf>=1.25.0
+beautifulsoup4>=4.12.0
+fastapi>=0.115.0
+uvicorn[standard]>=0.32.0
+pydantic>=2.9.0
+pytest>=8.3.0
+httpx>=0.27.0
+

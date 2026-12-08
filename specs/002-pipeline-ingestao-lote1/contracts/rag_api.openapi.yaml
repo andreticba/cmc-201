@@ -1,0 +1,143 @@
+# rag_api.openapi.yaml | Vitalia Kit v0.0.1 | 06-12-2026 20:39(GMT-04:00)
+openapi: 3.0.3
+info:
+  title: CMC-201 RAG Local API
+  version: 1.0.0
+  description: API local (127.0.0.1) para busca hibrida RRF e extracao verbatim de legislacao no banco concurso_cmc201.
+servers:
+  - url: http://127.0.0.1:8000
+paths:
+  /health:
+    get:
+      summary: Verifica saude da API e conexao com PostgreSQL
+      responses:
+        "200":
+          description: Servico operacional
+          content:
+            application/json:
+              schema:
+                type: object
+                required:
+                  - status
+                  - database
+                properties:
+                  status:
+                    type: string
+                  database:
+                    type: string
+  /search:
+    post:
+      summary: Busca hibrida RRF (HNSW 768d + FTS portugues)
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required:
+                - query
+                - topicos
+              properties:
+                query:
+                  type: string
+                  minLength: 2
+                topicos:
+                  type: array
+                  minItems: 1
+                  items:
+                    type: string
+                diploma_legal:
+                  type: string
+                  nullable: true
+                top_k:
+                  type: integer
+                  minimum: 1
+                  maximum: 50
+                  default: 8
+      responses:
+        "200":
+          description: Trechos ordenados por relevancia RRF
+          content:
+            application/json:
+              schema:
+                type: object
+                required:
+                  - total
+                  - results
+                properties:
+                  total:
+                    type: integer
+                  results:
+                    type: array
+                    items:
+                      $ref: "#/components/schemas/ChunkResult"
+  /artigo:
+    get:
+      summary: Extracao direta por diploma legal e referencia de artigo
+      parameters:
+        - name: diploma_legal
+          in: query
+          required: true
+          schema:
+            type: string
+        - name: referencia_artigo
+          in: query
+          required: true
+          schema:
+            type: string
+      responses:
+        "200":
+          description: Chunks do artigo solicitado ordenados por chunk_index
+          content:
+            application/json:
+              schema:
+                type: object
+                required:
+                  - total
+                  - results
+                properties:
+                  total:
+                    type: integer
+                  results:
+                    type: array
+                    items:
+                      $ref: "#/components/schemas/ChunkResult"
+        "404":
+          description: Nenhum chunk encontrado para o dispositivo informado
+components:
+  schemas:
+    ChunkResult:
+      type: object
+      required:
+        - id
+        - bloco
+        - topico_edital
+        - diploma_legal
+        - source_url
+        - conteudo
+      properties:
+        id:
+          type: integer
+        bloco:
+          type: string
+        topico_edital:
+          type: string
+        diploma_legal:
+          type: string
+        referencia_artigo:
+          type: string
+          nullable: true
+        pagina_inicio:
+          type: integer
+          nullable: true
+        pagina_fim:
+          type: integer
+          nullable: true
+        source_url:
+          type: string
+        conteudo:
+          type: string
+        rrf_score:
+          type: number
+          nullable: true
+

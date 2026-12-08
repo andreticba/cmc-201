@@ -1,0 +1,31 @@
+{
+  "lote": "lote1_legislacao_cuiaba",
+  "grounding_audit": ".vitalia/memory/data_storage/research/lote1_legislacao_cuiaba/GROUNDING_AUDIT.md",
+  "fontes": [
+    {
+      "id": "lei_organica_cuiaba",
+      "bloco": "ESPECIFICOS",
+      "topico_edital": "LEI_ORGANICA_CUIABA",
+      "diploma_legal": "Lei Organica do Municipio de Cuiaba (05/04/1990)",
+      "formato": "html",
+      "source_url": "https://legislativo.camaracuiaba.mt.gov.br/Arquivo/Documents/legislacao/html/O11990.html"
+    },
+    {
+      "id": "regimento_interno_cmc",
+      "bloco": "ESPECIFICOS",
+      "topico_edital": "REGIMENTO_INTERNO_CMC",
+      "diploma_legal": "Resolucao n. 08, de 15 de dezembro de 2016 (Regimento Interno CMC)",
+      "formato": "html",
+      "source_url": "https://legislativo.camaracuiaba.mt.gov.br/Arquivo/Documents/legislacao/html/R82016.html"
+    },
+    {
+      "id": "lc_93_2003",
+      "bloco": "ESPECIFICOS",
+      "topico_edital": "LC_93_2003",
+      "diploma_legal": "Lei Complementar n. 093, de 23 de junho de 2003 (Estatuto dos Servidores de Cuiaba)",
+      "formato": "html",
+      "source_url": "https://legislativo.camaracuiaba.mt.gov.br/Arquivo/Documents/legislacao/html/C932003.html"
+    }
+  ]
+}
+
