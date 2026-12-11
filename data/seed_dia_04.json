@@ -1,0 +1,275 @@
+{
+  "dia": 4,
+  "ato": "ATO II: O Poder Legislativo e a Norma",
+  "data_prevista": "2026-12-10",
+  "sessao_1": {
+    "titulo_narrativo": "Direitos Fundamentais e Organizacao da Administracao na CF/88",
+    "topicos_edital": [
+      "DIREITO_CONSTITUCIONAL"
+    ],
+    "texto_aquecimento_markdown": "### Fundamentos Constitucionais e Organizacao Administrativa\n\nA Constituicao Federal de 1988 estabelece os pilares fundamentais do Estado Democratico de Direito brasileiro, estruturando os direitos individuais e coletivos, bem como as normas de organizacao da administracao publica. Para o cargo de Tecnico Legislativo da Câmara Municipal de Cuiabá (CMC), o dominio desses conceitos e imprescindível, pois subsidia a interpretacao juridica dos atos normativos e o controle da legalidade administrativa.\n\nA administracao publica direta e indireta de qualquer dos Poderes da Uniao, dos Estados, do Distrito Federal e dos Municipios obedecera aos principios de legalidade, impessoalidade, moralidade, publicidade e eficiencia. Tais principios vinculam a atuação do servidor publico municipal, garantindo que todas as decisoes e processos legislativos ou administrativos estejam estritamente alinhados com o interesse publico e com a finalidade institucional da Casa de Leis.\n\nAdemais, os direitos e garantias fundamentais consagrados no artigo 5º da Carta Magna asseguram aos cidadaos prerrogativas essenciais contra abusos estatais, destacando-se remedios constitucionais como o habeas data e a acao popular. O conhecimento detalhado desses instrumentos e vital para a atuacao na area legislativa, uma vez que o servidor esta diretamente envolvido na tramitacao de proposicoes que podem impactar diretamente a esfera de direitos dos munícipes cuiabanos.\n\nPor fim, cabe ressaltar a importância da organizacao administrativa dos Territorios e orgaos publicos, conforme previsto nos artigos constitucionais correlatos. A banca Instituto Selecon costuma cobrar a letra da lei seca aliada a interpretacoes doutrinarias basicas. Portanto, o candidato deve revisar atentamente os prazos, as competencias e as regras de criacao e extincao de orgaos publicos para garantir o sucesso na prova.",
+    "fontes_originais": [
+      {
+        "titulo": "Constituicao da Republica Federativa do Brasil de 1988",
+        "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm"
+      }
+    ],
+    "tempo_limite_segundos": 1200,
+    "peso_unitario_edital": 1.75,
+    "questoes": [
+      {
+        "numero": 1,
+        "topico": "DIREITO_CONSTITUCIONAL",
+        "enunciado": "Segundo a Constituicao Federal de 1988, a lei dispora sobre a criacao e extincao de Ministerios e orgaos da administracao publica, sendo tal materia disciplinada expressamente no artigo:",
+        "alternativas": {
+          "A": "Art. 33",
+          "B": "Art. 88",
+          "C": "Art. 5º, inciso LXXII",
+          "D": "Art. 5º, inciso LXXIX"
+        },
+        "gabarito": "B",
+        "comentario_tecnico": "O art. 88 da CF/88 estabelece claramente que a lei dispora sobre a criacao e extincao de Ministerios e orgaos da administracao publica, redacao dada pela Emenda Constitucional nº 32, de 2001.",
+        "fundamentacao_legal": "Constituicao Federal de 1988, art. 88.",
+        "fonte_url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm"
+      },
+      {
+        "numero": 2,
+        "topico": "DIREITO_CONSTITUCIONAL",
+        "enunciado": "Nos termos do art. 33 da Constituicao Federal de 1988, as contas do Governo do Territorio serao submetidas a um determinado orgao federal, com parecer previo. Assinale a alternativa que indica corretamente esse orgao:",
+        "alternativas": {
+          "A": "Congresso Nacional, com parecer previo do Tribunal de Contas da Uniao",
+          "B": "Supremo Tribunal Federal, com parecer previo da Procuradoria-Geral da Republica",
+          "C": "Presidente da Republica, com parecer previo do Conselho da Republica",
+          "D": "Camara dos Deputados, com parecer previo do Ministerio da Economia"
+        },
+        "gabarito": "A",
+        "comentario_tecnico": "O paragrafo 2º do art. 33 da CF/88 determina expressamente que as contas do Governo do Territorio serao submetidas ao Congresso Nacional, com parecer previo do Tribunal de Contas da Uniao.",
+        "fundamentacao_legal": "Constituicao Federal de 1988, art. 33, § 2º.",
+        "fonte_url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm"
+      },
+      {
+        "numero": 3,
+        "topico": "DIREITO_CONSTITUCIONAL",
+        "enunciado": "Conforme o artigo 5º da Constituicao Federal de 1988, conceder-se-a habeas data para assegurar o conhecimento de informacoes relativas a pessoa do impetrante constantes de registros ou bancos de dados de entidades governamentais ou de carater publico. Esse dispositivo e encontrado no inciso:",
+        "alternativas": {
+          "A": "LXX",
+          "B": "LXXI",
+          "C": "LXXII, alinea 'a'",
+          "D": "LXXIII"
+        },
+        "gabarito": "C",
+        "comentario_tecnico": "O habeas data possui previsao no art. 5º, inciso LXXII, alinea 'a', da CF/88, sendo instrumento fundamental para o acesso a informacoes pessoais em bases de dados publicas.",
+        "fundamentacao_legal": "Constituicao Federal de 1988, art. 5º, inciso LXXII, alinea 'a'.",
+        "fonte_url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm"
+      },
+      {
+        "numero": 4,
+        "topico": "DIREITO_CONSTITUCIONAL",
+        "enunciado": "Qualquer cidadao e parte legitima para propor acao popular que vise a anular ato lesivo ao patrimonio publico ou de entidade de que o Estado participe, a moralidade administrativa, ao meio ambiente e ao patrimonio historico e cultural. Essa garantia esta disposta no art. 5º, inciso:",
+        "alternativas": {
+          "A": "LXXI",
+          "B": "LXXII",
+          "C": "LXXIII",
+          "D": "LXXVIII"
+        },
+        "gabarito": "C",
+        "comentario_tecnico": "O inciso LXXIII do art. 5º da CF/88 define a acao popular e estabelece a legitimidade de qualquer cidadao para sua propositura visando a protecao da moralidade e do patrimonio publico.",
+        "fundamentacao_legal": "Constituicao Federal de 1988, art. 5º, inciso LXXIII.",
+        "fonte_url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm"
+      },
+      {
+        "numero": 5,
+        "topico": "DIREITO_CONSTITUCIONAL",
+        "enunciado": "De acordo com a Emenda Constitucional nº 45, de 2004, foi incluido o inciso LXXVIII no art. 5º da Constituicao Federal, o qual assegura a todos, no ambito judicial e administrativo:",
+        "alternativas": {
+          "A": "O direito absoluto ao sigilo de correspondencia em qualquer hipotese",
+          "B": "A razoavel duracao do processo e os meios que garantam a celeridade de sua tramitacao",
+          "C": "A gratuidade irrestrita de custas em qualquer grau dejurisdicao",
+          "D": "O direito a protecao de dados pessoais nos meios digitais"
+        },
+        "gabarito": "B",
+        "comentario_tecnico": "O art. 5º, inciso LXXVIII, introduzido pela EC 45/2004, garante a razoavel duracao do processo e os meios que garantam a celeridade de sua tramitacao tanto no ambito judicial quanto administrativo.",
+        "fundamentacao_legal": "Constituicao Federal de 1988, art. 5º, inciso LXXVIII.",
+        "fonte_url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm"
+      },
+      {
+        "numero": 6,
+        "topico": "DIREITO_CONSTITUCIONAL",
+        "enunciado": "A Emenda Constitucional nº 115, de 2022, acrescentou expressamente ao rol de direitos fundamentais do art. 5º da Constituicao Federal de 1988 o seguinte direito:",
+        "alternativas": {
+          "A": "Direito a protecao dos dados pessoais, inclusive nos meios digitais",
+          "B": "Direito a assistencia juridica integral e gratuita aos necessitados",
+          "C": "Direito a jornada de trabalho maxima de quarenta horas semanais",
+          "D": "Direito universal ao transporte publico gratuito"
+        },
+        "gabarito": "A",
+        "comentario_tecnico": "A EC 115/2022 incluiu o inciso LXXIX no art. 5º da CF/88, assegurando, nos termos da lei, o direito a protecao dos dados pessoais, inclusive nos meios digitais.",
+        "fundamentacao_legal": "Constituicao Federal de 1988, art. 5º, inciso LXXIX.",
+        "fonte_url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm"
+      },
+      {
+        "numero": 7,
+        "topico": "DIREITO_CONSTITUCIONAL",
+        "enunciado": "Nos termos do art. 33 da CF/88, nos Territorios Federais com mais de quantos habitantes haverá orgaos judiciarios de primeira e segunda instancia, membros do Ministerio Publico e defensores publicos federais?",
+        "alternativas": {
+          "A": "Cinquenta mil habitantes",
+          "B": "Cem mil habitantes",
+          "C": "Quinhentos mil habitantes",
+          "D": "Um milhao de habitantes"
+        },
+        "gabarito": "B",
+        "comentario_tecnico": "O art. 33, § 3º, da CF/88 estabelece o patamar de cem mil habitantes para a instalacao de orgaos judiciarios proprios e membros do Ministerio Publico e defensores publicos nos Territorios Federais.",
+        "fundamentacao_legal": "Constituicao Federal de 1988, art. 33, § 3º.",
+        "fonte_url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm"
+      },
+      {
+        "numero": 8,
+        "topico": "DIREITO_CONSTITUCIONAL",
+        "enunciado": "A regencia constitucional brasileira inicia-se com o Título I, que trata especificamente:",
+        "alternativas": {
+          "A": "Dos Direitos e Garantias Fundamentais",
+          "B": "Da Organizacao do Estado",
+          "C": "Dos Principios Fundamentais",
+          "D": "Da Organizacao dos Poderes"
+        },
+        "gabarito": "C",
+        "comentario_tecnico": "O Título I da Constituicao Federal de 1988 e dedicado aos Principios Fundamentais, que norteiam toda a ordem juridica e politica do Estado brasileiro.",
+        "fundamentacao_legal": "Constituicao Federal de 1988, Título I.",
+        "fonte_url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm"
+      },
+      {
+        "numero": 9,
+        "topico": "DIREITO_CONSTITUCIONAL",
+        "enunciado": "Segundo as disposicoes transitorias e permanentes da Constituicao Federal de 1988 aplicadas a criacao de novos entes federados, aplicam-se a criacao e instalacao do Estado do Tocantins, no que couber, as normas legais disciplinadoras da divisao do Estado de:",
+        "alternativas": {
+          "A": "Mato Grosso",
+          "B": "Goias",
+          "C": "Sao Paulo",
+          "D": "Minas Gerais"
+        },
+        "gabarito": "A",
+        "comentario_tecnico": "O Ato das Disposicoes Constitucionais Transitorias (ADCT) e os dispositivos correlatos da CF/88 determinam que se aplicam a criacao do Tocantins as normas disciplinadoras da divisao do Estado de Mato Grosso.",
+        "fundamentacao_legal": "Constituicao Federal de 1988, art. 13, § 6º.",
+        "fonte_url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm"
+      },
+      {
+        "numero": 10,
+        "topico": "DIREITO_CONSTITUCIONAL",
+        "enunciado": "De acordo com o art. 5º do Ato das Disposicoes Constitucionais Transitorias (ou regras correlatas da CF/88 sobre as eleicoes de 1988), para o pleito de 15 de novembro de 1988 foi exigido domicilio eleitoral na circunscricao pelo menos durante:",
+        "alternativas": {
+          "A": "Dois meses anteriores ao pleito",
+          "B": "Tres meses anteriores ao pleito",
+          "C": "Quatro meses anteriores ao pleito",
+          "D": "Seis meses anteriores ao pleito"
+        },
+        "gabarito": "C",
+        "comentario_tecnico": "O art. 5º, § 1º, das regras transitorias da CF/88 exigiu domicilio eleitoral de pelo menos quatro meses anteriores ao pleito de 15 de novembro de 1988.",
+        "fundamentacao_legal": "Constituicao Federal de 1988, art. 5º, § 1º (Regras Transitorias/ADCT).",
+        "fonte_url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm"
+      }
+    ]
+  },
+  "sessao_2": {
+    "titulo_narrativo": "Raciocinio Logico e Historia de Mato Grosso",
+    "topicos_edital": [
+      "RACIOCINIO_LOGICO",
+      "HISTORIA_GEOGRAFIA_MT"
+    ],
+    "texto_aquecimento_markdown": "### Raciocinio Logico e a Formacao Historico-Geografica de Mato Grosso\n\nA presente sessao integra o estudo analitico exigido pela banca Instituto Selecon para o concurso da Câmara Municipal de Cuiabá (CMC). O Raciocinio Logico-Matematico e fundamental para o desenvolvimento de solucoes estruturadas, analise de proposicoes, equivalencias logicas e solucao de problemas complexos que podem surgir no cotidiano tecnico-legislativo. O candidato deve dominar as operacoes logicas basicas, tabelas-verdade e argumentacao valida.\n\nParalelamente, o estudo da Historia e Geografia de Mato Grosso e de Cuiabá proporciona o entendimento das raizes socioculturais, economicas e politicas do estado. A regiao cuiabana possui uma trajetoria marcante desde o periodo colonial, com o ciclo do ouro, a fundacao de Vila Real de Bom Jesus do Cuiabá, ate a formacao da atual regiao metropolitana e a dinamica demografica contemporanea. Conhecer esses marcos historicos e essencial para responder com precisao as questoes de multipla escolha elaboradas pela banca.\n\nA resolucao de questoes desta sessao exige atencao redobrada aos detalhes factuais e as estruturas logico-formais. Pratique com rigor, analise os comentarios tecnicos e certifique-se de compreender a aplicacao pratica dos conceitos abordados nas fontes oficiais de referencia.",
+    "fontes_originais": [
+      {
+        "titulo": "Ficha Tecnica - Historia e Geografia de Mato Grosso e Cuiaba",
+        "url": "https://selecon-mt.selecao.net.br/informacoes/102/"
+      }
+    ],
+    "tempo_limite_segundos": 600,
+    "peso_unitario_edital": 1.0,
+    "questoes": [
+      {
+        "numero": 1,
+        "topico": "RACIOCINIO_LOGICO",
+        "enunciado": "Considere a proposicao composta: 'Se o servidor atende com eficiencia, entao o cidadao fica satisfeito'. Assinale a alternativa que apresenta uma equivalencia logica correta para essa proposicao condicional:",
+        "alternativas": {
+          "A": "Se o cidadao nao fica satisfeito, entao o servidor nao atende com eficiencia",
+          "B": "O servidor atende com eficiencia e o cidadao nao fica satisfeito",
+          "C": "Se o cidadao fica satisfeito, entao o servidor atende com eficiencia",
+          "D": "O servidor nao atende com eficiencia ou o cidadao nao fica satisfeito"
+        },
+        "gabarito": "A",
+        "comentario_tecnico": "A equivalencia logica da condicional (Se P, entao Q) e dada por sua contracontraposicao: (Se nao Q, entao nao P). Portanto, nega-se e inverte-se a ordem dos termos.",
+        "fundamentacao_legal": "Logica Proposicional Classica - Equivalencia da Condicional (Contrapositiva).",
+        "fonte_url": "https://selecon-mt.selecao.net.br/informacoes/102/"
+      },
+      {
+        "numero": 2,
+        "topico": "RACIOCINIO_LOGICO",
+        "enunciado": "Dada a proposicao P: 'Todo Tecnico Legislativo e estudioso', sua negacao logica correta e:",
+        "alternativas": {
+          "A": "Nenhum Tecnico Legislativo e estudioso",
+          "B": "Algum Tecnico Legislativo nao e estudioso",
+          "C": "Todo Tecnico Legislativo nao e estudioso",
+          "D": "Algum Tecnico Legislativo e estudioso"
+        },
+        "gabarito": "B",
+        "comentario_tecnico": "A negacao de uma proposicao universal afirmativa ('Todo A e B') e uma proposicao particular negativa ('Algum A nao e B').",
+        "fundamentacao_legal": "Logica de Predicados - Negacao de Proposicoes Categoricas.",
+        "fonte_url": "https://selecon-mt.selecao.net.br/informacoes/102/"
+      },
+      {
+        "numero": 3,
+        "topico": "HISTORIA_GEOGRAFIA_MT",
+        "enunciado": "O contexto historico da fundacao de Cuiabá esta intrinsicamente ligado ao ciclo de mineracao de ouro no seculo XVIII. A fundacao da cidade de Vila Real de Bom Jesus do Cuiabá ocorreu no contexto das bandeiras lideradas por:",
+        "alternativas": {
+          "A": "Pascoal Moreira Cabral e Bartolomeu Bueno da Silva",
+          "B": "Antonio Pires de Campos e Manoel de Campos Bicudo",
+          "C": "Anhanguera e Fernao Dias Pais",
+          "D": "Borba Gato e Raposo Tavares"
+        },
+        "gabarito": "A",
+        "comentario_testo": "A fundacao de Cuiabá tem marco historico na desbravacao liderada por bandeirantes paulistas, com destaque para Pascoal Moreira Cabral e posteriormente a chegada de outras bandeiras que consolidaram o nucleo de mineracao.",
+        "comentario_tecnico": "Historicamente, as bandeiras paulistas, destacando-se Pascoal Moreira Cabral, foram pioneiras na descoberta de ouro e fundacao do nucleo inicial que daria origem a Cuiabá.",
+        "fundamentacao_legal": "Ficha Tecnica - Historia e Geografia de Mato Grosso e Cuiaba (Instituto Selecon).",
+        "fonte_url": "https://selecon-mt.selecao.net.br/informacoes/102/"
+      },
+      {
+        "numero": 4,
+        "topico": "HISTORIA_GEOGRAFIA_MT",
+        "enunciado": "A regiao geografica de Mato Grosso apresenta caracteristicas marcantes de transicao ecologica e relevo diversificado. O bioma predominante na porcao norte e noroeste do estado e caracterizado pela floresta densa e equatorial e:",
+        "alternativas": {
+          "A": "Mata Atlantica",
+          "B": "Pantanal",
+          "C": "Amazonia",
+          "D": "Pampa"
+        },
+        "gabarito": "C",
+        "comentario_tecnico": "O estado de Mato Grosso abriga tres grandes ecossistemas principais: Amazonia (ao norte/noroeste), Cerrado (predominante no centro/sul) e Pantanal (a sudoeste).",
+        "fundamentacao_legal": "Geografia de Mato Grosso - Ficha Tecnica Selecon.",
+        "fonte_url": "https://selecon-mt.selecao.net.br/informacoes/102/"
+      },
+      {
+        "numero": 5,
+        "topico": "RACIOCINIO_LOGICO",
+        "enunciado": "Se o valor logico da proposicao P e Falso e o valor logico da proposicao Q e Verdadeiro, entao a conjuncao (P e Q) e a disjuncao inclusiva (P ou Q) possuem, respectivamente, os valores logicos:",
+        "alternativas": {
+          "A": "Verdadeiro e Falso",
+          "B": "Falso e Falso",
+          "C": "Falso e Verdadeiro",
+          "D": "Verdadeiro e Verdadeiro"
+        },
+        "gabarito": "C",
+        "comentario_tecnico": "Na conjuncao (E), o resultado e verdadeiro apenas se ambas forem verdadeiras (F e V resulta em F). Na disjuncao (OU), o resultado e verdadeiro se pelo menos uma for verdadeira (F ou V resulta em V).",
+        "fundamentacao_legal": "Tabela-Verdade dos Conectivos Logicos.",
+        "fonte_url": "https://selecon-mt.selecao.net.br/informacoes/102/"
+      }
+    ],
+    "radar_atualidades": {
+      "gancho_noticia": "A modernizacao dos processos legislativos municipais e a integracao de bases de dados geoeconomicas de Mato Grosso para planejamento urbano sustentável em Cuiabá.",
+      "conexao_edital": "Vinculacao entre a organizacao administrativa municipal (CMC) e o conhecimento historico-geografico regional exigido no edital do Instituto Selecon.",
+      "fonte_url": "https://selecon-mt.selecao.net.br/informacoes/102/"
+    },
+    "proposta_discursiva": {
+      "modo": "discursiva_completa",
+      "enunciado": "Os principios constitucionais da Administracao Publica (art. 37, CF/88) e a responsabilidade civil objetiva do Estado."
+    }
+  }
+}

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-# fetch_legislacao.py | Vitalia Kit v0.0.1 | 06-12-2026 21:09(GMT-04:00)
+# fetch_legislacao.py | Vitalia Kit v0.0.1 | 11-12-2026 17:08(GMT-04:00)
 """Coleta oficial e normalizacao unificada (HTML/PDF) a partir de manifesto P03 (P10 / P15).
 
 Guia didatico:
@@ -29,11 +29,17 @@ from audit_logger import DEFAULT_AUDIT_LOG_PATH, emit_audit_event
 from extractors import get_extractor
 
 
+BROWSER_USER_AGENT = (
+    "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 "
+    "(KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+)
+
+
 def download_bytes(url: str, timeout: int = 30) -> bytes:
-    """Baixa o conteudo bruto da URL oficial com User-Agent explicito."""
+    """Baixa o conteudo bruto da URL oficial com User-Agent de navegador."""
     req = urllib.request.Request(
         url,
-        headers={"User-Agent": "CMC201-StudyPipeline/1.0 (+local-audit)"},
+        headers={"User-Agent": BROWSER_USER_AGENT},
         method="GET",
     )
     with urllib.request.urlopen(req, timeout=timeout) as resp:
@@ -66,24 +72,41 @@ def process_manifest(
         diploma_legal = fonte["diploma_legal"]
 
         try:
-            raw_bytes = download_bytes(source_url)
-            raw_file = raw_dir / f"{doc_id}.{formato}"
+            local_path_str = fonte.get("local_path")
+            if local_path_str:
+                local_file = Path(local_path_str)
+                if not local_file.exists():
+                    raise FileNotFoundError(f"Fonte local nao encontrada: {local_file}")
+                raw_bytes = local_file.read_bytes()
+            else:
+                raw_bytes = download_bytes(source_url)
+
+            ext = "md" if formato == "markdown" else formato
+            raw_file = raw_dir / f"{doc_id}.{ext}"
             raw_file.write_bytes(raw_bytes)
 
-            # Aplica o adaptador adequado (HTML ou PDF) produzindo texto normalizado unico
-            extractor = get_extractor(formato)
-            extracted = extractor.extract(raw_bytes)
+            if formato == "markdown":
+                extracted_text = raw_bytes.decode("utf-8")
+                extracted_formato = "markdown"
+                total_pages = None
+            else:
+                # Aplica o adaptador adequado (HTML ou PDF) produzindo texto normalizado unico
+                extractor = get_extractor(formato)
+                extracted = extractor.extract(raw_bytes)
+                extracted_text = extracted.text
+                extracted_formato = extracted.formato
+                total_pages = extracted.total_pages
 
             norm_file = norm_dir / f"{doc_id}.txt"
-            norm_file.write_text(extracted.text, encoding="utf-8")
+            norm_file.write_text(extracted_text, encoding="utf-8")
 
             meta_payload = {
                 "id": doc_id,
                 "bloco": fonte["bloco"],
                 "topico_edital": fonte["topico_edital"],
                 "diploma_legal": diploma_legal,
-                "formato": extracted.formato,
-                "total_pages": extracted.total_pages,
+                "formato": extracted_formato,
+                "total_pages": total_pages,
                 "source_url": source_url,
                 "raw_file": str(raw_file),
                 "normalized_file": str(norm_file),
@@ -97,10 +120,10 @@ def process_manifest(
                 status="ok",
                 diploma_legal=diploma_legal,
                 source_url=source_url,
-                formato=extracted.formato,
+                formato=extracted_formato,
                 metrics={
-                    "pages": extracted.total_pages,
-                    "chars": len(extracted.text),
+                    "pages": total_pages,
+                    "chars": len(extracted_text),
                     "latency_ms": latency_ms,
                 },
                 log_path=log_path,

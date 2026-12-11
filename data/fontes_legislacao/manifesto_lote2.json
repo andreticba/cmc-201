@@ -1,0 +1,198 @@
+{
+  "lote": "lote2_edital_completo",
+  "grounding_audit": ".vitalia/memory/data_storage/research/003-geracao-conteudo-lote2_GROUNDING_AUDIT.md",
+  "fontes": [
+    {
+      "id": "cf_1988",
+      "bloco": "ESPECIFICOS",
+      "topico_edital": "DIREITO_CONSTITUCIONAL",
+      "diploma_legal": "Constituicao da Republica Federativa do Brasil de 1988",
+      "formato": "html",
+      "source_url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm"
+    },
+    {
+      "id": "dl_200_1967",
+      "bloco": "ESPECIFICOS",
+      "topico_edital": "DIREITO_ADMINISTRATIVO_DL200",
+      "diploma_legal": "Decreto-Lei n. 200/1967 (Organizacao Administrativa)",
+      "formato": "html",
+      "source_url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del0200.htm"
+    },
+    {
+      "id": "lei_9784_1999",
+      "bloco": "ESPECIFICOS",
+      "topico_edital": "PROCESSO_ADMIN_9784",
+      "diploma_legal": "Lei n. 9.784/1999 (Processo Administrativo Federal)",
+      "formato": "html",
+      "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l9784.htm"
+    },
+    {
+      "id": "lei_8429_1992",
+      "bloco": "ESPECIFICOS",
+      "topico_edital": "IMPROBIDADE_8429",
+      "diploma_legal": "Lei n. 8.429/1992 (Improbidade Administrativa)",
+      "formato": "html",
+      "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l8429.htm"
+    },
+    {
+      "id": "lei_12527_2011",
+      "bloco": "ESPECIFICOS",
+      "topico_edital": "LAI_12527",
+      "diploma_legal": "Lei n. 12.527/2011 (Lei de Acesso a Informacao)",
+      "formato": "html",
+      "source_url": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2011/lei/l12527.htm"
+    },
+    {
+      "id": "lc_95_1998",
+      "bloco": "ESPECIFICOS",
+      "topico_edital": "TECNICA_LEGISLATIVA_LC95",
+      "diploma_legal": "Lei Complementar n. 95/1998 (Tecnica Legislativa)",
+      "formato": "html",
+      "source_url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp95.htm"
+    },
+    {
+      "id": "lei_8159_1991",
+      "bloco": "ESPECIFICOS",
+      "topico_edital": "ARQUIVOLOGIA_8159",
+      "diploma_legal": "Lei n. 8.159/1991 (Politica Nacional de Arquivos)",
+      "formato": "html",
+      "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l8159.htm"
+    },
+    {
+      "id": "dibrate_conarq",
+      "bloco": "ESPECIFICOS",
+      "topico_edital": "ARQUIVOLOGIA_DIBRATE",
+      "diploma_legal": "Dicionario Brasileiro de Terminologia Arquivistica (CONARQ)",
+      "formato": "pdf",
+      "source_url": "https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/dicionrio_de_terminologia_arquivistica.pdf/@@download/file"
+    },
+    {
+      "id": "lei_4320_1964",
+      "bloco": "ESPECIFICOS",
+      "topico_edital": "CONTABILIDADE_PUBLICA_4320",
+      "diploma_legal": "Lei n. 4.320/1964 (Direito Financeiro e Orcamento)",
+      "formato": "html",
+      "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l4320.htm"
+    },
+    {
+      "id": "lc_101_2000",
+      "bloco": "ESPECIFICOS",
+      "topico_edital": "LRF_LC101",
+      "diploma_legal": "Lei Complementar n. 101/2000 (Lei de Responsabilidade Fiscal)",
+      "formato": "html",
+      "source_url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp101.htm"
+    },
+    {
+      "id": "lei_13709_2018",
+      "bloco": "BASICOS",
+      "topico_edital": "LGPD_13709",
+      "diploma_legal": "Lei n. 13.709/2018 (Lei Geral de Protecao de Dados)",
+      "formato": "html",
+      "source_url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm"
+    },
+    {
+      "id": "decreto_1171_1994",
+      "bloco": "GERAIS",
+      "topico_edital": "ETICA_1171",
+      "diploma_legal": "Decreto n. 1.171/1994 (Codigo de Etica do Servidor Publico)",
+      "formato": "html",
+      "source_url": "https://www.planalto.gov.br/ccivil_03/decreto/d1171.htm"
+    },
+    {
+      "id": "nr_01_mte",
+      "bloco": "ESPECIFICOS",
+      "topico_edital": "SEGURANCA_TRABALHO_NRS",
+      "diploma_legal": "NR-01 (Disposicoes Gerais e Gerenciamento de Riscos Ocupacionais)",
+      "formato": "pdf",
+      "source_url": "https://www.gov.br/trabalho-e-emprego/pt-br/acesso-a-informacao/participacao-social/conselhos-e-orgaos-colegiados/comissao-tripartite-partitaria-permanente/normas-regulamentadora/normas-regulamentadoras-vigentes/nr-01-atualizada-2024-ii.pdf"
+    },
+    {
+      "id": "nr_05_mte",
+      "bloco": "ESPECIFICOS",
+      "topico_edital": "SEGURANCA_TRABALHO_NRS",
+      "diploma_legal": "NR-05 (CIPA - Comissao Interna de Prevencao de Acidentes)",
+      "formato": "pdf",
+      "source_url": "https://www.gov.br/trabalho-e-emprego/pt-br/acesso-a-informacao/participacao-social/conselhos-e-orgaos-colegiados/comissao-tripartite-partitaria-permanente/arquivos/normas-regulamentadoras/nr-05-atualizada-2022.pdf"
+    },
+    {
+      "id": "nr_06_mte",
+      "bloco": "ESPECIFICOS",
+      "topico_edital": "SEGURANCA_TRABALHO_NRS",
+      "diploma_legal": "NR-06 (Equipamento de Protecao Individual - EPI)",
+      "formato": "pdf",
+      "source_url": "https://www.gov.br/trabalho-e-emprego/pt-br/acesso-a-informacao/participacao-social/conselhos-e-orgaos-colegiados/comissao-tripartite-partitaria-permanente/normas-regulamentadora/normas-regulamentadoras-vigentes/NR06atualizada2023.pdf"
+    },
+    {
+      "id": "nr_17_mte",
+      "bloco": "ESPECIFICOS",
+      "topico_edital": "SEGURANCA_TRABALHO_NRS",
+      "diploma_legal": "NR-17 (Ergonomia)",
+      "formato": "html",
+      "source_url": "https://www.gov.br/trabalho-e-emprego/pt-br/acesso-a-informacao/participacao-social/conselhos-e-orgaos-colegiados/comissao-tripartite-partitaria-permanente/normas-regulamentadora/normas-regulamentadoras-vigentes/norma-regulamentadora-no-17-nr-17"
+    },
+    {
+      "id": "sintese_portugues",
+      "bloco": "BASICOS",
+      "topico_edital": "LINGUA_PORTUGUESA",
+      "diploma_legal": "Ficha Tecnica - Lingua Portuguesa (Edital CMC Cargo 201)",
+      "formato": "markdown",
+      "local_path": "data/docs_sintese/lingua_portuguesa.md",
+      "source_url": "https://selecon-mt.selecao.net.br/informacoes/102/"
+    },
+    {
+      "id": "sintese_rlm",
+      "bloco": "BASICOS",
+      "topico_edital": "RACIOCINIO_LOGICO",
+      "diploma_legal": "Ficha Tecnica - Raciocinio Logico-Matematico",
+      "formato": "markdown",
+      "local_path": "data/docs_sintese/raciocinio_logico.md",
+      "source_url": "https://selecon-mt.selecao.net.br/informacoes/102/"
+    },
+    {
+      "id": "sintese_informatica",
+      "bloco": "BASICOS",
+      "topico_edital": "NOCOES_INFORMATICA",
+      "diploma_legal": "Ficha Tecnica - Nocoes de Informatica",
+      "formato": "markdown",
+      "local_path": "data/docs_sintese/nocoes_informatica.md",
+      "source_url": "https://selecon-mt.selecao.net.br/informacoes/102/"
+    },
+    {
+      "id": "sintese_historia_geo_mt",
+      "bloco": "GERAIS",
+      "topico_edital": "HISTORIA_GEOGRAFIA_MT",
+      "diploma_legal": "Ficha Tecnica - Historia e Geografia de Mato Grosso e Cuiaba",
+      "formato": "markdown",
+      "local_path": "data/docs_sintese/historia_geografia_mt.md",
+      "source_url": "https://selecon-mt.selecao.net.br/informacoes/102/"
+    },
+    {
+      "id": "sintese_redacao_oficial",
+      "bloco": "ESPECIFICOS",
+      "topico_edital": "REDACAO_OFICIAL_PR",
+      "diploma_legal": "Manual de Redacao da Presidencia da Republica (3a ed., 2018 - Sintese)",
+      "formato": "markdown",
+      "local_path": "data/docs_sintese/redacao_oficial_pr.md",
+      "source_url": "https://selecon-mt.selecao.net.br/informacoes/102/"
+    },
+    {
+      "id": "sintese_arquivologia_ttd",
+      "bloco": "ESPECIFICOS",
+      "topico_edital": "ARQUIVOLOGIA_TTD",
+      "diploma_legal": "Portaria MJSP/AN n. 47/2020 e Gestao Documental (Sintese)",
+      "formato": "markdown",
+      "local_path": "data/docs_sintese/arquivologia_ttd.md",
+      "source_url": "https://basedeconhecimento.cgu.gov.br/handle/1/7360"
+    },
+    {
+      "id": "sintese_plano_cargos_cmc",
+      "bloco": "BASICOS",
+      "topico_edital": "LC_235_LC_609",
+      "diploma_legal": "LC n. 235/2011 e LC n. 609/2026 (Plano de Cargos CMC - Sintese)",
+      "formato": "markdown",
+      "local_path": "data/docs_sintese/plano_cargos_cmc.md",
+      "source_url": "https://legislativo.camaracuiaba.mt.gov.br/legislacao/"
+    }
+  ]
+}
+

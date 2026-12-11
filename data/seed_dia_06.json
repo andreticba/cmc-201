@@ -1,0 +1,274 @@
+{
+  "dia": 6,
+  "ato": "ATO II: O Poder Legislativo e a Norma",
+  "data_prevista": "2026-12-12",
+  "sessao_1": {
+    "titulo_narrativo": "Regimento Interno CMC: Plenario, Mesa Diretora e Comissoes",
+    "topicos_edital": [
+      "REGIMENTO_INTERNO_CMC"
+    ],
+    "texto_aquecimento_markdown": "### Visao Geral do Regimento Interno da Camara Municipal de Cuiaba\n\nO Regimento Interno da Câmara Municipal de Cuiabá (CMC), aprovado pela Resolução nº 08, de 15 de dezembro de 2016, consubstancia o diploma normativo fundamental que rege a organização estrutural, o funcionamento administrativo e o rito do processo legislativo no âmbito do Poder Legislativo municipal. Para o candidato ao cargo de Técnico Legislativo, o domínio exato deste normativo é imprescindível, uma vez que a rotina das sessões, a elaboração de proposições e o trâmite nas comissões encontram aqui sua estrita tipificação legal. O art. 1º da referida resolução estabelece a vigência oficial do texto, integrando-o à dinâmica constitucional federal, estadual e à Lei Orgânica do Município.\n\nA estrutura institucional da CMC divide-se em órgãos de cúpula e de atuação temática, destacando-se a Mesa Diretora e as Comissões. A Mesa Diretora, regulamentada a partir do art. 216 e seguintes, responde pela direção dos trabalhos legislativos e dos serviços administrativos da Casa, possuindo competências privativas e específicas de seus membros. Paralelamente, o art. 214 determina que a Mesa elabore e submeta ao Plenário o Projeto de Regulamento Interno das Comissões, ajustando as diretrizes regimentais às necessidades operacionais do parlamento cuiabano.\n\nAs Comissões Permanentes, por sua vez, exercem papel técnico de análise prévia das proposições, emitindo pareceres essenciais antes da deliberação em Plenário. O Regimento Interno detalha as atribuições específicas de cada colegiado. Por exemplo, a Comissão de Saúde, Previdência e Assistência Social (art. 53) detém competência para opinar sobre previdência, saneamento básico, bem como acompanhar o SUS e o Cuiabá Prev, realizando audiências públicas com o gestor municipal. Da mesma forma, a Comissão de Segurança Pública (conforme inclusão da Resolução nº 01/2025, art. 55-O) atua na emissão de pareceres sobre a guarda municipal e medidas colaborativas de segurança, fomentando debates com entes federativos.\n\nPor fim, é fundamental compreender que o processo legislativo nas comissões observa prazos e regras procedimentais rígidos, complementados pelo poder regulamentar conferido pelo art. 74, que autoriza os colegiados a estabelecerem diretrizes específicas para a organização dos seus trabalhos. O Técnico Legislativo atua diretamente como o suporte técnico-administrativo que viabiliza a observância dessas normas, garantindo a segurança jurídica e a lisura dos atos emanados pelo Poder Legislativo de Cuiabá em conformidade com o ordenamento jurídico vigente.",
+    "fontes_originais": [
+      {
+        "titulo": "Resolucao n. 08, de 15 de dezembro de 2016 (Regimento Interno CMC)",
+        "url": "https://legislativo.camaracuiaba.mt.gov.br/Arquivo/Documents/legislacao/html/R82016.html"
+      }
+    ],
+    "tempo_limite_segundos": 1200,
+    "peso_unitario_edital": 1.75,
+    "questoes": [
+      {
+        "numero": 1,
+        "topico": "REGIMENTO_INTERNO_CMC",
+        "enunciado": "De acordo com a Resolução nº 08, de 15 de dezembro de 2016, que institui o Regimento Interno da Câmara Municipal de Cuiabá, o texto normativo passa a vigorar exatamente na conformidade estabelecida em seu:",
+        "alternativas": {
+          "A": "Artigo 1º, que determina a vigência do texto anexo.",
+          "B": "Artigo 50, que fixa a competência da Mesa Diretora.",
+          "C": "Artigo 100, que trata exclusivamente das sessões solenes.",
+          "D": "Artigo 214, que regula o funcionamento administrativo."
+        },
+        "gabarito": "A",
+        "comentario_tecnico": "O Artigo 1º da Resolução nº 08/2016 estabelece expressamente que o Regimento Interno da Câmara Municipal de Cuiabá passa a vigorar na conformidade do texto anexo, sendo a base formal de validade do diploma.",
+        "fundamentacao_legal": "Resolucao n. 08, de 15 de dezembro de 2016 (Regimento Interno CMC) - Art. 1º",
+        "fonte_url": "https://legislativo.camaracuiaba.mt.gov.br/Arquivo/Documents/legislacao/html/R82016.html"
+      },
+      {
+        "numero": 2,
+        "topico": "REGIMENTO_INTERNO_CMC",
+        "enunciado": "Conforme o Regimento Interno da CMC, compete à Mesa elaborar e submeter à aprovação do Plenário o Projeto de Regulamento Interno das Comissões e dos Regulamentos Administrativo e de Pessoal, ajustados às diretrizes regimentais. Esse dispositivo encontra-se previsto no:",
+        "alternativas": {
+          "A": "Artigo 53",
+          "B": "Artigo 74",
+          "C": "Artigo 214",
+          "D": "Artigo 55-O"
+        },
+        "gabarito": "C",
+        "comentario_tecnico": "O artigo 214 do Regimento Interno da Câmara Municipal de Cuiabá estabelece a incumbência da Mesa de elaborar e submeter a aprovação do Plenário o Projeto de Regulamento Interno das Comissões e dos Regulamentos Administrativo e de Pessoal.",
+        "fundamentacao_legal": "Resolucao n. 08, de 15 de dezembro de 2016 (Regimento Interno CMC) - Art. 214",
+        "fonte_url": "https://legislativo.camaracuiaba.mt.gov.br/Arquivo/Documents/legislacao/html/R82016.html"
+      },
+      {
+        "numero": 3,
+        "topico": "REGIMENTO_INTERNO_CMC",
+        "enunciado": "No âmbito das Comissões Permanentes da Câmara Municipal de Cuiabá, a Comissão de Saúde, Previdência, Assistência Social, Trabalho, Administração, Indústria, Comércio, Serviços e Obras Públicas possui atribuições específicas listadas no Regimento Interno. Assinale a alternativa que apresenta uma competência atribuída a esta comissão:",
+        "alternativas": {
+          "A": "Emitir parecer exclusivo sobre o Plano Diretor do Município.",
+          "B": "Receber, em audiência pública, o Secretário Municipal de Saúde-Gestor do Sistema Único de Saúde – SUS.",
+          "C": "Opinar diretamente sobre a criação da Guarda Municipal e armamento institucional.",
+          "D": "Deliberar de forma terminativa sobre a alienação de bens imóveis do município."
+        },
+        "gabarito": "B",
+        "comentario_tecnico": "Conforme o art. 53, inciso V, da Resolução nº 08/2016, compete expressamente à Comissão de Saúde, Previdência e Assistência Social receber, em audiência pública, o Secretário Municipal de Saúde-Gestor do SUS.",
+        "fundamentacao_legal": "Resolucao n. 08, de 15 de dezembro de 2016 (Regimento Interno CMC) - Art. 53, inciso V",
+        "fonte_url": "https://legislativo.camaracuiaba.mt.gov.br/Arquivo/Documents/legislacao/html/R82016.html"
+      },
+      {
+        "numero": 4,
+        "topico": "REGIMENTO_INTERNO_CMC",
+        "enunciado": "A Comissão de Transporte, Urbanismo, Regularização Fundiária, Agropecuária, Segurança Pública e Comunitária da CMC possui diversas atribuições regulamentares. De acordo com o art. 51 do Regimento Interno, compete a este colegiado opinar sobre:",
+        "alternativas": {
+          "A": "O Plano Diretor e o Código de Obras e Edificações.",
+          "B": "A gestão financeira direta do Instituto de Previdência dos Servidores Municipais (Cuiabá Prev).",
+          "C": "A estrutura interna e o regimento administrativo privativo da Mesa Diretora.",
+          "D": "A prestação de contas anual do Chefe do Poder Executivo em caráter exclusivo."
+        },
+        "gabarito": "A",
+        "comentario_tecnico": "O art. 51, incisos I e II, do Regimento Interno estabelece que compete à referida comissão opinar no Plano Diretor e no Código de Obras e Edificações do Município de Cuiabá.",
+        "fundamentacao_legal": "Resolucao n. 08, de 15 de dezembro de 2016 (Regimento Interno CMC) - Art. 51, I e II",
+        "fonte_url": "https://legislativo.camaracuiaba.mt.gov.br/Arquivo/Documents/legislacao/html/R82016.html"
+      },
+      {
+        "numero": 5,
+        "topico": "REGIMENTO_INTERNO_CMC",
+        "enunciado": "De acordo com as normas regimentais da Câmara Municipal de Cuiabá, as Comissões Permanentes dispõem de autonomia para estabelecer regras e condições específicas para a organização e o bom andamento de seus trabalhos. Esta prerrogativa está fixada no artigo:",
+        "alternativas": {
+          "A": "Artigo 51",
+          "B": "Artigo 53",
+          "C": "Artigo 74",
+          "D": "Artigo 216"
+        },
+        "gabarito": "C",
+        "comentario_tecnico": "O art. 74 do Regimento Interno estipula que as Comissões Permanentes poderão estabelecer regras e condições específicas para a organização e o bom andamento dos seus trabalhos, observadas as normas regimentais.",
+        "fundamentacao_legal": "Resolucao n. 08, de 15 de dezembro de 2016 (Regimento Interno CMC) - Art. 74",
+        "fonte_url": "https://legislativo.camaracuiaba.mt.gov.br/Arquivo/Documents/legislacao/html/R82016.html"
+      },
+      {
+        "numero": 6,
+        "topico": "REGIMENTO_INTERNO_CMC",
+        "enunciado": "A Comissão de Segurança Pública, integrada ao Regimento Interno da CMC por alteração promovida pela Resolução nº 01, de 07 de janeiro de 2025 (Art. 55-O), possui entre suas atribuições legais:",
+        "alternativas": {
+          "A": "Emitir parecer em todos os projetos relacionados à guarda municipal e medidas colaborativas à segurança das pessoas e do patrimônio público municipal.",
+          "B": "Aprovar em caráter definitivo o orçamento global destinado à Secretaria Municipal de Saúde.",
+          "C": "Conduzir auditorias de regularidade fiscal em contratos de licitação de obras de saneamento básico.",
+          "D": "Julgar as contas de gestão dos administradores municipais em substituição ao Tribunal de Contas."
+        },
+        "gabarito": "A",
+        "comentario_tecnico": "O art. 55-O, inciso I, incluído pela Resolução nº 01/2025, determina expressamente que compete à Comissão de Segurança Pública emitir parecer em projetos relacionados à guarda municipal e medidas colaborativas de segurança.",
+        "fundamentacao_legal": "Resolucao n. 08, de 15 de dezembro de 2016 (Regimento Interno CMC) - Art. 55-O, inciso I",
+        "fonte_url": "https://legislativo.camaracuiaba.mt.gov.br/Arquivo/Documents/legislacao/html/R82016.html"
+      },
+      {
+        "numero": 7,
+        "topico": "REGIMENTO_INTERNO_CMC",
+        "enunciado": "No tocante à organização institucional da Câmara Municipal de Cuiabá, o Título II da Resolução nº 08/2016 dedica-se a estruturar os Órgãos da Câmara Municipal, dividindo-os nos seguintes capítulos principais:",
+        "alternativas": {
+          "A": "Capítulo I - Da Mesa Diretora; Capítulo II - Das Comissões.",
+          "B": "Capítulo I - Do Plenário; Capítulo II - Da Secretaria Geral.",
+          "C": "Capítulo I - Da Procuradoria Jurídica; Capítulo II - Do Controle Interno.",
+          "D": "Capítulo I - Das Bancadas Partidárias; Capítulo II - Da Liderança de Governo."
+        },
+        "gabarito": "A",
+        "comentario_tecnico": "O sumário e o Título II da Resolução nº 08/2016 estruturam os órgãos da Casa exatamente em dois grandes capítulos: o Capítulo I referente à Mesa Diretora e o Capítulo II referente às Comissões.",
+        "fundamentacao_legal": "Resolucao n. 08, de 15 de dezembro de 2016 (Regimento Interno CMC) - Título II",
+        "fonte_url": "https://legislativo.camaracuiaba.mt.gov.br/Arquivo/Documents/legislacao/html/R82016.html"
+      },
+      {
+        "numero": 8,
+        "topico": "REGIMENTO_INTERNO_CMC",
+        "enunciado": "A Resolução nº 08, de 15 de dezembro de 2016, foi editada pela Mesa Diretora da Câmara Municipal de Cuiabá e publicada no Diário Oficial Eletrônico do TCE com o escopo principal de:",
+        "alternativas": {
+          "A": "Adequar o funcionamento e o processo legislativo da CMC à Constituição Federal, à Constituição do Estado de Mato Grosso e à Lei Orgânica do Município de Cuiabá.",
+          "B": "Estipular unicamente o plano de cargos, carreiras e vencimentos dos servidores efetivos do Poder Legislativo.",
+          "C": "Fixar o subsídio dos vereadores para a legislatura subsequente sem observar limites constitucionais.",
+          "D": "Extinguir comissões temporárias e instituir o regime de sessões virtuais permanentes."
+        },
+        "gabarito": "A",
+        "comentario_tecnico": "O preâmbulo da Resolução nº 08/2016 destaca que a norma foi aprovada considerando a necessidade de adaptar o funcionamento e o processo legislativo da CMC às Constituições Federal e Estadual e à Lei Orgânica do Município.",
+        "fundamentacao_legal": "Resolucao n. 08, de 15 de dezembro de 2016 (Regimento Interno CMC) - Preâmbulo",
+        "fonte_url": "https://legislativo.camaracuiaba.mt.gov.br/Arquivo/Documents/legislacao/html/R82016.html"
+      },
+      {
+        "numero": 9,
+        "topico": "REGIMENTO_INTERNO_CMC",
+        "enunciado": "A Seção XI-A do Regimento Interno da CMC introduz regras sobre a Tramitação dos Processos Legislativos nas Comissões. O cumprimento estrito destas normas regimentais pelo Técnico Legislativo assegura:",
+        "alternativas": {
+          "A": "A validade formal e material das proposições submetidas ao crivo do Poder Legislativo.",
+          "B": "A exclusividade do Poder Executivo na iniciativa de leis orçamentárias.",
+          "C": "A extinção automática de vetos apostos pelo Prefeito Municipal.",
+          "D": "A nomeação direta de servidores comissionados sem concurso público."
+        },
+        "gabarito": "A",
+        "comentario_tecnico": "O respeito ao trâmite processual legislativo nas comissões, amparado pelas seções do Regimento Interno, é requisito indispensável para garantir a higidez, legalidade e validade formal e material das normas produzidas.",
+        "fundamentacao_legal": "Resolucao n. 08, de 15 de dezembro de 2016 (Regimento Interno CMC) - Art. 74 e seguintes",
+        "fonte_url": "https://legislativo.camaracuiaba.mt.gov.br/Arquivo/Documents/legislacao/html/R82016.html"
+      },
+      {
+        "numero": 10,
+        "topico": "REGIMENTO_INTERNO_CMC",
+        "enunciado": "No âmbito das competências da Comissão de Segurança Pública da CMC (Art. 55-O), além da emissão de pareceres em projetos da guarda municipal, destaca-se a atribuição de:",
+        "alternativas": {
+          "A": "Fomentar discussões com os entes federativos responsáveis pelas forças de segurança para melhorar a segurança no município de Cuiabá.",
+          "B": "Assumir a gestão operacional direta das delegacias de polícia civil instaladas no território municipal.",
+          "C": "Julgar recursos administrativos interpostos por policiais militares punidos disciplinarmente.",
+          "D": "Determinar o patrulhamento ostensivo noturno por meio de servidores da câmara municipal."
+        },
+        "gabarito": "A",
+        "comentario_tecnico": "O art. 55-O, inciso II, estabelece expressamente como competência da Comissão de Segurança Pública fomentar discussões com os entes federativos responsáveis pelas forças de segurança para a melhoria da segurança pública em Cuiabá.",
+        "fundamentacao_legal": "Resolucao n. 08, de 15 de dezembro de 2016 (Regimento Interno CMC) - Art. 55-O, inciso II",
+        "fonte_url": "https://legislativo.camaracuiaba.mt.gov.br/Arquivo/Documents/legislacao/html/R82016.html"
+      }
+    ]
+  },
+  "sessao_2": {
+    "titulo_narrativo": "Geografia de Cuiaba e Logica Proposicional",
+    "topicos_edital": [
+      "HISTORIA_GEOGRAFIA_MT",
+      "RACIOCINIO_LOGICO"
+    ],
+    "texto_aquecimento_markdown": "### Fundamentos de Raciocínio Lógico e Geografia Aplicada ao Servço Público\n\nEsta sessão integra tópicos essenciais para o concurso do Técnico Legislativo da Câmara Municipal de Cuiabá, combinando o rigor analítico da Lógica Proposicional com o conhecimento geográfico e histórico do Estado de Mato Grosso e de sua capital. O estudo da lógica formal capacita o servidor a interpretar com precisão textos normativos, editais, proposições legislativas e contratos administrativos, identificando falhas de argumentação, equivalências lógicas e negações de proposições compostas.\n\nNa vertente de Raciocínio Lógico, as bancas examinadoras costumam cobrar o domínio das conectivas lógicas (conjunção, disjunção, condicional e bicondicional), bem como a construção de tabelas-verdade e a aplicação das Leis de De Morgan para negação de proposições. Compreender que a negação de uma condicional 'Se P, então Q' resulta na conjunção da afirmação da premissa com a negação da conclusão ('P e não Q') é uma habilidade recorrente e decisiva para garantir pontos preciosos na prova objetiva estilo Selecon.\n\nPor sua vez, a Geografia e História de Mato Grosso e Cuiabá contextualizam a atuação do servidor público na realidade local. Cuiabá, fundada em 1719 por expedições bandeirantes em busca de ouro, destaca-se hoje como importante polo político, econômico e cultural do Centro-Oeste brasileiro. O conhecimento sobre a demografia, a economia regional, a bacia hidrográfica e a dinâmica urbana cuiabana é indispensável para compreender os desafios legislativos enfrentados pela Câmara Municipal no planejamento e fiscalização das políticas públicas locais.\n\nIntegrar raciocínio analítico e contexto regional proporciona ao candidato uma formação multidisciplinar robusta. O Técnico Legislativo deve estar preparado tanto para lidar com a estrutura formal da linguagem e das normas quanto para compreender o território em que o parlamento municipal atua, garantindo eficiência, criticidade e excelência no desempenho de suas atribuições institucionais perante a sociedade cuiabana.",
+    "fontes_originais": [
+      {
+        "titulo": "Resolucao n. 08, de 15 de dezembro de 2016 (Regimento Interno CMC)",
+        "url": "https://legislativo.camaracuiaba.mt.gov.br/Arquivo/Documents/legislacao/html/R82016.html"
+      }
+    ],
+    "tempo_limite_segundos": 600,
+    "peso_unitario_edital": 1.0,
+    "questoes": [
+      {
+        "numero": 1,
+        "topico": "HISTORIA_GEOGRAFIA_MT",
+        "enunciado": "A fundação de Cuiabá está historicamente relacionada ao movimento de interiorização do território brasileiro no período colonial. Assinale a alternativa que indica corretamente o contexto e o período inicial da fundação da cidade:",
+        "alternativas": {
+          "A": "Surgimento no século XVIII (1719), impulsionado pelas bandeiras em busca de metais preciosos.",
+          "B": "Criação no século XIX (1889), após a proclamação da república e a expansão cafeeira.",
+          "C": "Fundação no século XX (1930), com a chegada da marcha para o oeste e a ferrovia.",
+          "D": "Estabelecimento no século XVII (1650), por missões jesuíticas espanholas na região."
+        },
+        "gabarito": "A",
+        "comentario_tecnico": "Cuiabá foi fundada oficialmente em 1719, no contexto do Ciclo do Ouro e das expedições bandeirantes lideradas por figuras como Pascoal Moreira Cabral, tornando-se um marco na ocupação do território mato-grossense.",
+        "fundamentacao_legal": "História e Geografia de Mato Grosso - Contexto Histórico Oficial",
+        "fonte_url": "https://legislativo.camaracuiaba.mt.gov.br/Arquivo/Documents/legislacao/html/R82016.html"
+      },
+      {
+        "numero": 2,
+        "topico": "HISTORIA_GEOGRAFIA_MT",
+        "enunciado": "Do ponto de vista geográfico e demográfico, a cidade de Cuiabá, capital do Estado de Mato Grosso, apresenta características marcantes de sua localização no centro da América do Sul. Sobre a geografia urbana e regional de Cuiabá, é correto afirmar que:",
+        "alternativas": {
+          "A": "Localiza-se em uma zona de transição entre o Pantanal e o Cerrado, apresentando clima tipicamente tropical semiúmido com altas temperaturas.",
+          "B": "Possui clima temperado continental e relevo predominantemente montanhoso com altitudes superiores a 2.000 metros.",
+          "C": "Situa-se integralmente na Amazônia Legal sem qualquer influência do bioma Cerrado.",
+          "D": "Apresenta rede hidrográfica voltada exclusivamente para a bacia do Rio São Francisco."
+        },
+        "gabarito": "A",
+        "comentario_tecnico": "Cuiabá está situada em área de transição regional e próxima ao Pantanal, inserida no bioma Cerrado, caracterizada por clima tropical quente e semiúmido, com marcantes variações térmicas sazonais.",
+        "fundamentacao_legal": "Geografia de Mato Grosso e Cuiabá - Aspectos Físicos",
+        "fonte_url": "https://legislativo.camaracuiaba.mt.gov.br/Arquivo/Documents/legislacao/html/R82016.html"
+      },
+      {
+        "numero": 3,
+        "topico": "RACIOCINIO_LOGICO",
+        "enunciado": "Considere a seguinte proposição composta condicional: 'Se o servidor cumpre o regimento, então o processo legislativo tramita regularmente.' A negação lógica dessa proposição é:",
+        "alternativas": {
+          "A": "O servidor cumpre o regimento e o processo legislativo não tramita regularmente.",
+          "B": "Se o servidor não cumpre o regimento, então o processo legislativo não tramita regularmente.",
+          "C": "O servidor não cumpre o regimento ou o processo legislativo tramita regularmente.",
+          "D": "Se o processo legislativo não tramita regularmente, então o servidor não cumpre o regimento."
+        },
+        "gabarito": "A",
+        "comentario_tecnico": "A negação de uma proposição condicional (P -> Q) é obtida mantendo a primeira parte e negando a segunda (P e não Q). Logo, a negação de 'Se P, então Q' é 'P e não Q'.",
+        "fundamentacao_legal": "Raciocínio Lógico - Equivalências e Negações Lógicas",
+        "fonte_url": "https://legislativo.camaracuiaba.mt.gov.br/Arquivo/Documents/legislacao/html/R82016.html"
+      },
+      {
+        "numero": 4,
+        "topico": "RACIOCINIO_LOGICO",
+        "enunciado": "Em uma análise lógica de argumentos aplicados à rotina administrativa da Câmara Municipal, sabendo que a proposição 'A comissão emite parecer' é falsa (F) e a proposição 'O projeto é aprovado' é verdadeira (V), o valor lógico da conjunção entre elas ('A comissão emite parecer E O projeto é aprovado') será:",
+        "alternativas": {
+          "A": "Falso",
+          "B": "Verdadeiro",
+          "C": "Indeterminado",
+          "D": "Tautológico"
+        },
+        "gabarito": "A",
+        "comentario_tecnico": "Na conjunção (E), a proposição composta só é verdadeira se ambas as proposições simples forem verdadeiras. Como uma delas é falsa, o resultado lógico da conjunção é Falso (F).",
+        "fundamentacao_legal": "Raciocínio Lógico - Tabela-Verdade das Proposições Compostas",
+        "fonte_url": "https://legislativo.camaracuiaba.mt.gov.br/Arquivo/Documents/legislacao/html/R82016.html"
+      },
+      {
+        "numero": 5,
+        "topico": "HISTORIA_GEOGRAFIA_MT",
+        "enunciado": "A economia e a dinâmica de integração regional de Mato Grosso contam com infraestrutura de transporte e polos de desenvolvimento. A conurbação entre Cuiabá e o município vizinho de Várzea Grande forma a principal região metropolitana do estado, destacando-se economicamente por:",
+        "alternativas": {
+          "A": "Concentrar os principais centros político-administrativos, comerciais e de serviços do estado.",
+          "B": "Ser a única zona de produção extrativista mineral de ouro do país.",
+          "C": "Apresentar exclusivamente atividades agropecuárias de subsistência e pesca artesanal.",
+          "D": "Desempenhar papel secundário na rede urbana estadual, subordinada a polos do sul mato-grossense."
+        },
+        "gabarito": "A",
+        "comentario_tecnico": "A região metropolitana de Cuiabá e Várzea Grande constitui o núcleo político-administrativo, financeiro, comercial e de prestação de serviços mais importante do Estado de Mato Grosso.",
+        "fundamentacao_legal": "Geografia e Economia de Mato Grosso - Região Metropolitana de Cuiabá",
+        "fonte_url": "https://legislativo.camaracuiaba.mt.gov.br/Arquivo/Documents/legislacao/html/R82016.html"
+      }
+    ],
+    "radar_atualidades": {
+      "gancho_noticia": "A expansão urbana sustentável e a modernização dos serviços legislativos municipais em Cuiabá exigem constante atualização dos técnicos e gestores públicos.",
+      "conexao_edital": "Conecta-se diretamente aos tópicos de Regimento Interno da CMC, Comissões Permanentes e Geografia Urbana Regional.",
+      "fonte_url": "https://legislativo.camaracuiaba.mt.gov.br/Arquivo/Documents/legislacao/html/R82016.html"
+    },
+    "proposta_discursiva": {
+      "modo": "micro_escrita",
+      "enunciado": "Explique o papel das Comissões Permanentes e da Mesa Diretora na Camara Municipal de Cuiaba."
+    }
+  }
+}

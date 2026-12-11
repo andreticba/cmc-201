@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-# ingest_legislacao.py | Vitalia Kit v0.0.1 | 06-12-2026 21:12(GMT-04:00)
+# ingest_legislacao.py | Vitalia Kit v0.0.1 | 11-12-2026 17:09(GMT-04:00)
 """Pipeline didatico de ingestao de legislacao para PostgreSQL pgvector(768) usando Ollama.
 
 Guia rapido para desenvolvedores juniores:
@@ -217,6 +217,41 @@ def chunk_by_artigo(text: str, max_chars: int = 1200, default_ref: str = "") -> 
     return [c for c in all_chunks if c.conteudo.strip()]
 
 
+def chunk_by_markdown(text: str, max_chars: int = 1200, default_ref: str = "") -> list[ArticleChunk]:
+    """Segmenta fichas tecnicas Markdown por secoes (## / ###), descartando secoes vazias."""
+    heading_re = re.compile(r"^\s{0,3}#{2,3}\s+(.+?)\s*$")
+    chunks: list[ArticleChunk] = []
+    current_title = default_ref
+    current_lines: list[str] = []
+
+    def flush_section() -> None:
+        nonlocal current_lines
+        body = "\n".join(current_lines).strip()
+        current_lines = []
+        if not body:
+            return
+        ref = current_title or default_ref
+        if len(body) <= max_chars:
+            chunks.append(ArticleChunk(referencia_artigo=ref, conteudo=body, pagina_inicio=None, pagina_fim=None))
+            return
+        for part in chunk_text(body, max_chars=max_chars, overlap=150):
+            chunks.append(ArticleChunk(referencia_artigo=ref, conteudo=part, pagina_inicio=None, pagina_fim=None))
+
+    for raw_line in text.splitlines():
+        m = heading_re.match(raw_line)
+        if m:
+            flush_section()
+            current_title = m.group(1).strip()
+            continue
+        if raw_line.lstrip().startswith("# ") and not current_lines and not current_title:
+            # Ignora titulo H1 solitario antes da primeira secao ##
+            continue
+        current_lines.append(raw_line)
+
+    flush_section()
+    return chunks
+
+
 def fetch_ollama_embedding(text: str, base_url: str, model: str) -> list[float]:
     """Solicita o vetor de 768 dimensoes ao container Ollama via POST /api/embed."""
     url = f"{base_url.rstrip('/')}/api/embed"
@@ -306,6 +341,8 @@ def ingest_single_document(
 
     if chunk_mode == "artigo":
         chunks = chunk_by_artigo(text, default_ref=referencia)
+    elif chunk_mode == "markdown":
+        chunks = chunk_by_markdown(text, default_ref=referencia)
     else:
         chunks = [
             ArticleChunk(referencia_artigo=referencia, conteudo=c, pagina_inicio=None, pagina_fim=None)
@@ -390,9 +427,9 @@ Exemplos de uso:
     parser.add_argument("--source-url", default="", help="URL exata da fonte oficial original (FR-010).")
     parser.add_argument(
         "--chunk-mode",
-        choices=["artigo", "janela"],
+        choices=["artigo", "janela", "markdown", "auto"],
         default="artigo",
-        help="Estrategia de segmentacao: 'artigo' (padrao) ou 'janela' (fixa 1200 chars).",
+        help="Estrategia de segmentacao: 'artigo', 'janela', 'markdown' ou 'auto' (por formato do manifesto).",
     )
     parser.add_argument(
         "--norm-dir",
@@ -432,6 +469,9 @@ def main(argv: list[str] | None = None) -> int:
             if not norm_file.exists():
                 print(f"ERRO: Arquivo normalizado ausente ({norm_file}). Rode fetch_legislacao.py antes.", file=sys.stderr)
                 return 1
+            effective_mode = args.chunk_mode
+            if effective_mode == "auto":
+                effective_mode = "markdown" if fonte.get("formato", "").lower() == "markdown" else "artigo"
             total, ins, skp = ingest_single_document(
                 file_path=norm_file,
                 bloco=fonte["bloco"],
@@ -439,7 +479,7 @@ def main(argv: list[str] | None = None) -> int:
                 diploma_legal=fonte["diploma_legal"],
                 source_url=fonte["source_url"],
                 referencia=args.referencia,
-                chunk_mode=args.chunk_mode,
+                chunk_mode=effective_mode,
                 database_url=database_url,
                 ollama_url=ollama_url,
                 embed_model=embed_model,

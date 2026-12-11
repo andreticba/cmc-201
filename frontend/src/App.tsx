@@ -41,7 +41,15 @@ export default function App() {
       try {
         const resp = await fetch(`/data/seed_dia_${diaPad}.json`);
         if (!resp.ok) {
-          throw new Error(`HTTP ${resp.status}`);
+          throw new Error(
+            resp.status === 404
+              ? `Pacote do Dia ${diaPad} ainda nao foi gerado.`
+              : `HTTP ${resp.status}`
+          );
+        }
+        const contentType = resp.headers?.get?.("content-type") ?? "";
+        if (contentType && !contentType.toLowerCase().includes("application/json")) {
+          throw new Error(`Pacote do Dia ${diaPad} ainda nao foi gerado.`);
         }
         const raw = await resp.json();
         const valid = assertValidSeed(raw);

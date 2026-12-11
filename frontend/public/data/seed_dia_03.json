@@ -1,0 +1,277 @@
+{
+  "dia": 3,
+  "ato": "ATO I: A Casa e o Servidor",
+  "data_prevista": "2026-12-09",
+  "sessao_1": {
+    "titulo_narrativo": "Controle da Administracao, Improbidade e Transparencia",
+    "topicos_edital": [
+      "IMPROBIDADE_8429",
+      "LAI_12527",
+      "DIREITO_CONSTITUCIONAL"
+    ],
+    "texto_aquecimento_markdown": "### Controle da Administracao, Improbidade e Transparencia na Gestao Publica\n\nO estudo do controle da administracao publica e dos mecanismos de transparencia e fundamental para o cargo de Tecnico Legislativo da Camara Municipal. A legislacao brasileira estabelece pilares rigorosos para assegurar que a gestao dos recursos publicos ocorra em estrita observancia aos principios constitucionais da legalidade, impessoalidade, moralidade, publicidade e eficiencia. A Lei de Acesso a Informacao (Lei n. 12.527/2011) consagra a publicidade como preceito geral e o sigilo como excecao, impondo aos orgaos e entidades o dever de garantir a gestao transparente da informacao, propiciando amplo acesso a ela e sua divulgacao proativa, independentemente de solicitacoes dos cidadaos.\n\nNo ambito do servidor publico e da probidade administrativa, a atuacao legislativa e administrativa deve ser pautada pela etica e pela preservacao do erario. A protecao da informacao abrange nao apenas a transparencia, mas tambem a salvaguarda de dados sigilosos e pessoais, garantindo-se atributos essenciais como disponibilidade, autenticidade e integridade. O Tecnico Legislativo atua diretamente na interface com o cidadao e na guarda de documentos oficiais, devendo conhecer profundamente os deveres impostos pela normativa de transparencia para evitar responsabilizacoes civis, administrativas e penais decorrentes de acoes ou omissoes contrarias ao interesse publico.\n\nO desenvolvimento do controle social e o fomento a cultura de transparencia dependem diretamente da utilizacao eficiente de tecnologias da informacao e de canais adequados de atendimento. Os orgaos publicos devem assegurar que os procedimentos administrativos respeitem os prazos legais e facilitem o exercicio dos direitos fundamentais de peticao e de obtencao de certidoes. A observancia estrita dessas diretrizes fortalece a credibilidade institucional do Poder Legislativo municipal perante a sociedade, consolidando um ambiente de governanca aberta e participativa.\n\nPor fim, a aplicacao pratica da legislacao de transparencia e improbidade exige constante atualizacao e compreensao sistematica por parte dos candidatos. A banca Instituto Selecon costuma cobrar a letra da lei associada a situacoes praticas do cotidiano administrativo, exigindo do futuro servidor a capacidade de diferenciar as hipoteses de acesso restrito, os principios aplicaveis e as consequencias juridicas do descumprimento das normas de regencia. O dominio desses topicos assegura um diferencial competitivo decisivo na prova.",
+    "fontes_originais": [
+      {
+        "titulo": "Lei n. 12.527/2011 (Lei de Acesso a Informacao)",
+        "url": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2011/lei/l12527.htm"
+      }
+    ],
+    "tempo_limite_segundos": 1200,
+    "peso_unitario_edital": 1.75,
+    "questoes": [
+      {
+        "numero": 1,
+        "topico": "LAI_12527",
+        "enunciado": "A Lei n. 12.527/2011 estabelece os procedimentos para o acesso a informacoes previsto na Constituicao Federal. Nos termos do art. 3º da referida lei, os procedimentos destinados a assegurar o direito fundamental de acesso a informacao devem observar diretrizes especificas. Assinale a alternativa que apresenta corretamente uma dessas diretrizes.",
+        "alternativas": {
+          "A": "Adocao do sigilo como preceito geral e da publicidade como excecao justificada.",
+          "B": "Divulgacao de informacoes de interesse publico, independentemente de solicitacoes.",
+          "C": "Restricao do uso de meios de comunicacao baseados em tecnologia da informacao.",
+          "D": "Incentivo a cultura de opacidade na administracao publica direta e indireta."
+        },
+        "gabarito": "B",
+        "comentario_tecnico": "O art. 3º, inciso II, da Lei n. 12.527/2011 define expressamente que a divulgacao de informacoes de interesse publico, independentemente de solicitacoes, constitui diretriz basica do acesso a informacao. O preceito geral e a publicidade (e nao o sigilo), e fomenta-se a transparencia.",
+        "fundamentacao_legal": "Lei n. 12.527/2011, art. 3º, II",
+        "fonte_url": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2011/lei/l12527.htm"
+      },
+      {
+        "numero": 2,
+        "topico": "LAI_12527",
+        "enunciado": "De acordo com o art. 6º da Lei n. 12.527/2011, cabe aos orgaos e entidades do poder publico assegurar a gestao transparente da informacao. Alem disso, a legislacao determina a protecao da informacao, garantindo-se determinados atributos essenciais. Assinale a alternativa que indica corretamente tais atributos.",
+        "alternativas": {
+          "A": "Disponibilidade, autenticidade e integridade.",
+          "B": "Confidencialidade, temporariedade e onerosidade.",
+          "C": "Subjetividade, discricionariedade e provisoriedade.",
+          "D": "Ocultacao, restricao e ineficacia."
+        },
+        "gabarito": "A",
+        "comentario_tecnico": "O art. 6º, inciso II, da Lei n. 12.527/2011 estabelece que cabe aos orgaos assegurar a protecao da informacao, garantindo-se sua disponibilidade, autenticidade e integridade.",
+        "fundamentacao_legal": "Lei n. 12.527/2011, art. 6º, II",
+        "fonte_url": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2011/lei/l12527.htm"
+      },
+      {
+        "numero": 3,
+        "topico": "LAI_12527",
+        "enunciado": "A Lei de Acesso a Informacao (Lei n. 12.527/2011) define diretrizes para a execucao do direito fundamental de acesso aos dados publicos. Entre essas diretrizes consta expressamente:",
+        "alternativas": {
+          "A": "A observancia da publicidade como preceito geral e do sigilo como excecao.",
+          "B": "A restricao da divulgacao de atos administrativos aos servidores credenciados.",
+          "C": "A proibicao de desenvolvimento de mecanismos de controle social.",
+          "D": "A exclusao das Camaras Municipais do ambito de aplicacao da norma."
+        },
+        "gabarito": "A",
+        "comentario_tecnico": "O art. 3º, inciso I, da LAI determina claramente que a observancia da publicidade como preceito geral e do sigilo como excecao e diretriz basica aplicavel aos procedimentos de acesso.",
+        "fundamentacao_legal": "Lei n. 12.527/2011, art. 3º, I",
+        "fonte_url": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2011/lei/l12527.htm"
+      },
+      {
+        "numero": 4,
+        "topico": "LAI_12527",
+        "enunciado": "No exercicio das funcoes do cargo de Tecnico Legislativo, o servidor deve zelar pelas diretrizes da Lei n. 12.527/2011. Conforme o art. 3º da lei, o desenvolvimento de acoes voltadas ao controle social da administracao publica constitui:",
+        "alternativas": {
+          "A": "Uma medida opcional restrita aos periodos eleitorais.",
+          "B": "Uma diretriz basica para assegurar o direito de acesso a informacao.",
+          "C": "Uma atribuicao exclusiva do Poder Judiciario.",
+          "D": "Uma infracao administrativa passivel de punicao disciplinar."
+        },
+        "gabarito": "B",
+        "comentario_tecnico": "O art. 3º, inciso V, da Lei n. 12.527/2011 elenca o desenvolvimento do controle social da administracao publica como uma das diretrizes fundamentais dos procedimentos de acesso a informacao.",
+        "fundamentacao_legal": "Lei n. 12.527/2011, art. 3º, V",
+        "fonte_url": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2011/lei/l12527.htm"
+      },
+      {
+        "numero": 5,
+        "topico": "LAI_12527",
+        "enunciado": "A utilizacao de meios de comunicacao viabilizados pela tecnologia da informacao e tratada na Lei n. 12.527/2011 como:",
+        "alternativas": {
+          "A": "Metodo subsidiario opcional que depende de regulamentacao municipal especifica.",
+          "B": "Diretriz para a execucao dos procedimentos de acesso a informacao.",
+          "C": "Ferramenta vedada para tratamento de dados pessoais sigilosos.",
+          "D": "Recurso exclusivo para comunicacao interna entre secretarias."
+        },
+        "gabarito": "B",
+        "comentario_tecnico": "O art. 3º, inciso III, da Lei n. 12.527/2011 estabelece que a utilizacao de meios de comunicacao viabilizados pela tecnologia da informacao e uma diretriz basica para os procedimentos de acesso.",
+        "fundamentacao_legal": "Lei n. 12.527/2011, art. 3º, III",
+        "fonte_url": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2011/lei/l12527.htm"
+      },
+      {
+        "numero": 6,
+        "topico": "LAI_12527",
+        "enunciado": "Segundo o art. 6º da Lei n. 12.527/2011, a administracao publica deve assegurar, alem da gestao transparente e da protecao da informacao, a tutela especifica sobre:",
+        "alternativas": {
+          "A": "Apenas os documentos fisicos arquivados em depocentros.",
+          "B": "A informacao sigilosa e a informacao pessoal, observadas restricoes legais.",
+          "C": "Somente os dados de natureza financeira e Orcamentaria.",
+          "D": "As correspondencias particulares de agentes politicos."
+        },
+        "gabarito": "B",
+        "comentario_tecnico": "O art. 6º, inciso III, da Lei n. 12.527/2011 determina a protecao da informacao sigilosa e da informacao pessoal, observada a sua disponibilidade, autenticidade, integridade e eventual restricao de acesso.",
+        "fundamentacao_legal": "Lei n. 12.527/2011, art. 6º, III",
+        "fonte_url": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2011/lei/l12527.htm"
+      },
+      {
+        "numero": 7,
+        "topico": "IMPROBIDADE_8429",
+        "enunciado": "O fomento ao desenvolvimento da cultura de transparencia na administracao publica, previsto na Lei n. 12.527/2011, atua diretamente na prevencao de praticas ilicitas. Assinale a alternativa que descreve corretamente uma consequencia desta diretriz:",
+        "alternativas": {
+          "A": "Reducao da participacao popular nas decisoes do orgao legislativo.",
+          "B": "Consolidacao de uma gestao publica aberta, integra e fiscalizavel.",
+          "C": "Aumento do sigilo em processos licitatorios de pequeno valor.",
+          "D": "Limitacao do direito de peticao do cidadao perante a Camara Municipal."
+        },
+        "gabarito": "B",
+        "comentario_tecnico": "O fomento a cultura de transparencia (art. 3º, IV, da LAI) visa consolidar uma gestao publica aberta, integra e fiscalizavel, fortalecendo a probidade administrativa.",
+        "fundamentacao_legal": "Lei n. 12.527/2011, art. 3º, IV",
+        "fonte_url": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2011/lei/l12527.htm"
+      },
+      {
+        "numero": 8,
+        "topico": "DIREITO_CONSTITUCIONAL",
+        "enunciado": "A administracao publica direta e indireta de qualquer dos Poderes da Uniao, dos Estados, do Distrito Federal e dos Municipios obedecera aos principios de legalidade, impessoalidade, moralidade, publicidade e eficiencia. O principio da publicidade guarda estreita relacao com:",
+        "alternativas": {
+          "A": "A restricao absoluta de informacoes sobre contratos publicos.",
+          "B": "A transparencia dos atos estatais como regra de conduta administrativa.",
+          "C": "O atendimento exclusivo de interesses partidarios na divulgacao de noticias.",
+          "D": "A eliminacao de documentos oficiais apos o encerramento do exercicio."
+        },
+        "gabarito": "B",
+        "comentario_tecnico": "O principio constitucional da publicidade impoe que os atos da administracao sejam amplamente divulgados, garantindo a transparencia e o conhecimento geral da sociedade.",
+        "fundamentacao_legal": "Constituicao Federal, art. 37, caput; Lei n. 12.527/2011, art. 3º",
+        "fonte_url": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2011/lei/l12527.htm"
+      },
+      {
+        "numero": 9,
+        "topico": "LAI_12527",
+        "enunciado": "Segundo o art. 6º da Lei n. 12.527/2011, e dever dos orgaos publicos assegurar a gestao transparente da informacao. Essa gestao tem como um de seus propositos principais:",
+        "alternativas": {
+          "A": "Propiciar amplo acesso a informacao e sua devida divulgacao.",
+          "B": "Ocultar dados financeiros para evitar criticas da imprensa.",
+          "C": "Centralizar informacoes em gabinetes sem possibilidade de consulta publica.",
+          "D": "Dificultar a obtencao de certidoes por parte dos contribuintes."
+        },
+        "gabarito": "A",
+        "comentario_tecnico": "O art. 6º, inciso I, da LAI estabelece que cabe aos orgaos assegurar a gestao transparente da informacao, propiciando amplo acesso a ela e sua divulgacao.",
+        "fundamentacao_legal": "Lei n. 12.527/2011, art. 6º, I",
+        "fonte_url": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2011/lei/l12527.htm"
+      },
+      {
+        "numero": 10,
+        "topico": "LAI_12527",
+        "enunciado": "No contexto da Lei n. 12.527/2011, a expressao 'publicidade como preceito geral e sigilo como excecao' significa que:",
+        "alternativas": {
+          "A": "Todas as informacoes publicas devem ser mantidas sob sigilo permanente.",
+          "B": "O acesso as informacoes e a regra, sendo o sigilo tolerado apenas nos casos expressamente previstos em lei.",
+          "C": "Os servidores podem decidir arbitrariamente quais documentos serao divulgados.",
+          "D": "O cidadao nao tem direito de questionar justificativas de sigilo impuestas pela administracao."
+        },
+        "gabarito": "B",
+        "comentario_tecnico": "O principio da publicidade como regra e o sigilo como excecao (art. 3º, I, da LAI) garante que qualquer informacao seja acessivel, salvo as estritas hipoteses de sigilo legalmente tipificadas.",
+        "fundamentacao_legal": "Lei n. 12.527/2011, art. 3º, I",
+        "fonte_url": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2011/lei/l12527.htm"
+      }
+    ]
+  },
+  "sessao_2": {
+    "titulo_narrativo": "LGPD, Informatica e Etica no Servico Publico",
+    "topicos_edital": [
+      "LGPD_13709",
+      "NOCOES_INFORMATICA",
+      "ETICA_1171"
+    ],
+    "texto_aquecimento_markdown": "### Protecao de Dados, Seguranca e Etica no Servico Legislativo\n\nA Lei Geral de Protecao de Dados Pessoais (LGPD - Lei n. 13.709/2018) inovou o ordenamento juridico brasileiro ao estabelecer regras rigorosas para o tratamento de dados pessoais, inclusive no ambito do setor publico. Para o Tecnico Legislativo, compreender as atribuicoes da Autoridade Nacional de Protecao de Dados (ANPD), previstas no art. 55-J da norma, e essencial. Compete a ANPD zelar pela protecao de dados, elaborar diretrizes para a politica nacional, fiscalizar e aplicar sancoes, bem como difundir o conhecimento sobre as normas de seguranca e privacidade na sociedade.\n\nA seguranca da informacao e a protecao de dados pessoais caminham lado a lado com os principios eticos que regem a administracao publica. O tratamento de dados no servico publico deve observar a proporcionalidade, a boa-fe e a adocao de medidas de seguranca capazes de mitigar riscos e evitar vazamentos ou usos inadequados. A adocao de politicas de boas praticas e governanca e fator determinante para assegurar a conformidade legal e a protecao dos direitos fundamentais dos titulares de dados.\n\nPor fim, a cobranca em provas da banca Instituto Selecon costuma envolver a literalidade dos dispositivos legais e a aplicacao pratica dos conceitos de protecao de dados e seguranca da informacao. O conhecimento detalhado das competencias da ANPD e das diretrizes da LGPD capacita o candidato a responder com precisao questoes objetivas e discursivas, garantindo excelente desempenho no concurso da Camara Municipal.",
+    "fontes_originais": [
+      {
+        "titulo": "Lei n. 13.709/2018 (Lei Geral de Protecao de Dados)",
+        "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm"
+      }
+    ],
+    "tempo_limite_segundos": 600,
+    "peso_unitario_edital": 1.0,
+    "questoes": [
+      {
+        "numero": 1,
+        "topico": "LGPD_13709",
+        "enunciado": "A Lei n. 13.709/2018 (LGPD) criou a Autoridade Nacional de Protecao de Dados (ANPD), atribuindo-lhe diversas competencias voltadas a garantia da privacidade. Nos termos do art. 55-J da referida lei, compete a ANPD:",
+        "alternativas": {
+          "A": "Zelar pela protecao dos dados pessoais, nos termos da legislacao.",
+          "B": "Julgar acoes penais decorrentes de crimes ciberneticos no ambito federal.",
+          "C": "Administrar diretamente o orcamento financeiro de todos os municipios.",
+          "D": "Definir os vencimentos dos servidores publicos do Poder Legislativo."
+        },
+        "gabarito": "A",
+        "comentario_tecnico": "O art. 55-J, inciso I, da LGPD estabelece expressamente que compete a ANPD zelar pela protecao dos dados pessoais, nos termos da legislacao.",
+        "fundamentacao_legal": "Lei n. 13.709/2018, art. 55-J, I",
+        "fonte_url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm"
+      },
+      {
+        "numero": 2,
+        "topico": "LGPD_13709",
+        "enunciado": "De acordo com as atribuicoes da ANPD previstas no art. 55-J da Lei n. 13.709/2018, analise a seguinte atribuicao: 'elaborar diretrizes para a Politica Nacional de Protecao de Dados Pessoais e da Privacidade'. Esta competencia e:",
+        "alternativas": {
+          "A": "Atribuicao exclusiva do Poder Judiciario.",
+          "B": "Atribuicao legal da Autoridade Nacional de Protecao de Dados (ANPD).",
+          "C": "Restrita aos Ministerios Publicos Estaduais.",
+          "D": "Vedada pela legislacao federal vigente."
+        },
+        "gabarito": "B",
+        "comentario_tecnico": "O art. 55-J, inciso III, da LGPD comete expressamente a ANPD a competencia de elaborar diretrizes para a Politica Nacional de Protecao de Dados Pessoais e da Privacidade.",
+        "fundamentacao_legal": "Lei n. 13.709/2018, art. 55-J, III",
+        "fonte_url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm"
+      },
+      {
+        "numero": 3,
+        "topico": "LGPD_13709",
+        "enunciado": "A fiscalizacao e a aplicacao de sancoes em caso de tratamento de dados realizado em descumprimento a legislacao sao atribuicoes cometidas pela LGPD a:",
+        "alternativas": {
+          "A": "Secretaria de Receita Federal.",
+          "B": "Autoridade Nacional de Protecao de Dados (ANPD).",
+          "C": "Policia Civil do Estado.",
+          "D": "Tribunal de Contas da Uniao exclusivamente."
+        },
+        "gabarito": "B",
+        "comentario_tecnico": "O art. 55-J, inciso IV, da Lei n. 13.709/2018 estabelece que compete a ANPD fiscalizar e aplicar sancões em caso de tratamento de dados realizado em descumprimento a legislacao.",
+        "fundamentacao_legal": "Lei n. 13.709/2018, art. 55-J, IV",
+        "fonte_url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm"
+      },
+      {
+        "numero": 4,
+        "topico": "LGPD_13709",
+        "enunciado": "Nos termos do art. 55-J da Lei n. 13.709/2018, constitui competencia da ANPD no tocante a difusao do conhecimento:",
+        "alternativas": {
+          "A": "Difundir na sociedade o conhecimento sobre as normas e as politicas publicas de protecao de dados pessoais e sobre as medidas de seguranca.",
+          "B": "Restringir o acesso a informacoes sobre seguranca da informacao a elite tecnica.",
+          "C": "Proibir a divulgacao de cartilhas educativas sobre privacidade.",
+          "D": "Ocultar dados estatisticos sobre incidentes de seguranca."
+        },
+        "gabarito": "A",
+        "comentario_tecnico": "O art. 55-J, inciso IX, da LGPD define como competencia da ANPD difundir na sociedade o conhecimento sobre as normas e politicas publicas de protecao de dados pessoais e medidas de seguranca.",
+        "fundamentacao_legal": "Lei n. 13.709/2018, art. 55-J, IX",
+        "fonte_url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm"
+      },
+      {
+        "numero": 5,
+        "topico": "LGPD_13709",
+        "enunciado": "A adocao de politica de boas praticas e governanca no tratamento de dados pessoais e fator relevante avaliado na aplicacao de sancoes administrativas pela ANPD, conforme o art. 52 da Lei n. 13.709/2018. Essa medida demonstra:",
+        "alternativas": {
+          "A": "O descumprimento sistematico das normas de seguranca.",
+          "B": "A adocao reiterada de mecanismos internos capazes de minimizar danos e proteger dados.",
+          "C": "A desnecessidade de observancia dos principios da LGPD.",
+          "D": "A insubordinacao do agente de tratamento perante o poder publico."
+        },
+        "gabarito": "B",
+        "comentario_tecnico": "O art. 52, paragrafo 1º, incisos VIII e IX, da LGPD destaca a adocao reiterada de mecanismos internos de minimizacao de danos e de politicas de boas praticas e governanca como parametros atenuantes e diretrizes de conformidade.",
+        "fundamentacao_legal": "Lei n. 13.709/2018, art. 52, par. 1º, VIII e IX",
+        "fonte_url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm"
+      }
+    ],
+    "radar_atualidades": {
+      "gancho_noticia": "O fortalecimento da governanca de dados nos orgaos legislativos municipais e a fiscalizacao exercida pela ANPD sobre o cumprimento da LGPD na administracao publica.",
+      "conexao_edital": "LGPD (Lei n. 13.709/2018) - Competencias da ANPD e Seguranca da Informacao.",
+      "fonte_url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm"
+    },
+    "proposta_discursiva": {
+      "modo": "micro_escrita",
+      "enunciado": "Explique duas competencias da Autoridade Nacional de Protecao de Dados (ANPD) previstas no art. 55-J da Lei n. 13.709/2018 e sua importancia para a administracao publica."
+    }
+  }
+}

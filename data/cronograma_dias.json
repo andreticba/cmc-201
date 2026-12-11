@@ -1,0 +1,210 @@
+{
+  "concurso": "CMC Cargo 201 - Tecnico Legislativo (Edital 001/2026-CMC)",
+  "dias": [
+    {
+      "dia": 1,
+      "ato": "ATO I: A Casa e o Servidor",
+      "data_prevista": "2026-12-07",
+      "sessao_1": {
+        "titulo_narrativo": "O Mapa Institucional do Tecnico Legislativo",
+        "topicos_edital": ["DIREITO_ADMINISTRATIVO_DL200", "DIREITO_CONSTITUCIONAL", "LEI_ORGANICA_CUIABA"],
+        "qtd_questoes": 10
+      },
+      "sessao_2": {
+        "titulo_narrativo": "Regime Estatutario Municipal e Lingua Portuguesa",
+        "topicos_edital": ["LC_93_2003", "LC_235_LC_609", "LINGUA_PORTUGUESA"],
+        "qtd_questoes": 5,
+        "escrita_tipo": "micro_escrita",
+        "tema_escrita": "Diferencie desconcentracao e descentralizacao na Administracao Publica municipal."
+      }
+    },
+    {
+      "dia": 2,
+      "ato": "ATO I: A Casa e o Servidor",
+      "data_prevista": "2026-12-08",
+      "sessao_1": {
+        "titulo_narrativo": "Atos Administrativos, Poderes e Processo Administrativo",
+        "topicos_edital": ["PROCESSO_ADMIN_9784", "DIREITO_ADMINISTRATIVO_DL200"],
+        "qtd_questoes": 10
+      },
+      "sessao_2": {
+        "titulo_narrativo": "Estatuto dos Servidores de Cuiaba e Interpretacao de Texto",
+        "topicos_edital": ["LC_93_2003", "LINGUA_PORTUGUESA", "ETICA_1171"],
+        "qtd_questoes": 5,
+        "escrita_tipo": "micro_escrita",
+        "tema_escrita": "Explique os requisitos de validade do ato administrativo e a diferenca entre anulacao e revogacao."
+      }
+    },
+    {
+      "dia": 3,
+      "ato": "ATO I: A Casa e o Servidor",
+      "data_prevista": "2026-12-09",
+      "sessao_1": {
+        "titulo_narrativo": "Controle da Administracao, Improbidade e Transparencia",
+        "topicos_edital": ["IMPROBIDADE_8429", "LAI_12527", "DIREITO_CONSTITUCIONAL"],
+        "qtd_questoes": 10
+      },
+      "sessao_2": {
+        "titulo_narrativo": "LGPD, Informatica e Etica no Servico Publico",
+        "topicos_edital": ["LGPD_13709", "NOCOES_INFORMATICA", "ETICA_1171"],
+        "qtd_questoes": 5,
+        "escrita_tipo": "micro_escrita",
+        "tema_escrita": "Apresente a regra geral da Lei de Acesso a Informacao e os prazos de resposta ao cidadao."
+      }
+    },
+    {
+      "dia": 4,
+      "ato": "ATO II: O Poder Legislativo e a Norma",
+      "data_prevista": "2026-12-10",
+      "sessao_1": {
+        "titulo_narrativo": "Direitos Fundamentais e Organizacao da Administracao na CF/88",
+        "topicos_edital": ["DIREITO_CONSTITUCIONAL"],
+        "qtd_questoes": 10
+      },
+      "sessao_2": {
+        "titulo_narrativo": "Raciocinio Logico e Historia de Mato Grosso",
+        "topicos_edital": ["RACIOCINIO_LOGICO", "HISTORIA_GEOGRAFIA_MT"],
+        "qtd_questoes": 5,
+        "escrita_tipo": "discursiva_completa",
+        "tema_escrita": "Os principios constitucionais da Administracao Publica (art. 37, CF/88) e a responsabilidade civil objetiva do Estado."
+      }
+    },
+    {
+      "dia": 5,
+      "ato": "ATO II: O Poder Legislativo e a Norma",
+      "data_prevista": "2026-12-11",
+      "sessao_1": {
+        "titulo_narrativo": "Lei Organica de Cuiaba: Municipio e Poder Legislativo",
+        "topicos_edital": ["LEI_ORGANICA_CUIABA", "TECNICA_LEGISLATIVA_LC95"],
+        "qtd_questoes": 10
+      },
+      "sessao_2": {
+        "titulo_narrativo": "Carreira CMC e Crase/Regencia na Norma Padrao",
+        "topicos_edital": ["LC_235_LC_609", "LINGUA_PORTUGUESA"],
+        "qtd_questoes": 5,
+        "escrita_tipo": "micro_escrita",
+        "tema_escrita": "Descreva as competencias da Camara Municipal de Cuiaba segundo a Lei Organica."
+      }
+    },
+    {
+      "dia": 6,
+      "ato": "ATO II: O Poder Legislativo e a Norma",
+      "data_prevista": "2026-12-12",
+      "sessao_1": {
+        "titulo_narrativo": "Regimento Interno CMC: Plenario, Mesa Diretora e Comissoes",
+        "topicos_edital": ["REGIMENTO_INTERNO_CMC"],
+        "qtd_questoes": 10
+      },
+      "sessao_2": {
+        "titulo_narrativo": "Geografia de Cuiaba e Logica Proposicional",
+        "topicos_edital": ["HISTORIA_GEOGRAFIA_MT", "RACIOCINIO_LOGICO"],
+        "qtd_questoes": 5,
+        "escrita_tipo": "micro_escrita",
+        "tema_escrita": "Explique o papel das Comissoes Permanentes e da Mesa Diretora na Camara Municipal de Cuiaba."
+      }
+    },
+    {
+      "dia": 7,
+      "ato": "ATO III: Tecnica, Arquivo e Comunicacao Oficial",
+      "data_prevista": "2026-12-13",
+      "sessao_1": {
+        "titulo_narrativo": "Processo Legislativo, Tecnica Legislativa e Redacao Oficial",
+        "topicos_edital": ["TECNICA_LEGISLATIVA_LC95", "REDACAO_OFICIAL_PR", "REGIMENTO_INTERNO_CMC"],
+        "qtd_questoes": 10
+      },
+      "sessao_2": {
+        "titulo_narrativo": "Concordancia, Pontuacao e Pronomes de Tratamento",
+        "topicos_edital": ["LINGUA_PORTUGUESA", "REDACAO_OFICIAL_PR"],
+        "qtd_questoes": 5,
+        "escrita_tipo": "discursiva_completa",
+        "tema_escrita": "A importancia da tecnica legislativa (LC 95/1998) e dos atributos da redacao oficial na producao normativa municipal."
+      }
+    },
+    {
+      "dia": 8,
+      "ato": "ATO III: Tecnica, Arquivo e Comunicacao Oficial",
+      "data_prevista": "2026-12-14",
+      "sessao_1": {
+        "titulo_narrativo": "Arquivologia, Protocolo, Tres Idades e Temporalidade",
+        "topicos_edital": ["ARQUIVOLOGIA_8159", "ARQUIVOLOGIA_DIBRATE", "ARQUIVOLOGIA_TTD"],
+        "qtd_questoes": 10
+      },
+      "sessao_2": {
+        "titulo_narrativo": "Seguranca da Informacao, LGPD e Office/LibreOffice",
+        "topicos_edital": ["NOCOES_INFORMATICA", "LGPD_13709"],
+        "qtd_questoes": 5,
+        "escrita_tipo": "micro_escrita",
+        "tema_escrita": "Caracterize as tres idades dos arquivos e a funcao da Tabela de Temporalidade de Documentos."
+      }
+    },
+    {
+      "dia": 9,
+      "ato": "ATO III: Tecnica, Arquivo e Comunicacao Oficial",
+      "data_prevista": "2026-12-15",
+      "sessao_1": {
+        "titulo_narrativo": "Contabilidade Publica, Orcamento e LRF",
+        "topicos_edital": ["CONTABILIDADE_PUBLICA_4320", "LRF_LC101"],
+        "qtd_questoes": 10
+      },
+      "sessao_2": {
+        "titulo_narrativo": "Porcentagem, Regra de Tres e Atendimento ao Publico",
+        "topicos_edital": ["RACIOCINIO_LOGICO", "ETICA_1171"],
+        "qtd_questoes": 5,
+        "escrita_tipo": "micro_escrita",
+        "tema_escrita": "Explique os tres estagios da despesa publica (empenho, liquidacao e pagamento) na Lei 4.320/1964."
+      }
+    },
+    {
+      "dia": 10,
+      "ato": "ATO IV: Seguranca e Revisao Tatica",
+      "data_prevista": "2026-12-16",
+      "sessao_1": {
+        "titulo_narrativo": "Higiene e Seguranca do Trabalho: NRs 01, 05, 06 e 17",
+        "topicos_edital": ["SEGURANCA_TRABALHO_NRS"],
+        "qtd_questoes": 10
+      },
+      "sessao_2": {
+        "titulo_narrativo": "Revisao Integrada de Legislacao Municipal e Etica",
+        "topicos_edital": ["LC_93_2003", "REGIMENTO_INTERNO_CMC", "ETICA_1171"],
+        "qtd_questoes": 5,
+        "escrita_tipo": "discursiva_completa",
+        "tema_escrita": "Gestao de riscos ocupacionais, papel da CIPA e ergonomia no ambiente administrativo do Poder Legislativo."
+      }
+    },
+    {
+      "dia": 11,
+      "ato": "ATO IV: Seguranca e Revisao Tatica",
+      "data_prevista": "2026-12-17",
+      "sessao_1": {
+        "titulo_narrativo": "Simulado Geral Específico: Direito, Processo Legislativo e Arquivo",
+        "topicos_edital": ["DIREITO_CONSTITUCIONAL", "PROCESSO_ADMIN_9784", "REGIMENTO_INTERNO_CMC", "ARQUIVOLOGIA_8159"],
+        "qtd_questoes": 10
+      },
+      "sessao_2": {
+        "titulo_narrativo": "Simulado Geral Basico: Portugues, RLM e Informatica",
+        "topicos_edital": ["LINGUA_PORTUGUESA", "RACIOCINIO_LOGICO", "NOCOES_INFORMATICA"],
+        "qtd_questoes": 5,
+        "escrita_tipo": "micro_escrita",
+        "tema_escrita": "Sintetize os deveres e vedacoes fundamentais do servidor publico no atendimento ao cidadao."
+      }
+    },
+    {
+      "dia": 12,
+      "ato": "ATO IV: Seguranca e Revisao Tatica",
+      "data_prevista": "2026-12-18",
+      "sessao_1": {
+        "titulo_narrativo": "Revisao Final de Vespera: Prazos, Quoruns e Pontos Criticos",
+        "topicos_edital": ["LEI_ORGANICA_CUIABA", "LC_93_2003", "LRF_LC101", "REDACAO_OFICIAL_PR"],
+        "qtd_questoes": 10
+      },
+      "sessao_2": {
+        "titulo_narrativo": "Revisao Final: Mato Grosso, LGPD e Seguranca do Trabalho",
+        "topicos_edital": ["HISTORIA_GEOGRAFIA_MT", "LGPD_13709", "SEGURANCA_TRABALHO_NRS"],
+        "qtd_questoes": 5,
+        "escrita_tipo": "discursiva_completa",
+        "tema_escrita": "Transparencia, protecao de dados pessoais (LGPD) e eficiencia administrativa no Legislativo Municipal."
+      }
+    }
+  ]
+}
+

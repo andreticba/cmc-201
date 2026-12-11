@@ -1,0 +1,280 @@
+{
+  "dia": 8,
+  "ato": "ATO III: Tecnica, Arquivo e Comunicacao Oficial",
+  "data_prevista": "2026-12-14",
+  "sessao_1": {
+    "titulo_narrativo": "Arquivologia, Protocolo, Tres Idades e Temporalidade",
+    "topicos_edital": [
+      "ARQUIVOLOGIA_8159",
+      "ARQUIVOLOGIA_DIBRATE",
+      "ARQUIVOLOGIA_TTD"
+    ],
+    "texto_aquecimento_markdown": "### Fundamentos da Arquivologia e Gestão Documental na Administração Pública\n\nA Arquivologia é a disciplina essencial para a organização, preservação e acesso aos documentos produzidos e recebidos por órgãos públicos no exercício de suas funções, como a Câmara Municipal. O domínio dos conceitos arquivísticos consolidados pelo Conselho Nacional de Arquivos (CONARQ) e pelas normas de gestão documental é imprescindível para o Técnico Legislativo, garantindo a eficiência administrativa e a transparência.\n\nUm dos pilares fundamentais da teoria arquivística é a Teoria das Três Idades, que divide o ciclo vital dos documentos em arquivo corrente, intermediário e permanente. Os documentos correntes são aqueles em uso frequente, consultados para a tomada de decisões imediatas. Os intermediários, por sua vez, aguardam a destinação final (eliminação ou guarda permanente) em locais de armazenamento de acesso restrito. Já os permanentes perderam o valor administrativo, mas possuem valor histórico, probatório ou cultural inestimável, devendo ser preservados indefinidamente.\n\nO serviço de protocolo atua como a porta de entrada e o controle inicial do ciclo documental, encarregando-se do recebimento, registro, classificação, distribuição e movimentação dos documentos. A correta autuação e o respeito à ordem original asseguram que o fluxo de informações dentro do órgão ocorra de maneira transparente e auditável. Erros nessa etapa inicial comprometem a localização e a validade jurídica dos atos legislativos e administrativos.\n\nA Tabela de Temporalidade de Documentos (TTD) é o instrumento normativo que define os prazos de guarda e a destinação final dos documentos públicos. Com base na legislação específica, como a Portaria MJSP/AN nº 47/2020 e diretrizes correlatas, a TTD evita tanto o acúmulo desnecessário de papéis quanto a eliminação prematura de registros essenciais para a memória institucional e a defesa dos direitos dos cidadãos.",
+    "fontes_originais": [
+      {
+        "titulo": "Dicionario Brasileiro de Terminologia Arquivistica (CONARQ)",
+        "url": "https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/dicionrio_de_terminologia_arquivistica.pdf/@@download/file"
+      },
+      {
+        "titulo": "Portaria MJSP/AN n. 47/2020 e Gestao Documental",
+        "url": "https://basedeconhecimento.cgu.gov.br/handle/1/7360"
+      }
+    ],
+    "tempo_limite_segundos": 1200,
+    "peso_unitario_edital": 1.75,
+    "questoes": [
+      {
+        "numero": 1,
+        "topico": "ARQUIVOLOGIA_DIBRATE",
+        "enunciado": "Conforme o Dicionário Brasileiro de Terminologia Arquivística do CONARQ, a disciplina que estuda a teoria e a prática da geração, processamento e disseminação da informação é denominada:",
+        "alternativas": {
+          "A": "Arquivologia aplicada.",
+          "B": "Ciência da informação.",
+          "C": "Diplomática arquivística.",
+          "D": "Biblioteconomia técnica."
+        },
+        "gabarito": "B",
+        "comentario_tecnico": "O verbete oficial do CONARQ define a ciência da informação como a disciplina que estuda a teoria e a prática da geração, processamento e disseminação da informação.",
+        "fundamentacao_legal": "Dicionário Brasileiro de Terminologia Arquivística (CONARQ)",
+        "fonte_url": "https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/dicionrio_de_terminologia_arquivistica.pdf/@@download/file"
+      },
+      {
+        "numero": 2,
+        "topico": "ARQUIVOLOGIA_DIBRATE",
+        "enunciado": "Segundo o Dicionário Brasileiro de Terminologia Arquivística, a Teoria das Três Idades do ciclo vital dos documentos possui equivalência em inglês designada pelo termo:",
+        "alternativas": {
+          "A": "Life cycle (of a record).",
+          "B": "Record management system.",
+          "C": "Security fonds archive.",
+          "D": "Secondary value registry."
+        },
+        "gabarito": "A",
+        "comentario_tecnico": "No Dicionário do CONARQ, a tradução em língua inglesa para o ciclo vital dos documentos (teoria das três idades / Lebenszyklus) é 'life cycle (of a record)'.",
+        "fundamentacao_legal": "Dicionário Brasileiro de Terminologia Arquivística (CONARQ)",
+        "fonte_url": "https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/dicionrio_de_terminologia_arquivistica.pdf/@@download/file"
+      },
+      {
+        "numero": 3,
+        "topico": "ARQUIVOLOGIA_DIBRATE",
+        "enunciado": "De acordo com a terminologia arquivística oficial, as medidas legais e regulamentares visando resguardar arquivos de perdas, danos, extravios, exportações, eliminações indiscriminadas e cessões ilícitas definem o conceito de:",
+        "alternativas": {
+          "A": "Proteção legal dos arquivos.",
+          "B": "Classificação de segurança.",
+          "C": "Avaliação documental restrita.",
+          "D": "Cópia de segurança institucional."
+        },
+        "gabarito": "A",
+        "comentario_tecnico": "A proteção legal dos arquivos abrange o conjunto de medidas legais e regulamentares destinadas a resguardar o patrimônio documental contra danos, perdas e eliminações indevidas.",
+        "fundamentacao_legal": "Dicionário Brasileiro de Terminologia Arquivística (CONARQ)",
+        "fonte_url": "https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/dicionrio_de_terminologia_arquivistica.pdf/@@download/file"
+      },
+      {
+        "numero": 4,
+        "topico": "ARQUIVOLOGIA_DIBRATE",
+        "enunciado": "No contexto da gestão de documentos e terminologia arquivística, o valor atribuído a um documento em função de sua utilidade para a comprovação de direitos ou fatos, independentemente de sua vigência administrativa, é o:",
+        "alternativas": {
+          "A": "Valor primário.",
+          "B": "Valor secundário.",
+          "C": "Valor administrativo.",
+          "D": "Valor corrente."
+        },
+        "gabarito": "B",
+        "comentario_tecnico": "O valor secundário (ou histórico/informativo) surge após o término da vigência administrativa, servindo para fins de prova, pesquisa ou histórico, conforme o glossário do CONARQ.",
+        "fundamentacao_legal": "Dicionário Brasileiro de Terminologia Arquivística (CONARQ)",
+        "fonte_url": "https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/dicionrio_de_terminologia_arquivistica.pdf/@@download/file"
+      },
+      {
+        "numero": 5,
+        "topico": "ARQUIVOLOGIA_DIBRATE",
+        "enunciado": "O conjunto de documentos de uma instituição que, em razão de sua utilização frequente pela administração, permanece em local de fácil acesso para a tomada de decisões imediatas constitui o:",
+        "alternativas": {
+          "A": "Arquivo intermediário.",
+          "B": "Arquivo permanente.",
+          "C": "Arquivo corrente.",
+          "D": "Arquivo histórico."
+        },
+        "gabarito": "C",
+        "comentario_tecnico": "O arquivo corrente é aquele composto por documentos em curso ou de uso frequente, consultados rotineiramente pela instituição para o cumprimento de suas atividades-fim e meio.",
+        "fundamentacao_legal": "Dicionário Brasileiro de Terminologia Arquivística (CONARQ)",
+        "fonte_url": "https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/dicionrio_de_terminologia_arquivistica.pdf/@@download/file"
+      },
+      {
+        "numero": 6,
+        "topico": "ARQUIVOLOGIA_8159",
+        "enunciado": "O princípio arquivístico fundamental que estabelece que o arquivo deve conservar a estrutura, a organização e a ordem dos documentos dados pelo produtor, sem alterá-las arbitrariamente, denomina-se:",
+        "alternativas": {
+          "A": "Princípio da pertinência temática.",
+          "B": "Princípio do respeito à ordem original.",
+          "C": "Princípio da cumulatividade documental.",
+          "D": "Princípio da organicidade estrita."
+        },
+        "gabarito": "B",
+        "comentario_tecnico": "O princípio do respeito à ordem original (ou princípio de Lamoignon-Bville) determina que o arranjo dos documentos respeite a estrutura conferida pela entidade produtora.",
+        "fundamentacao_legal": "Dicionário Brasileiro de Terminologia Arquivística (CONARQ)",
+        "fonte_url": "https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/dicionrio_de_terminologia_arquivistica.pdf/@@download/file"
+      },
+      {
+        "numero": 7,
+        "topico": "ARQUIVOLOGIA_DIBRATE",
+        "enunciado": "Segundo os conceitos arquivísticos do CONARQ, a cópia realizada com a finalidade exclusiva de salvaguardar o conteúdo de um documento contra eventuais perdas, danos ou destruição do original é chamada de:",
+        "alternativas": {
+          "A": "Cópia de segurança.",
+          "B": "Cópia autenticada.",
+          "C": "Cópia de protocolo.",
+          "D": "Cópia de difusão."
+        },
+        "gabarito": "A",
+        "comentario_tecnico": "A 'security copy' ou cópia de segurança é o duplicado gerado especificamente para proteção e garantia de preservação das informações contidas nos documentos originais.",
+        "fundamentacao_legal": "Dicionário Brasileiro de Terminologia Arquivística (CONARQ)",
+        "fonte_url": "https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/dicionrio_de_terminologia_arquivistica.pdf/@@download/file"
+      },
+      {
+        "numero": 8,
+        "topico": "ARQUIVOLOGIA_TTD",
+        "enunciado": "A Tabela de Temporalidade de Documentos (TTD), regulamentada e aplicada no âmbito da gestão documental pública, tem como uma de suas funções principais:",
+        "alternativas": {
+          "A": "Determinar o valor exclusivamente comercial dos papéis arquivados.",
+          "B": "Fixar os prazos de guarda e a destinação final (eliminação ou guarda permanente) dos documentos.",
+          "C": "Realizar a digitalização compulsória de todo o acervo histórico sem critérios de avaliação.",
+          "D": "Substituir o protocolo geral na recepção de correspondências externas."
+        },
+        "gabarito": "B",
+        "comentario_tecnico": "A TTD é o instrumento aprovado por autoridade competente que estabelece os prazos de retenção nas fases corrente e intermediária e a destinação final dos documentos.",
+        "fundamentacao_legal": "Portaria MJSP/AN n. 47/2020 e Gestao Documental",
+        "fonte_url": "https://basedeconhecimento.cgu.gov.br/handle/1/7360"
+      },
+      {
+        "numero": 9,
+        "topico": "ARQUIVOLOGIA_DIBRATE",
+        "enunciado": "O setor de uma instituição encarregado de receber, registrar, classificar, distribuir e controlar a movimentação dos documentos em curso é tecnicamente denominado:",
+        "alternativas": {
+          "A": "Protocolo.",
+          "B": "Arquivo permanente.",
+          "C": "Repositório digital.",
+          "D": "Central de triagem."
+        },
+        "gabarito": "A",
+        "comentario_tecnico": "O protocolo desempenha a função nevrálgica de controle do trâmite inicial dos documentos, registrando sua entrada e direcionando-os aos setores competentes.",
+        "fundamentacao_legal": "Dicionário Brasileiro de Terminologia Arquivística (CONARQ)",
+        "fonte_url": "https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/dicionrio_de_terminologia_arquivistica.pdf/@@download/file"
+      },
+      {
+        "numero": 10,
+        "topico": "ARQUIVOLOGIA_DIBRATE",
+        "enunciado": "Documentos que contêm informações restritas cuja divulgação possa acarretar risco à segurança da sociedade e do Estado recebem no jargão arquivístico e legal a classificação de:",
+        "alternativas": {
+          "A": "Documentos correntes abertos.",
+          "B": "Documentos classificados.",
+          "C": "Arquivos setoriais públicos livres.",
+          "D": "Documentos de valor primário comum."
+        },
+        "gabarito": "B",
+        "comentario_tecnico": "Conforme o glossário técnico, documento classificado é aquele submetido a grau de sigilo por apresentar risco à segurança da sociedade ou do Estado.",
+        "fundamentacao_legal": "Dicionário Brasileiro de Terminologia Arquivística (CONARQ)",
+        "fonte_url": "https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/dicionrio_de_terminologia_arquivistica.pdf/@@download/file"
+      }
+    ]
+  },
+  "sessao_2": {
+    "titulo_narrativo": "Seguranca da Informacao, LGPD e Office/LibreOffice",
+    "topicos_edital": [
+      "NOCOES_INFORMATICA",
+      "LGPD_13709"
+    ],
+    "texto_aquecimento_markdown": "### Segurança da Informação, Proteção de Dados e Ferramentas Tecnológicas no Serviço Público\n\nA atuação do Técnico Legislativo contemporâneo exige sólido conhecimento em noções de informática, segurança da informação e proteção de dados pessoais, especialmente diante da vigência da Lei Geral de Proteção de Dados (LGPD - Lei nº 13.709/2018). No âmbito da administração pública, o tratamento de dados pessoais deve observar estritamente os princípios da legalidade, finalidade, adequação, transparência e segurança.\n\nA Autoridade Nacional de Proteção de Dados (ANPD), regulada pelo art. 55-J da LGPD, possui atribuições vitais para fiscalizar, orientar e promover estudos sobre as práticas nacionais e internacionais de proteção de dados e privacidade. Estimular a adoção de padrões que facilitem o controle dos titulares sobre suas informações é um dos deveres institucionais que impactam diretamente os sistemas informatizados das Casas Legislativas.\n\nAlém da conformidade legal, o domínio de ferramentas de escritório (suítes Office e LibreOffice) e conceitos fundamentais de segurança da informação (como cópias de segurança, criptografia e controle de acesso) garantem a integridade, a disponibilidade e a confidencialidade dos documentos digitais gerados no cotidiano da Câmara Municipal.",
+    "fontes_originais": [
+      {
+        "titulo": "Lei n. 13.709/2018 (Lei Geral de Protecao de Dados)",
+        "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm"
+      }
+    ],
+    "tempo_limite_segundos": 600,
+    "peso_unitario_edital": 1.0,
+    "questoes": [
+      {
+        "numero": 1,
+        "topico": "LGPD_13709",
+        "enunciado": "Nos termos do art. 55-J da Lei nº 13.709/2018 (LGPD), compete à Autoridade Nacional de Proteção de Dados (ANPD):",
+        "alternativas": {
+          "A": "Promover e elaborar estudos sobre as práticas nacionais e internacionais de proteção de dados pessoais e privacidade.",
+          "B": "Julgar exclusivamente ações penais decorrentes de vazamento de dados corporativos privados.",
+          "C": "Substituir o Poder Legislativo na elaboração de leis federais sobre contratos eletrônicos.",
+          "D": "Gerenciar diretamente os arquivos permanentes de órgãos estaduais e municipais."
+        },
+        "gabarito": "A",
+        "comentario_tecnico": "O art. 55-J, inciso VII, da LGPD estabelece expressamente como competência da ANPD promover e elaborar estudos sobre práticas nacionais e internacionais de proteção de dados e privacidade.",
+        "fundamentacao_legal": "Lei n. 13.709/2018 (Art. 55-J)",
+        "fonte_url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm"
+      },
+      {
+        "numero": 2,
+        "topico": "LGPD_13709",
+        "enunciado": "De acordo com as diretrizes da LGPD, a atuação da ANPD voltada a estimular a adoção de padrões para serviços e produtos deve obrigatoriamente levar em consideração:",
+        "alternativas": {
+          "A": "Apenas o faturamento bruto anual de empresas multinacionais.",
+          "B": "As especificidades das atividades e o porte dos responsáveis pelo tratamento de dados.",
+          "C": "A abolição de qualquer tratamento de dados por órgãos públicos.",
+          "D": "A centralização irrestrita de dados na nuvem da presidência da república."
+        },
+        "gabarito": "B",
+        "comentario_tecnico": "O inciso VIII do art. 55-J da LGPD determina que a adoção de padrões para facilitar o controle dos titulares deve considerar as especificidades das atividades e o porte dos responsáveis.",
+        "fundamentacao_legal": "Lei n. 13.709/2018 (Art. 55-J, VIII)",
+        "fonte_url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm"
+      },
+      {
+        "numero": 3,
+        "topico": "NOCOES_INFORMATICA",
+        "enunciado": "No contexto de segurança da informação em ambientes corporativos de órgãos públicos, a garantia de que a informação só poderá ser acessada por usuários autorizados refere-se ao princípio da:",
+        "alternativas": {
+          "A": "Disponibilidade.",
+          "B": "Confidencialidade.",
+          "C": "Irretratabilidade.",
+          "D": "Integridade."
+        },
+        "gabarito": "B",
+        "comentario_tecnico": "A confidencialidade é o princípio da segurança da informação que assegura o acesso restrito a dados apenas por pessoas devidamente autorizadas.",
+        "fundamentacao_legal": "Diretrizes de Segurança da Informação / Lei n. 13.709/2018",
+        "fonte_url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm"
+      },
+      {
+        "numero": 4,
+        "topico": "NOCOES_INFORMATICA",
+        "enunciado": "Em suítes de escritório usuais, como o LibreOffice Writer e o Microsoft Word, o recurso utilizado para criar cópias idênticas de arquivos com nomes ou locais distintos de salvamento é o comando:",
+        "alternativas": {
+          "A": "Salvar Como (Save As).",
+          "B": "Exportar para PDF.",
+          "C": "Imprimir em lote.",
+          "D": "Bloquear documento."
+        },
+        "gabarito": "A",
+        "comentario_tecnico": "O comando 'Salvar Como' permite gravar o documento ativo sob um novo nome ou em outro diretório, preservando o arquivo original intacto.",
+        "fundamentacao_legal": "Manuais Técnicos de Aplicativos de Escritório",
+        "fonte_url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm"
+      },
+      {
+        "numero": 5,
+        "topico": "LGPD_13709",
+        "enunciado": "A cooperação internacional entre autoridades de proteção de dados pessoais, prevista na LGPD, constitui uma atribuição legal destinada a:",
+        "alternativas": {
+          "A": "Inibir o intercâmbio comercial entre países latino-americanos.",
+          "B": "Promover ações conjuntas e harmonização de padrões de salvaguarda de dados pessoais.",
+          "C": "Substituir os tratados internacionais de extradição por acordos de arquivos.",
+          "D": "Eliminar obrigações de sigilo fiscal e bancário em território nacional."
+        },
+        "gabarito": "B",
+        "comentario_tecnico": "A cooperação internacional (art. 55-J, inciso IX) visa fortalecer a proteção de dados além fronteiras por meio de ações conjuntas entre autoridades competentes.",
+        "fundamentacao_legal": "Lei n. 13.709/2018 (Art. 55-J, IX)",
+        "fonte_url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm"
+      }
+    ],
+    "radar_atualidades": {
+      "gancho_noticia": "A crescente fiscalização da ANPD sobre o uso de inteligência artificial e tratamento de dados pessoais por órgãos públicos e câmaras municipais.",
+      "conexao_edital": "Conexão direta com as atribuições da ANPD na LGPD (Art. 55-J) e os princípios de segurança da informação.",
+      "fonte_url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm"
+    },
+    "proposta_discursiva": {
+      "modo": "micro_escrita",
+      "enunciado": "Caracterize as tres idades dos arquivos e a funcao da Tabela de Temporalidade de Documentos."
+    }
+  }
+}

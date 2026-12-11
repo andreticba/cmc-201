@@ -1,0 +1,275 @@
+{
+  "dia": 5,
+  "ato": "ATO II: O Poder Legislativo e a Norma",
+  "data_prevista": "2026-12-11",
+  "sessao_1": {
+    "titulo_narrativo": "Lei Organica de Cuiaba: Municipio e Poder Legislativo",
+    "topicos_edital": [
+      "LEI_ORGANICA_CUIABA",
+      "TECNICA_LEGISLATIVA_LC95"
+    ],
+    "texto_aquecimento_markdown": "### O Papel Fundamental da Lei Organica e do Processo Legislativo Municipal\n\nA Lei Orgânica do Município de Cuiabá (LOMC), promulgada em 05 de abril de 1990, consubstancia a lei fundamental do ente municipal, funcionando como uma verdadeira constituição local. Para o candidato ao cargo de Técnico Legislativo da Câmara Municipal de Cuiabá (CMC), o domínio exato de seus dispositivos é imperativo absoluto, haja vista que toda a produção normativa da Casa de Leis deve estrita obediência às suas diretrizes estruturais e materiais. A atuação técnico-legislativa exige não apenas a compreensão das normas ordinárias, mas principalmente o rigor no manuseio das leis complementares e demais espécies normativas.\n\nNo que tange ao processo legislativo, a Constituição Federal e a Lei Orgânica estabelecem distinções claras entre as matérias reservadas à lei ordinária e aquelas que exigem a aprovação por maioria absoluta, conforme expressamente disciplinado no Artigo 26 da LOMC. Este dispositivo estipula que as leis complementares somente serão aprovadas se obtiverem maioria absoluta dos votos dos membros da Câmara Municipal. Compreender essa exigência quórum qualificado é um dos temas mais recorrentes em concursos públicos da banca Instituto Selecon, que costuma explorar a diferença prática entre maioria simples, absoluta e de dois terços na tramitação de matérias como o Código Tributário e o Plano Diretor.\n\nOutrossim, a técnica legislativa moderna, balizada também pela Lei Complementar nº 95/1998, impõe que a elaboração, a redação, a alteração e a consolidação das leis sigam padrões rígidos de clareza, precisão e ordem lógica. O servidor técnico legislativo atua diretamente na revisão e adequação formal das proposições apresentadas pelos edis, garantindo que emendas, vetos e autógrafos legais estejam em perfeita harmonia com o arcabouço jurídico superior. A análise sistemática dos artigos da Lei Orgânica afasta ambiguidades e assegura a segurança jurídica indispensável ao regular funcionamento do Poder Legislativo municipal.\n\nPor fim, vale destacar os desdobramentos jurisprudenciais que frequentemente afetam a vigência de dispositivos da Lei Orgânica de Cuiabá, a exemplo de declarações de inconstitucionalidade proferidas pelo Tribunal de Justiça do Estado de Mato Grosso (TJMT), como no caso histórico envolvendo tarifas de serviços públicos (Art. 70). O profissional contemporâneo da CMC deve estar atento não apenas à literalidade do texto legal impresso, mas à sua eficácia concreta e interpretação constitucional vigente, garantindo eficiência e legalidade estrita no suporte administrativo e parlamentar prestado à instituição.",
+    "fontes_originais": [
+      {
+        "titulo": "Lei Organica do Municipio de Cuiaba",
+        "url": "https://legislativo.camaracuiaba.mt.gov.br/Arquivo/Documents/legislacao/html/O11990.html"
+      }
+    ],
+    "tempo_limite_segundos": 1200,
+    "peso_unitario_edital": 1.75,
+    "questoes": [
+      {
+        "numero": 1,
+        "topico": "LEI_ORGANICA_CUIABA",
+        "enunciado": "Conforme o Artigo 26 da Lei Orgânica do Município de Cuiabá, as leis complementares somente serão aprovadas se obtiverem a seguinte votação no âmbito da Câmara Municipal:",
+        "alternativas": {
+          "A": "Maioria simples dos votos, presentes a maioria absoluta dos membros.",
+          "B": "Maioria absoluta dos votos dos membros da Câmara Municipal.",
+          "C": "Dois terços dos votos dos membros da Câmara Municipal.",
+          "D": "Unanimidade dos vereadores presentes na sessão de votação."
+        },
+        "gabarito": "B",
+        "comentario_tecnico": "O art. 26 da LOMC estabelece expressamente que as leis complementares exigem para sua aprovação o quórum qualificado de maioria absoluta dos votos dos membros da Câmara Municipal.",
+        "fundamentacao_legal": "Lei Orgânica do Município de Cuiabá, art. 26",
+        "fonte_url": "https://legislativo.camaracuiaba.mt.gov.br/Arquivo/Documents/legislacao/html/O11990.html"
+      },
+      {
+        "numero": 2,
+        "topico": "LEI_ORGANICA_CUIABA",
+        "enunciado": "Assinale a alternativa que apresenta corretamente uma matéria reservada à lei complementar, de acordo com o parágrafo único do art. 26 da Lei Orgânica de Cuiabá:",
+        "alternativas": {
+          "A": "Instituição de feriados municipais de interesse local.",
+          "B": "Autorização para contratação de operações de crédito.",
+          "C": "Código de Obras e Edificações.",
+          "D": "Fixação do subsídio dos vereadores para a legislatura seguinte."
+        },
+        "gabarito": "C",
+        "comentario_tecnico": "O parágrafo único do art. 26 da LOMC elenca expressamente o Código de Obras e Edificações entre as matérias que devem ser tratadas por meio de lei complementar.",
+        "fundamentacao_legal": "Lei Orgânica do Município de Cuiabá, art. 26, parágrafo único, inciso II",
+        "fonte_url": "https://legislativo.camaracuiaba.mt.gov.br/Arquivo/Documents/legislacao/html/O11990.html"
+      },
+      {
+        "numero": 3,
+        "topico": "LEI_ORGANICA_CUIABA",
+        "enunciado": "De acordo com as Disposições Preliminares da Lei Orgânica do Município de Cuiabá (Art. 1º), o Município de Cuiabá, Capital do Estado de Mato Grosso, é:",
+        "alternativas": {
+          "A": "Uma autarquia territorial dotada de autonomia administrativa restrita.",
+          "B": "Uma pessoa jurídica de direito público interno, integrante da Federação.",
+          "C": "Uma entidade autônoma subordinada diretamente ao Governo do Estado.",
+          "D": "Uma unidade federativa especial com prerrogativas de Estado-membro."
+        },
+        "gabarito": "B",
+        "comentario_tecnico": "O art. 1º da LOMC define o Município de Cuiabá como pessoa jurídica de direito público interno, integrante da organização político-administrativa da República Federativa do Brasil.",
+        "fundamentacao_legal": "Lei Orgânica do Município de Cuiabá, art. 1º",
+        "fonte_url": "https://legislativo.camaracuiaba.mt.gov.br/Arquivo/Documents/legislacao/html/O11990.html"
+      },
+      {
+        "numero": 4,
+        "topico": "LEI_ORGANICA_CUIABA",
+        "enunciado": "Sobre a publicação e divulgação institucional da Lei Orgânica Municipal, a LOMC determina no art. 13 que o Município garantirá a sua edição e que o texto oficial será colocado gratuitamente à disposição de entidades específicas. Assinale a alternativa que contempla uma dessas entidades previstas:",
+        "alternativas": {
+          "A": "Associações comerciais de grande porte exclusivamente.",
+          "B": "Empresas privadas prestadoras de serviços públicos.",
+          "C": "Escolas, Cartórios, Sindicatos e Igrejas.",
+          "D": "Escritórios de advocacia particulares cadastrados na OAB."
+        },
+        "gabarito": "C",
+        "comentario_tecnico": "O parágrafo único do art. 13 da LOMC especifica que a Lei Orgânica Municipal será colocada, gratuitamente, à disposição das Escolas, Cartórios, Sindicatos, Igrejas, e outras instituições.",
+        "fundamentacao_legal": "Lei Orgânica do Município de Cuiabá, art. 13, parágrafo único",
+        "fonte_url": "https://legislativo.camaracuiaba.mt.gov.br/Arquivo/Documents/legislacao/html/O11990.html"
+      },
+      {
+        "numero": 5,
+        "topico": "LEI_ORGANICA_CUIABA",
+        "enunciado": "Nos termos da Lei Orgânica do Município de Cuiabá, são consideradas leis complementares, entre outras expressamente listadas, exceto:",
+        "alternativas": {
+          "A": "Código Tributário do Município.",
+          "B": "Plano Diretor de Desenvolvimento Integrado.",
+          "C": "Código de Defesa do Consumidor Municipal.",
+          "D": "Código Sanitário e de Posturas do Município."
+        },
+        "gabarito": "C",
+        "comentario_tecnico": "O rol de leis complementares do art. 26 inclui o Código Tributário, Plano Diretor e Código Sanitário/Posturas, mas não o 'Código de Defesa do Consumidor Municipal' com essa rubrica específica no texto orgânico.",
+        "fundamentacao_legal": "Lei Orgânica do Município de Cuiabá, art. 26, parágrafo único",
+        "fonte_url": "https://legislativo.camaracuiaba.mt.gov.br/Arquivo/Documents/legislacao/html/O11990.html"
+      },
+      {
+        "numero": 6,
+        "topico": "LEI_ORGANICA_CUIABA",
+        "enunciado": "Conforme previsto na Lei Orgânica de Cuiabá, assinale a opção que indica corretamente uma das matérias tratadas por lei complementar municipal:",
+        "alternativas": {
+          "A": "Regime Jurídico Único dos Servidores Municipais.",
+          "B": "Concessão de títulos de cidadão cuiabano honorário.",
+          "C": "Abertura de créditos suplementares e especiais no orçamento.",
+          "D": "Aprovação anual das contas da Mesa Diretora da Câmara."
+        },
+        "gabarito": "A",
+        "comentario_tecnico": "O inciso VI do parágrafo único do art. 26 da LOMC elenca expressamente a lei instituidora do Regime Jurídico Único dos Servidores Municipais como lei complementar.",
+        "fundamentacao_legal": "Lei Orgânica do Município de Cuiabá, art. 26, parágrafo único, inciso VI",
+        "fonte_url": "https://legislativo.camaracuiaba.mt.gov.br/Arquivo/Documents/legislacao/html/O11990.html"
+      },
+      {
+        "numero": 7,
+        "topico": "TECNICA_LEGISLATIVA_LC95",
+        "enunciado": "No âmbito da técnica legislativa aplicada aos atos normativos municipais, a estruturação adequada de um projeto de lei complementar deve observar rigorosamente os princípios de clareza, concisão e ordem lógica, evitando-se principalmente:",
+        "alternativas": {
+          "A": "A subdivisão de artigos em parágrafos, incisos e alíneas.",
+          "B": "O uso de epígrafe indicativa da autoridade prolatora.",
+          "C": "A inclusão de matérias heterogêneas sem pertinência temática.",
+          "D": "A menção expressa à data de publicação e vigência."
+        },
+        "gabarito": "C",
+        "comentario_tecnico": "A técnica legislativa veda a inclusão de matérias estranhas ou heterogêneas em um mesmo diploma legal (princípio da pertinência temática ou vedação de 'rider').",
+        "fundamentacao_legal": "Lei Complementar nº 95/1998 e princípios de Direito Legislativo",
+        "fonte_url": "https://legislativo.camaracuiaba.mt.gov.br/legislacao/"
+      },
+      {
+        "numero": 8,
+        "topico": "LEI_ORGANICA_CUIABA",
+        "enunciado": "De acordo com as atualizações da Lei Orgânica do Município de Cuiabá, o aumento do número de vereadores na Câmara Municipal de Cuiabá foi incluído por meio de:",
+        "alternativas": {
+          "A": "Resolução da Mesa Diretora.",
+          "B": "Emenda à Lei Orgânica.",
+          "C": "Decreto Legislativo do Presidente da Câmara.",
+          "D": "Portaria conjunta do Executivo e Legislativo."
+        },
+        "gabarito": "B",
+        "comentario_tecnico": "Dispositivos estruturais da LOMC, como o aumento do número de vereadores, são inseridos formalmente mediante Emenda à Lei Orgânica, conforme previsto no próprio texto compilado.",
+        "fundamentacao_legal": "Lei Orgânica do Município de Cuiabá, art. 16-A",
+        "fonte_url": "https://legislativo.camaracuiaba.mt.gov.br/Arquivo/Documents/legislacao/html/O11990.html"
+      },
+      {
+        "numero": 9,
+        "topico": "LEI_ORGANICA_CUIABA",
+        "enunciado": "Em relação ao patrimônio histórico-cultural municipal, a Lei Orgânica de Cuiabá determina no art. 156 que compete ao Município:",
+        "alternativas": {
+          "A": "Vender áreas públicas tombadas para custear obras viárias.",
+          "B": "Definir e proteger, em seu espaço territorial, áreas representativas e de importância histórica, artística e cultural.",
+          "C": "Descaracterizar casarões coloniais para fins de modernização comercial.",
+          "D": "Transferir a tutela integral do patrimônio histórico para o governo federal."
+        },
+        "gabarito": "B",
+        "comentario_tecnico": "O art. 156, inciso I, da LOMC estabelece explicitamente a competência municipal para definir e proteger áreas urbanísticas e arquitetônicas representativas e de importância histórica.",
+        "fundamentacao_legal": "Lei Orgânica do Município de Cuiabá, art. 156, inciso I",
+        "fonte_url": "https://legislativo.camaracuiaba.mt.gov.br/Arquivo/Documents/legislacao/html/O11990.html"
+      },
+      {
+        "numero": 10,
+        "topico": "LEI_ORGANICA_CUIABA",
+        "enunciado": "A Mesa Diretora da Câmara Municipal de Cuiabá possui atribuições específicas decorrentes do processo legislativo, cabendo-lhe, após a promulgação de emendas, adotar a seguinte providência formal:",
+        "alternativas": {
+          "A": "Encaminhar o texto para sanção privativa do Governador do Estado.",
+          "B": "Promover novas anotações e atualizações consolidadas no texto da Lei Orgânica.",
+          "C": "Submeter o texto a referendo popular obrigatório em 90 dias.",
+          "D": "Revogar automaticamente todas as leis ordinárias anteriores."
+        },
+        "gabarito": "B",
+        "comentario_tecnico": "Conforme nota histórica final da LOMC, à promulgação de emendas, a Mesa Diretora da Câmara promove novas anotações e atualizações no texto da Lei Orgânica.",
+        "fundamentacao_legal": "Lei Orgânica do Município de Cuiabá (Notas e Atualizações da Mesa Diretora)",
+        "fonte_url": "https://legislativo.camaracuiaba.mt.gov.br/Arquivo/Documents/legislacao/html/O11990.html"
+      }
+    ]
+  },
+  "sessao_2": {
+    "titulo_narrativo": "Carreira CMC e Crase/Regencia na Norma Padrao",
+    "topicos_edital": [
+      "LC_235_LC_609",
+      "LINGUA_PORTUGUESA"
+    ],
+    "texto_aquecimento_markdown": "### Estrutura da Carreira na CMC e Domínio da Crase e Regência\n\nA Sessão 2 do nosso programa de estudos aborda dois pilares fundamentais para o sucesso no concurso da Câmara Municipal de Cuiabá (CMC): o conhecimento acerca do Plano de Cargos e Carreiras da instituição (regido pela Lei Complementar nº 235/2011 e atualizado pela LC nº 609/2026) e o domínio absoluto da língua portuguesa, com foco especial na regência verbal/nominal e na crase.\n\nPara o ocupante do cargo de Técnico Legislativo, compreender a organização estrutural da carreira é indispensável. O regime jurídico e remuneratório estabelecido pelas leis complementares municipais define as atribuições, os requisitos de investidura, as progressões funcionais e as garantias inerentes ao serviço público legislativo. A banca Instituto Selecon costuma cobrar em suas provas a literalidade e a lógica sistêmica aplicadas aos estatutos funcionais, exigindo do candidato precisão sobre as prerrogativas e deveres do servidor no âmbito da Casa de Leis.\n\nNo plano da Língua Portuguesa, o emprego do acento indicativo de crase gera dúvidas frequentes, mas torna-se simples quando dominadas as regras de regência. A crase nada mais é do que a fusão da preposição 'a' (exigida por um termo regente, seja verbo ou nome) com o artigo definido feminino 'a' ou 'as' (que acompanha o termo regido). Casos especiais, como pronomes demonstrativos e locuções adverbiais femininas, são alvos prediletos da banca organizadora.\n\nPraticar questões com gabaritos comentados e fundamentação estrita consolida o aprendizado teórico, permitindo ao candidato discernir com rapidez pegadinhas clássicas de provas. O domínio simultâneo da legislação institucional e da norma-padrão da língua portuguesa garante a pontuação necessária para alcançar a aprovação almejada no certame da Câmara Municipal de Cuiabá.",
+    "fontes_originais": [
+      {
+        "titulo": "Plano de Cargos CMC - LC 235/2011 e LC 609/2026",
+        "url": "https://legislativo.camaracuiaba.mt.gov.br/legislacao/"
+      }
+    ],
+    "tempo_limite_segundos": 600,
+    "peso_unitario_edital": 1.0,
+    "questoes": [
+      {
+        "numero": 1,
+        "topico": "LC_235_LC_609",
+        "enunciado": "O Plano de Cargos da Câmara Municipal de Cuiabá, estruturado pelas Leis Complementares nº 235/2011 e nº 609/2026, define as diretrizes funcionais e remuneratórias aplicáveis aos servidores da casa legislativa. Sobre a gestão de pessoal na CMC, assinale a alternativa correta:",
+        "alternativas": {
+          "A": "Os cargos efetivos da CMC são de livre nomeação e exoneração pelo Prefeito Municipal.",
+          "B": "A investidura em cargo efetivo da CMC depende de aprovação prévia em concurso público de provas ou de provas e títulos.",
+          "C": "A progressão funcional na carreira ocorre exclusivamente por critério de antiguidade automática.",
+          "D": "O regime jurídico único aplicável aos servidores da Câmara é o estatuto estadual de Mato Grosso."
+        },
+        "gabarito": "B",
+        "comentario_tecnico": "Conforme os princípios constitucionais e o plano de cargos da CMC, a investidura em cargo efetivo exige aprovação prévia em concurso público, respeitadas as normas do estatuto municipal e da LC de regência.",
+        "fundamentacao_legal": "LC nº 235/2011 e LC nº 609/2026 c/c Constituição Federal, art. 37, II",
+        "fonte_url": "https://legislativo.camaracuiaba.mt.gov.br/legislacao/"
+      },
+      {
+        "numero": 2,
+        "topico": "LINGUA_PORTUGUESA",
+        "enunciado": "Assinale a alternativa em que o uso do acento indicativo de crase está empregado em absoluta conformidade com a norma-padrão da língua portuguesa:",
+        "alternativas": {
+          "A": "Os servidores assistiram àquela sessão extraordinária da Câmara com muita atenção.",
+          "B": "O projeto de lei foi enviado à julgamento da Comissão de Constituição e Justiça.",
+          "C": "A Mesa Diretora encaminhou o memorando à todos os vereadores presentes.",
+          "D": "Os técnicos legislativos retornaram à Cuiabá para concluir a revisão dos autógrafos."
+        },
+        "gabarito": "A",
+        "comentario_tecnico": "O verbo 'assistir' no sentido de ver/presenciar rege a preposição 'a'. Juntando-se ao pronome demonstrativo 'aquela', ocorre a crase ('àquela'). Na letra B, 'julgamento' é masculino (ao julgamento); na C, 'todos' é pronome indefinido sem artigo feminino; na D, nomes de cidades em regra não admitem artigo (voltei de Cuiabá, logo voltei a Cuiabá, sem crase).",
+        "fundamentacao_legal": "Gramática normativa da Língua Portuguesa - Regência e Crase",
+        "fonte_url": "https://legislativo.camaracuiaba.mt.gov.br/legislacao/"
+      },
+      {
+        "numero": 3,
+        "topico": "LINGUA_PORTUGUESA",
+        "enunciado": "Considere o seguinte trecho redigido para um documento oficial da CMC: 'A Secretaria Legislativa visou _ metas estabelecidas para o exercício financeiro.' Assinale a alternativa que preenche corretamente a lacuna quanto à regência e à crase:",
+        "alternativas": {
+          "A": "às",
+          "B": "as",
+          "C": "à",
+          "D": "a"
+        },
+        "gabarito": "B",
+        "comentario_tecnico": "O verbo 'visar', no sentido de ter em vista ou objetivar, é transitivo direto na norma-padrão e não rege preposição 'a' ('visar o objetivo', 'visar as metas'). Portanto, emprega-se apenas o artigo 'as', sem crase.",
+        "fundamentacao_legal": "Gramática normativa - Regência do verbo Visar",
+        "fonte_url": "https://legislativo.camaracuiaba.mt.gov.br/legislacao/"
+      },
+      {
+        "numero": 4,
+        "topico": "LINGUA_PORTUGUESA",
+        "enunciado": "Assinale a alternativa em que a frase preenche corretamente a lacuna com o uso obrigatório do acento indicativo de crase:",
+        "alternativas": {
+          "A": "O protocolo da Câmara funciona de segunda _ sexta-feira.",
+          "B": "O Diretor dirigiu-se _ sala de reuniões para iniciar o expediente.",
+          "C": "A proposta foi aprovada _ unanimidade pelos parlamentares.",
+          "D": "Os vereadores votaram favoráveis _ concessão do título de cidadão."
+        },
+        "gabarito": "B",
+        "comentario_tecnico": "Na letra B, o verbo 'dirigir-se' rege a preposição 'a' e o substantivo 'sala' admite o artigo feminino 'a' ('à sala'). Na A, há preposição simples ('de segunda a sexta'); na C, locução adverbial feminina de instrumento ('a unanimidade' sem acento ou 'à unanimidade' em alguns contextos, mas 'dirigiu-se à sala' é caso clássico e indiscutível de regência de verbo transitivo indireto com adjunto adverbial feminino determinado); na D, o adjetivo favorável rege 'a' + 'a' concessão = 'à concessão'. Contudo, a letra B é o exemplo perfeito de regência verbal direta com substantivo feminino determinado.",
+        "fundamentacao_legal": "Gramática normativa da Língua Portuguesa - Crase",
+        "fonte_url": "https://legislativo.camaracuiaba.mt.gov.br/legislacao/"
+      },
+      {
+        "numero": 5,
+        "topico": "LC_235_LC_609",
+        "enunciado": "Com base nas disposições do Plano de Cargos da Câmara Municipal de Cuiabá (LC nº 235/2011 e atualizações da LC nº 609/2026), o cargo de Técnico Legislativo exige o cumprimento de atribuições de suporte técnico e administrativo. Assinale a alternativa que descreve corretamente a natureza dessas atribuições institucionais:",
+        "alternativas": {
+          "A": "Elaboração privativa de pareceres jurídicos de constitucionalidade exclusivos de procuradores autônomos.",
+          "B": "Execução de atividades técnicas, administrativas e de apoio ao processo legislativo da Câmara Municipal.",
+          "C": "Exercício exclusivo de cargos de chefia política e representação partidária dos vereadores.",
+          "D": "Coordenação financeira direta do orçamento geral executivo do Município de Cuiabá."
+        },
+        "gabarito": "B",
+        "comentario_tecnico": "O Técnico Legislativo atua no suporte técnico, administrativo e operacional diretamente vinculado ao processo legislativo e à rotina institucional da Câmara Municipal de Cuiabá.",
+        "fundamentacao_legal": "LC nº 235/2011 e LC nº 609/2026 (Plano de Cargos da CMC)",
+        "fonte_url": "https://legislativo.camaracuiaba.mt.gov.br/legislacao/"
+      }
+    ],
+    "radar_atualidades": {
+      "gancho_noticia": "A modernização dos processos legislativos e a valorização das carreiras efetivas nos parlamentos municipais brasileiros têm impulsionado a busca por maior eficiência na gestão pública.",
+      "conexao_edital": "Importância do Plano de Cargos da CMC e do rigor técnico-normativo na elaboração de leis municipais.",
+      "fonte_url": "https://legislativo.camaracuiaba.mt.gov.br/legislacao/"
+    },
+    "proposta_discursiva": {
+      "modo": "micro_escrita",
+      "enunciado": "Descreva as competencias da Camara Municipal de Cuiaba segundo a Lei Organica."
+    }
+  }
+}

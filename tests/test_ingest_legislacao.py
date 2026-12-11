@@ -99,3 +99,25 @@ def test_chunk_by_artigo_preserves_incisos_and_page_markers() -> None:
     assert c2.pagina_fim == 4
 
 
+def test_chunk_by_markdown_splits_headings_and_skips_empty_sections() -> None:
+    """[TEST:NEW] Garante chunking por secoes Markdown preservando titulo como referencia."""
+    sys.path.insert(0, str(ROOT / "scripts"))
+    import ingest_legislacao as ing
+
+    md_text = (
+        "# Lingua Portuguesa\n\n"
+        "## Crase\n"
+        "Nao ocorre crase antes de verbo ou palavra masculina.\n\n"
+        "## Secao Vazia\n\n"
+        "## Concordancia Verbal\n"
+        "O verbo concorda em numero e pessoa com o sujeito."
+    )
+    chunks = ing.chunk_by_markdown(md_text, max_chars=1200)
+    assert len(chunks) == 2
+    assert chunks[0].referencia_artigo == "Crase"
+    assert "Nao ocorre crase" in chunks[0].conteudo
+    assert chunks[1].referencia_artigo == "Concordancia Verbal"
+    assert "verbo concorda" in chunks[1].conteudo
+    assert all(c.conteudo.strip() for c in chunks)
+
+

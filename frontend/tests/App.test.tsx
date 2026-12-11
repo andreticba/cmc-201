@@ -120,5 +120,26 @@ describe("App state machine [TEST:NEW]", () => {
 
     expect(screen.getByRole("alert")).toHaveTextContent(/Nao foi possivel carregar/i);
   });
+
+  it("shows friendly message when server returns HTML fallback instead of JSON [TEST:BUGFIX]", async () => {
+    vi.stubGlobal(
+      "fetch",
+      vi.fn().mockResolvedValue({
+        ok: true,
+        headers: new Headers({ "content-type": "text/html; charset=utf-8" }),
+        json: async () => {
+          throw new SyntaxError("Unexpected token '<', \"<!doctype \"... is not valid JSON");
+        },
+      })
+    );
+
+    await act(async () => {
+      render(<App />);
+    });
+
+    const alert = screen.getByRole("alert");
+    expect(alert).toHaveTextContent(/ainda nao foi gerado/i);
+    expect(alert.textContent).not.toContain("Unexpected token");
+  });
 });
 

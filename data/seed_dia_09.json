@@ -1,0 +1,279 @@
+{
+  "dia": 9,
+  "ato": "ATO III: Tecnica, Arquivo e Comunicacao Oficial",
+  "data_prevista": "2026-12-15",
+  "sessao_1": {
+    "titulo_narrativo": "Contabilidade Publica, Orcamento e LRF",
+    "topicos_edital": [
+      "CONTABILIDADE_PUBLICA_4320",
+      "LRF_LC101"
+    ],
+    "texto_aquecimento_markdown": "### Fundamentos da Contabilidade Publica e da Responsabilidade Fiscal\n\nA contabilidade aplicada ao setor público desempenha um papel central no controle e na transparência da gestão dos recursos públicos, sendo exigência fundamental para o Técnico Legislativo em sua atuação na Câmara Municipal de Curitiba (CMC). As normas estabelecidas pela Lei nº 4.320/1964 e pela Lei Complementar nº 101/2000 (Lei de Responsabilidade Fiscal - LRF) determinam diretrizes rígidas sobre a escrituração, o registro de atos e fatos administrativos, e a prestação de contas à sociedade.\n\nUm dos pilares da gestão fiscal responsável é a transparência em tempo real, exigida pelo artigo 48 da LRF, que obriga a disponibilização de informações pormenorizadas sobre a execução orçamentária e financeira em meios eletrônicos de acesso público. Adicionalmente, o sistema integrado de administração financeira e controle atende a padrões mínimos de qualidade, garantindo que o cidadão e os órgãos de controle externo acompanhem a destinação dos dinheiros públicos com precisão e clareza absoluta.\n\nNo que tange aos registros contábeis, a legislação estabelece regras claras quanto ao regime aplicável. Conforme o artigo 50 da LRF, a despesa e a assunção de compromisso devem ser registradas segundo o regime de competência, enquanto o resultado dos fluxos financeiros é apurado, em caráter complementar, pelo regime de caixa. Outro aspecto de suma importância é a manutenção de um sistema de custos que permita a avaliação e o acompanhamento da gestão orçamentária, financeira e patrimonial.\n\nPor fim, cabe destacar a relevância dos controles internos e externos na administração pública. O artigo 80 da Lei nº 4.320/1964 determina que compete aos serviços de contabilidade verificar a exata observância dos limites das cotas trimestrais atribuídas a cada unidade orçamentária. Da mesma forma, a tomada de contas dos agentes responsáveis por bens ou dinheiros públicos, ressalvada a competência do Tribunal de Contas, é realizada ou superintendida pelos próprios serviços de contabilidade, garantindo a integridade patrimonial na CMC.",
+    "fontes_originais": [
+      {
+        "titulo": "Lei Complementar n. 101/2000",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp101.htm"
+      },
+      {
+        "titulo": "Lei n. 4.320/1964",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/l4320.htm"
+      }
+    ],
+    "tempo_limite_segundos": 1200,
+    "peso_unitario_edital": 1.75,
+    "questoes": [
+      {
+        "numero": 1,
+        "topico": "LRF_LC101",
+        "enunciado": "Segundo a Lei Complementar nº 101/2000 (Lei de Responsabilidade Fiscal), a escrituração das contas públicas observará que a despesa e a assunção de compromisso serão registradas segundo o seguinte regime:",
+        "alternativas": {
+          "A": "Regime de caixa exclusivamente.",
+          "B": "Regime de competência.",
+          "C": "Regime misto de adiantamento.",
+          "D": "Regime de competência apenas para receitas."
+        },
+        "gabarito": "B",
+        "comentario_tecnico": "O art. 50, inciso II, da LRF estabelece expressamente que a despesa e a assunção de compromisso serão registradas segundo o regime de competência, apurando-se o resultado dos fluxos financeiros pelo regime de caixa em caráter complementar.",
+        "fundamentacao_legal": "Lei Complementar nº 101/2000, art. 50, inciso II",
+        "fonte_url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp101.htm"
+      },
+      {
+        "numero": 2,
+        "topico": "CONTABILIDADE_PUBLICA_4320",
+        "enunciado": "De acordo com a Lei nº 4.320/1964, compete aos serviços de contabilidade ou órgãos equivalentes verificar a exata observância dos limites de:",
+        "alternativas": {
+          "A": "Cotas trimestrais atribuídas a cada unidade orçamentária.",
+          "B": "Empréstimos externos contraídos pelo Executivo.",
+          "C": "Subvenções sociais concedidas sem termo.",
+          "D": "Arrecadação de tributos municipais extraordinários."
+        },
+        "gabarito": "A",
+        "comentario_tecnico": "O art. 80 da Lei nº 4.320/1964 determina que compete aos serviços de contabilidade verificar a exata observância dos limites das cotas trimestrais atribuídas a cada unidade orçamentária.",
+        "fundamentacao_legal": "Lei nº 4.320/1964, art. 80",
+        "fonte_url": "https://www.planalto.gov.br/ccivil_03/leis/l4320.htm"
+      },
+      {
+        "numero": 3,
+        "topico": "LRF_LC101",
+        "enunciado": "Conforme o art. 50 da LRF, a Administração Pública manterá sistema que permita a avaliação e o acompanhamento da gestão orçamentária, financeira e patrimonial, denominado:",
+        "alternativas": {
+          "A": "Sistema de custos.",
+          "B": "Sistema de controle interno integrado.",
+          "C": "Sistema de auditoria prévia.",
+          "D": "Sistema de compensação financeira."
+        },
+        "gabarito": "A",
+        "comentario_tecnico": "O § 3º do art. 50 da LRF estipula que a Administração Pública manterá sistema de custos que permita a avaliação e o acompanhamento da gestão orçamentária, financeira e patrimonial.",
+        "fundamentacao_legal": "Lei Complementar nº 101/2000, art. 50, § 3º",
+        "fonte_url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp101.htm"
+      },
+      {
+        "numero": 4,
+        "topico": "CONTABILIDADE_PUBLICA_4320",
+        "enunciado": "Ressalvada a competência do Tribunal de Contas, a tomada de contas dos agentes responsáveis por bens ou dinheiros públicos será realizada ou superintendida pelos:",
+        "alternativas": {
+          "A": "Serviços de contabilidade.",
+          "B": "Chefes do Poder Executivo.",
+          "C": "Procuradores jurídicos do órgão.",
+          "D": "Conselhos de política fiscal."
+        },
+        "gabarito": "A",
+        "comentario_tecnico": "O art. 84 da Lei nº 4.320/1964 estabelece que, ressalvada a competência do Tribunal de Contas, a tomada de contas dos agentes responsáveis por bens ou dinheiros públicos será realizada ou superintendida pelos serviços de contabilidade.",
+        "fundamentacao_legal": "Lei nº 4.320/1964, art. 84",
+        "fonte_url": "https://www.planalto.gov.br/ccivil_03/leis/l4320.htm"
+      },
+      {
+        "numero": 5,
+        "topico": "LRF_LC101",
+        "enunciado": "A transparência da gestão fiscal será assegurada mediante a adoção de ações que incluem a liberação ao pleno conhecimento e acompanhamento da sociedade, em tempo real, de informações pormenorizadas sobre a execução orçamentária e financeira, em:",
+        "alternativas": {
+          "A": "Jornais de grande circulação impressos.",
+          "B": "Meios eletrônicos de acesso público.",
+          "C": "Boletinhos internos afixados em murais.",
+          "D": "Ata de reuniões fechadas do conselho."
+        },
+        "gabarito": "B",
+        "comentario_tecnico": "O art. 48, inciso II, da LRF exige a liberação ao pleno conhecimento e acompanhamento da sociedade, em tempo real, de informações pormenorizadas sobre a execução orçamentária e financeira, em meios eletrônicos de acesso público.",
+        "fundamentacao_legal": "Lei Complementar nº 101/2000, art. 48, II",
+        "fonte_url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp101.htm"
+      },
+      {
+        "numero": 6,
+        "topico": "LRF_LC101",
+        "enunciado": "De acordo com o art. 50 da LRF, a disponibilidade de caixa constará de registro próprio, de modo que os recursos vinculados a órgão, fundo ou despesa obrigatória fiquem:",
+        "alternativas": {
+          "A": "Fundidos em conta única sem identificação.",
+          "B": "Identificados e escriturados de forma individualizada.",
+          "C": "Aplicados obrigatoriamente em títulos da dívida.",
+          "D": "Bloqueados até o final do exercício financeiro."
+        },
+        "gabarito": "B",
+        "comentario_tecnico": "O art. 50, inciso I, da LRF determina que a disponibilidade de caixa constará de registro próprio, de modo que os recursos vinculados fiquem identificados e escriturados de forma individualizada.",
+        "fundamentacao_legal": "Lei Complementar nº 101/2000, art. 50, I",
+        "fonte_url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp101.htm"
+      },
+      {
+        "numero": 7,
+        "topico": "LRF_LC101",
+        "enunciado": "O Relatório Resumido da Execução Orçamentária será acompanhado de demonstrativos específicos. No relatório referente ao último bimestre do exercício, inclui-se também o demonstrativo de:",
+        "alternativas": {
+          "A": "Restos a pagar e atendimento de exigências legais.",
+          "B": "Previsão de inflação para os próximos cinco anos.",
+          "C": "Remuneração individualizada dos servidores ativos.",
+          "D": "Doações recebidas de entidades privadas internacionais."
+        },
+        "gabarito": "A",
+        "comentario_tecnico": "O art. 53 da LRF estabelece que o relatório referente ao último bimestre do exercício será acompanhado também de demonstrativos do atendimento de exigências legais, bem como detalhamento de Restos a Pagar.",
+        "fundamentacao_legal": "Lei Complementar nº 101/2000, art. 53, § 1º",
+        "fonte_url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp101.htm"
+      },
+      {
+        "numero": 8,
+        "topico": "LRF_LC101",
+        "enunciado": "A demonstração das variações patrimoniais, nas contas públicas, deverá dar destaque especial a:",
+        "alternativas": {
+          "A": "Origem e ao destino dos recursos provenientes da alienação de ativos.",
+          "B": "Ganhos obtidos exclusivamente com aplicações de curto prazo.",
+          "C": "Despesas com pessoal inativo e pensionistas.",
+          "D": "Arrecadação de tributos de competência federal."
+        },
+        "gabarito": "A",
+        "comentario_tecnico": "Conforme o art. 50 da LRF, a demonstração das variações patrimoniais dará destaque à origem e ao destino dos recursos provenientes da alienação de ativos.",
+        "fundamentacao_legal": "Lei Complementar nº 101/2000, art. 50",
+        "fonte_url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp101.htm"
+      },
+      {
+        "numero": 9,
+        "topico": "CONTABILIDADE_PUBLICA_4320",
+        "enunciado": "Segundo a Lei nº 4.320/1964, o controle estabelecido no inciso III do artigo 75, quando cabível, far-se-á em termos de:",
+        "alternativas": {
+          "A": "Unidades de medida previamente estabelecidas para cada atividade.",
+          "B": "Percentual fixo sobre a receita corrente líquida.",
+          "C": "Quantidade de servidores alocados no setor.",
+          "D": "Montante de empréstimos amortizados no ano."
+        },
+        "gabarito": "A",
+        "comentario_tecnico": "O parágrafo único do art. 79 da Lei nº 4.320/1964 dispõe que o controle far-se-á, quando for o caso, em termos de unidades de medida previamente estabelecidas para cada atividade.",
+        "fundamentacao_legal": "Lei nº 4.320/1964, art. 79, parágrafo único",
+        "fonte_url": "https://www.planalto.gov.br/ccivil_03/leis/l4320.htm"
+      },
+      {
+        "numero": 10,
+        "topico": "LRF_LC101",
+        "enunciado": "No caso das demonstrações contábeis conjuntas exigidas pela Lei de Responsabilidade Fiscal, a regra para as operações intragovernamentais é que elas sejam:",
+        "alternativas": {
+          "A": "Somadas integralmente ao resultado consolidado.",
+          "B": "Excluídas.",
+          "C": "Registradas apenas em rubricas de compensação.",
+          "D": "Avaliadas por estimativa atuarial."
+        },
+        "gabarito": "B",
+        "comentario_tecnico": "O § 1º do art. 50 da LRF estabelece expressamente que, no caso das demonstrações conjuntas, excluir-se-ão as operações intragovernamentais.",
+        "fundamentacao_legal": "Lei Complementar nº 101/2000, art. 50, § 1º",
+        "fonte_url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp101.htm"
+      }
+    ]
+  },
+  "sessao_2": {
+    "titulo_narrativo": "Porcentagem, Regra de Tres e Atendimento ao Publico",
+    "topicos_edital": [
+      "RACIOCINIO_LOGICO",
+      "ETICA_1171"
+    ],
+    "texto_aquecimento_markdown": "### Raciocínio Lógico e Conduta Ética no Serviço Público\n\nA resolução de problemas matemáticos envolvendo razões, proporções, regras de três e porcentagens é exigência recorrente nas provas elaboradas pelo Instituto Selecon para cargos técnico-administrativos. Para o profissional que atuará na Câmara Municipal de Curitiba, dominar tais conceitos garante agilidade e precisão no processamento de dados orçamentários, estatísticas legislativas e conferência de documentos técnicos.\n\nParalelamente, a conduta ética do servidor público é regida por normativos rígidos, destacando-se o Código de Ética Profissional do Servidor Público Civil do Poder Executivo Federal (aplicado subsidiariamente e como parâmetro moral). A moralidade administrativa não se limita à distinção entre o bem e o mal, exigindo do agente público a certeza de que o trabalho diário deve ser pautado pela dignidade, decoro, zelo e eficácia no atendimento aos cidadãos.\n\nA cortesia, a atenção e a presteza no trato com o público e com os colegas de trabalho constituem deveres fundamentais do servidor. Na rotina da Câmara Municipal, o Técnico Legislativo lida constantemente com demandas da sociedade, exigindo postura ética irrepreensível, transparência e respeito estrito aos princípios da legalidade e da impessoalidade.",
+    "fontes_originais": [
+      {
+        "titulo": "Lei Complementar n. 101/2000",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp101.htm"
+      }
+    ],
+    "tempo_limite_segundos": 600,
+    "peso_unitario_edital": 1.0,
+    "questoes": [
+      {
+        "numero": 1,
+        "topico": "RACIOCINIO_LOGICO",
+        "enunciado": "Um projeto de lei tramitou na Câmara Municipal e sofreu um acréscimo de 20% em seu orçamento inicial de R$ 50.000,00. Em seguida, houve uma redução de 10% sobre o novo valor. O valor final do orçamento é de:",
+        "alternativas": {
+          "A": "R$ 52.000,00",
+          "B": "R$ 54.000,00",
+          "C": "R$ 55.000,00",
+          "D": "R$ 58.000,00"
+        },
+        "gabarito": "B",
+        "comentario_tecnico": "Calculando o acréscimo: R$ 50.000 * 1,20 = R$ 60.000,00. Aplicando a redução de 10%: R$ 60.000 * 0,90 = R$ 54.000,00.",
+        "fundamentacao_legal": "Matemática Básica - Porcentagens sucessivas",
+        "fonte_url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp101.htm"
+      },
+      {
+        "numero": 2,
+        "topico": "RACIOCINIO_LOGICO",
+        "enunciado": "Se 6 servidores conseguem protocolar e arquivar 1.200 processos em 4 dias de trabalho, o número de dias necessários para que 8 servidores façam o mesmo serviço de 1.200 processos, mantendo o mesmo ritmo, é de:",
+        "alternativas": {
+          "A": "2 dias",
+          "B": "3 dias",
+          "C": "4 dias",
+          "D": "5 dias"
+        },
+        "gabarito": "B",
+        "comentario_tecnico": "Regra de três inversamente proporcional entre servidores e dias. 6 servidores * 4 dias = 24 'servidor-dias'. Para 8 servidores: 24 / 8 = 3 dias.",
+        "fundamentacao_legal": "Matemática Básica - Regra de Três",
+        "fonte_url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp101.htm"
+      },
+      {
+        "numero": 3,
+        "topico": "ETICA_1171",
+        "enunciado": "Constitui dever fundamental do servidor público, de acordo com as normas de ética na administração:",
+        "alternativas": {
+          "A": "Retardar a tramitação de documentos para análise aprofundada.",
+          "B": "Ser assíduo e pontual ao serviço.",
+          "C": "Utilizar cargo público para obter vantagens em benefício próprio.",
+          "D": "Ocultar informações de interesse público para preservar sigilo absoluto."
+        },
+        "gabarito": "B",
+        "comentario_tecnico": "A assiduidade e a pontualidade são deveres fundamentais do servidor público, garantindo a prestação contínua e eficiente do serviço à população.",
+        "fundamentacao_legal": "Decreto nº 1.171/1994, art. XIV",
+        "fonte_url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp101.htm"
+      },
+      {
+        "numero": 4,
+        "topico": "RACIOCINIO_LOGICO",
+        "enunciado": "Em um setor da Câmara Municipal, o preço de aquisição de insumos de escritório teve um reajuste de 25%. Se o preço atual do pacote de papel é R$ 40,00, o preço antes do reajuste era de:",
+        "alternativas": {
+          "A": "R$ 30,00",
+          "B": "R$ 32,00",
+          "C": "R$ 35,00",
+          "D": "R$ 38,00"
+        },
+        "gabarito": "B",
+        "comentario_tecnico": "Seja x o valor anterior: x * 1,25 = 40 => x = 40 / 1,25 => x = 32,00.",
+        "fundamentacao_legal": "Matemática Básica - Porcentagem inversa",
+        "fonte_url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp101.htm"
+      },
+      {
+        "numero": 5,
+        "topico": "ETICA_1171",
+        "enunciado": "A moralidade da Administração Pública não se limita à distinção entre o bem e o mal, devendo ser acrescida da ideia de:",
+        "alternativas": {
+          "A": "Lucratividade das operações financeiras.",
+          "B": "Fidelidade pessoal ao superior hierárquico.",
+          "C": "Atuação exclusiva em regime de plantão.",
+          "D": "Finalidade, que é o bem comum."
+        },
+        "gabarito": "D",
+        "comentario_tecnico": "A moralidade administrativa integra o atuar público tendo sempre como finalidade essencial o atendimento ao bem comum e ao interesse público.",
+        "fundamentacao_legal": "Decreto nº 1.171/1994, item II",
+        "fonte_url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp101.htm"
+      }
+    ],
+    "radar_atualidades": {
+      "gancho_noticia": "O fortalecimento dos portais de transparência municipal e o uso de dados abertos para controle social da execução orçamentária.",
+      "conexao_edital": "Artigo 48 da Lei Complementar nº 101/2000 e princípios da administração pública.",
+      "fonte_url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp101.htm"
+    },
+    "proposta_discursiva": {
+      "modo": "micro_escrita",
+      "enunciado": "Explique a importância da transparência fiscal em tempo real conforme exigido pelo artigo 48 da Lei Complementar nº 101/2000 no âmbito do serviço público legislativo."
+    }
+  }
+}

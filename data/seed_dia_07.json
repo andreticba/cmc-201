@@ -1,0 +1,280 @@
+{
+  "dia": 7,
+  "ato": "ATO III: Tecnica, Arquivo e Comunicacao Oficial",
+  "data_prevista": "2026-12-13",
+  "sessao_1": {
+    "titulo_narrativo": "Processo Legislativo, Tecnica Legislativa e Redacao Oficial",
+    "topicos_edital": [
+      "TECNICA_LEGISLATIVA_LC95",
+      "REDACAO_OFICIAL_PR",
+      "REGIMENTO_INTERNO_CMC"
+    ],
+    "texto_aquecimento_markdown": "### Fundamentos da Tecnica Legislativa e do Processo na CMC\n\nA elaboração de normas jurídicas no âmbito municipal exige rigor técnico, clareza e estrita observância às diretrizes estabelecidas pela Lei Complementar nº 95/1998, bem como ao Regimento Interno da Câmara Municipal de Cuiabá (Resolução nº 08/2016). Para o Técnico Legislativo, compreender a engrenagem do processo legislativo não é apenas um diferencial, mas um requisito essencial para garantir a segurança jurídica e a eficácia das proposições que tramitam pelo Parlamento.\n\nO processo legislativo municipal engloba a iniciativa, a discussão, a votação, a sanção ou veto, e a promulgação das leis. Conforme o Regimento Interno da CMC, as proposições devem seguir uma tramitação regrada, passando por comissões permanentes e especiais, respeitando os prazos regimentais e os regimes de urgência quando aplicáveis. O domínio dessas etapas assegura que o servidor preste um assessoramento de excelência aos parlamentares e setores administrativos.\n\nNo que tange à técnica de elaboração, redação e alteração das leis, a LC nº 95/1998 impõe regras severas de clareza, precisão e ordem lógica. O texto normativo deve utilizar palavras e expressões em seu sentido comum, empregando frases curtas e concisas, construídas preferencialmente na ordem direta. Evita-se, assim, o preciosismo, o neologismo e adjetivações dispensáveis, garantindo que o cidadão compreenda imediatamente o alcance e o significado da norma produzida pelo Poder Legislativo.\n\nPor fim, a documentação e os registros oficiais, como a lavratura de atas das sessões ordinárias e extraordinárias — regulamentadas pelo artigo 141 do Regimento Interno da CMC —, exigem padrão uniforme, organização cronológica em anais e recolhimento adequado ao arquivo. A precisão na guarda desses registros consolida a memória institucional da Câmara Municipal de Cuiabá e assegura a transparência pública perante a sociedade cuiabana.",
+    "fontes_originais": [
+      {
+        "titulo": "Resolucao n. 08, de 15 de dezembro de 2016 (Regimento Interno CMC)",
+        "url": "https://legislativo.camaracuiaba.mt.gov.br/Arquivo/Documents/legislacao/html/R82016.html"
+      },
+      {
+        "titulo": "Lei Complementar n. 95/1998 (Tecnica Legislativa)",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp95.htm"
+      }
+    ],
+    "tempo_limite_segundos": 1200,
+    "peso_unitario_edital": 1.75,
+    "questoes": [
+      {
+        "numero": 1,
+        "topico": "TECNICA_LEGISLATIVA_LC95",
+        "enunciado": "Nos termos da Lei Complementar nº 95/1998, que dispõe sobre a elaboração, a redação e a alteração das leis, as disposições normativas devem ser redigidas com clareza, precisão e ordem lógica. Para a obtenção de clareza, é correto:",
+        "alternativas": {
+          "A": "usar expressões regionais e locais para aproximar a norma da realidade da população cuiabana.",
+          "B": "usar as palavras e as expressões em seu sentido comum, salvo quando a norma versar sobre assunto técnico.",
+          "C": "empregar frases longas e complexas, recheadas de adjetivações e figuras de linguagem para enriquecer o texto.",
+          "D": "utilizar o tempo verbal no passado ou condicional em todo o texto legal para garantir maior solemnidade."
+        },
+        "gabarito": "B",
+        "comentario_tecnico": "A LC nº 95/1998 estabelece no art. 11, I, 'a', que para obter clareza deve-se usar as palavras e as expressões em seu sentido comum, exceto quando a norma versar sobre assunto técnico, hipótese em que se empregará a nomenclatura própria da área.",
+        "fundamentacao_legal": "Lei Complementar nº 95/1998, art. 11, inciso I, alínea 'a'.",
+        "fonte_url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp95.htm"
+      },
+      {
+        "numero": 2,
+        "topico": "TECNICA_LEGISLATIVA_LC95",
+        "enunciado": "Segundo as diretrizes de técnica legislativa da Lei Complementar nº 95/1998 relativas à precisão, assinale a alternativa que apresenta uma conduta adequada na elaboração de textos normativos:",
+        "alternativas": {
+          "A": "Empregar termos sinônimos ao longo do texto para evitar a repetição enfadonha de palavras.",
+          "B": "Utilizar siglas livremente sem necessidade de explicitação na primeira menção.",
+          "C": "Evitar o emprego de expressão ou palavra que confira duplo sentido ao texto.",
+          "D": "Grafar sempre em algarismos arábicos quaisquer referências a números, datas e percentuais."
+        },
+        "gabarito": "C",
+        "comentario_tecnico": "A precisão normativa exige o rigor na escolha dos termos, vedando o uso de palavras que gerem ambiguidades ou duplo sentido (art. 11, II, da LC 95/98). A sinonímia é evitada na legislação para não gerar dúvida interpretativa.",
+        "fundamentacao_legal": "Lei Complementar nº 95/1998, art. 11, inciso II.",
+        "fonte_url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp95.htm"
+      },
+      {
+        "numero": 3,
+        "topico": "TECNICA_LEGISLATIVA_LC95",
+        "enunciado": "Conforme a Lei Complementar nº 95/1998, com a redação dada pela Lei Complementar nº 107, regra geral, devem ser grafadas por extenso quaisquer referências a números e percentuais, exceto:",
+        "alternativas": {
+          "A": "apenas datas e horas.",
+          "B": "data, número de lei e nos casos em que houver prejuízo para a compreensão do texto.",
+          "C": "valores monetários e prazos processuais.",
+          "D": "quantidades inferiores a dez."
+        },
+        "gabarito": "B",
+        "comentario_tecnico": "O art. 11, inciso I, alínea 'f', da LC nº 95/1998 determina que se grafem por extenso números e percentuais, exceto data, número de lei e nos casos em que houver prejuízo para a compreensão do texto.",
+        "fundamentacao_legal": "Lei Complementar nº 95/1998, art. 11, inciso I, alínea 'f'.",
+        "fonte_url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp95.htm"
+      },
+      {
+        "numero": 4,
+        "topico": "REGIMENTO_INTERNO_CMC",
+        "enunciado": "De acordo com o Regimento Interno da Câmara Municipal de Cuiabá (Resolução nº 08/2016), lavrar-se-á a ata com a sinopse dos trabalhos de cada sessão, cuja redação obedecerá a padrão uniforme. Sobre as atas digitadas, é correto afirmar que serão:",
+        "alternativas": {
+          "A": "publicadas exclusivamente em meio impresso e descartadas após o encerramento do exercício financeiro.",
+          "B": "organizadas em anais, por ordem cronológica, encadernadas por sessão legislativa e recolhidas ao arquivo.",
+          "C": "mantidas sob sigilo até a aprovação definitiva pelo Plenário na legislatura subsequente.",
+          "D": "enviadas mensalmente ao Tribunal de Contas do Estado sem necessidade de arquivamento interno."
+        },
+        "gabarito": "B",
+        "comentario_tecnico": "O art. 141, § 1º, do Regimento Interno da CMC estabelece que as atas digitadas serão organizadas em anais, por ordem cronológica, encadernadas por sessão legislativa e recolhidas ao arquivo.",
+        "fundamentacao_legal": "Resolucao n. 08, de 15 de dezembro de 2016 (Regimento Interno CMC), art. 141, § 1º.",
+        "fonte_url": "https://legislativo.camaracuiaba.mt.gov.br/Arquivo/Documents/legislacao/html/R82016.html"
+      },
+      {
+        "numero": 5,
+        "topico": "REGIMENTO_INTERNO_CMC",
+        "enunciado": "Conforme o art. 141, § 2º, do Regimento Interno da Câmara Municipal de Cuiabá, constará obrigatoriamente da ata das sessões:",
+        "alternativas": {
+          "A": "a transcrição integral, palavra por palavra, de todos os discursos proferidos na tribuna.",
+          "B": "a lista nominal de presença e de ausência às Sessões Ordinárias e Extraordinárias da Câmara.",
+          "C": "o relatório detalhado dos gastos de cada gabinete parlamentar.",
+          "D": "a avaliação de desempenho dos servidores técnicos lotados no apoio legislativo."
+        },
+        "gabarito": "B",
+        "comentario_tecnico": "O Regimento Interno da CMC determina expressamente em seu art. 141, § 2º, que da ata constará a lista nominal de presença e de ausência às Sessões Ordinárias e Extraordinárias da Câmara.",
+        "fundamentacao_legal": "Resolucao n. 08, de 15 de dezembro de 2016 (Regimento Interno CMC), art. 141, § 2º.",
+        "fonte_url": "https://legislativo.camaracuiaba.mt.gov.br/Arquivo/Documents/legislacao/html/R82016.html"
+      },
+      {
+        "numero": 6,
+        "topico": "TECNICA_LEGISLATIVA_LC95",
+        "enunciado": "No tocante à estrutura e numeração das normas na legislação brasileira, conforme a Lei Complementar nº 95/1998, as leis complementares, as leis ordinárias e as leis delegadas terão:",
+        "alternativas": {
+          "A": "numeração sequencial em continuidade às séries iniciadas em 1946.",
+          "B": "numeração reiniciada a cada ano civil, tal como ocorre com o orçamento.",
+          "C": "numeração desvinculada, iniciada sempre a partir do número 1 em cada legislatura municipal.",
+          "D": "numeração alfanumérica controlada exclusivamente pelo Poder Executivo Federal."
+        },
+        "gabarito": "A",
+        "comentario_tecnico": "O art. 2º, § 2º, II, da LC nº 95/1998 define que as leis complementares, as leis ordinárias e as leis delegadas terão numeração sequencial em continuidade às séries iniciadas em 1946.",
+        "fundamentacao_legal": "Lei Complementar nº 95/1998, art. 2º, § 2º, inciso II.",
+        "fonte_url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp95.htm"
+      },
+      {
+        "numero": 7,
+        "topico": "REDACAO_OFICIAL_PR",
+        "enunciado": "A redação oficial orienta-se por atributos fundamentais que garantem a eficácia da comunicação administrativa e legislativa. O atributo que veda a inclusão de impressões individuais de quem redige, estabelecendo que o emissor é sempre o serviço público, denomina-se:",
+        "alternativas": {
+          "A": "Clareza.",
+          "B": "Concisão.",
+          "C": "Impessoalidade.",
+          "D": "Formalidade."
+        },
+        "gabarito": "C",
+        "comentario_tecnico": "A impessoalidade na redação oficial caracteriza-se pela ausência de marcas da personalidade do autor, pois o pronunciamento é sempre da instituição pública, refletindo o interesse público.",
+        "fundamentacao_legal": "Manual de Redação da Presidência da República (Atributos da Redação Oficial).",
+        "fonte_url": "https://selecon-mt.selecao.net.br/informacoes/102/"
+      },
+      {
+        "numero": 8,
+        "topico": "REDACAO_OFICIAL_PR",
+        "enunciado": "Transmitir o máximo de informação com o mínimo de palavras necessárias, evitando a prolixidade e o excesso de vocábulos desnecessários, refere-se diretamente ao atributo da redação oficial denominado:",
+        "alternativas": {
+          "A": "Concisão.",
+          "B": "Preciosismo.",
+          "C": "Ambiguidade.",
+          "D": "Subjetividade."
+        },
+        "gabarito": "A",
+        "comentario_tecnico": "A concisão é o atributo que preza pela economia de palavras, exigindo que o texto seja direto e informativo, eliminando rodeios e redundâncias.",
+        "fundamentacao_legal": "Manual de Redação da Presidência da República (Atributos da Redação Oficial).",
+        "fonte_url": "https://selecon-mt.selecao.net.br/informacoes/102/"
+      },
+      {
+        "numero": 9,
+        "topico": "TECNICA_LEGISLATIVA_LC95",
+        "enunciado": "De acordo com a Lei Complementar nº 95/1998, na construção das orações que compõem os textos normativos, deve-se adotar preferencialmente:",
+        "alternativas": {
+          "A": "a ordem inversa, para conferir tom literário e solene à lei municipal.",
+          "B": "a ordem direta, evitando preciosismo, neologismo e adjetivações dispensáveis.",
+          "C": "orações subordinadas extensas com múltiplos intercalados.",
+          "D": "voz passiva sintética com gerúndios encadeados."
+        },
+        "gabarito": "B",
+        "comentario_tecnico": "O art. 11, I, 'c', da LC nº 95/1998 determina expressamente a construção das orações na ordem direta, evitando preciosismo, neologismo e adjetivações dispensáveis.",
+        "fundamentacao_legal": "Lei Complementar nº 95/1998, art. 11, inciso I, alínea 'c'.",
+        "fonte_url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp95.htm"
+      },
+      {
+        "numero": 10,
+        "topico": "TECNICA_LEGISLATIVA_LC95",
+        "enunciado": "Sobre o uso de siglas na elaboração legislativa, a Lei Complementar nº 95/1998 estabelece que o redator deve:",
+        "alternativas": {
+          "A": "empregar quaisquer siglas de conhecimento geral da administração sem restrições.",
+          "B": "usar apenas siglas consagradas pelo uso, observado que a primeira referência no texto seja acompanhada de explicitação de seu significado.",
+          "C": "evitar totalmente o uso de siglas, mesmo as consagradas, exigindo a grafia por extenso em todas as menções.",
+          "D": "criar novas siglas institucionais para abreviar o nome de órgãos públicos municipais."
+        },
+        "gabarito": "B",
+        "comentario_tecnico": "O art. 11, I, alínea 'e', da LC nº 95/1998 autoriza apenas o uso de siglas consagradas pelo uso, impondo que a primeira referência no texto venha acompanhada da explicitação do seu significado.",
+        "fundamentacao_legal": "Lei Complementar nº 95/1998, art. 11, inciso I, alínea 'e'.",
+        "fonte_url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp95.htm"
+      }
+    ]
+  },
+  "sessao_2": {
+    "titulo_narrativo": "Concordancia, Pontuacao e Pronomes de Tratamento",
+    "topicos_edital": [
+      "LINGUA_PORTUGUESA",
+      "REDACAO_OFICIAL_PR"
+    ],
+    "texto_aquecimento_markdown": "### Domínio Gramatical e Redação Oficial no Serviço Público\n\nA Língua Portuguesa constitui instrumento de trabalho primordial para o ocupante do cargo de Técnico Legislativo. A produção de documentos oficiais, editais, atas e atos normativos na Câmara Municipal de Cuiabá requer absoluto rigor gramatical, com especial atenção às regras de concordância verbal e nominal, ao uso correto dos sinais de pontuação e ao emprego adequado dos pronomes de tratamento.\n\nA concordância verbal estabelece que o verbo deve concordar com seu sujeito em número e pessoa. Casos especiais, como sujeitos compostos, expressões partitivas e verbos impessoais, costumam ser exigidos com frequência em bancas como o Instituto Selecon. Da mesma forma, a concordância nominal rege a harmonização entre substantivos e seus modificadores (adjetivos, artigos, numerais e particípios), exigindo precisão na seleção de gênero e número.\n\nNo que tange aos pronomes de tratamento, a redação oficial exige o emprego correto das formas de cortesia e abreviaturas. O tratamento adequado para autoridades como vereadores, prefeitos e chefes do Poder Executivo deve respeitar o cargo e a hierarquia institucional, empregando-se 'Vossa Excelência' para autoridades em exercício e 'Sua Excelência' ao referir-se a elas na terceira pessoa. A pontuação, por sua vez, atua como elemento estruturador do sentido, impedindo ambiguidades e garantindo a clareza exigida pela norma padrão.",
+    "fontes_originais": [
+      {
+        "titulo": "Manual de Redacao da Presidencia da Republica (3a ed., 2018 - Sintese)",
+        "url": "https://selecon-mt.selecao.net.br/informacoes/102/"
+      }
+    ],
+    "tempo_limite_segundos": 600,
+    "peso_unitario_edital": 1.0,
+    "questoes": [
+      {
+        "numero": 1,
+        "topico": "LINGUA_PORTUGUESA",
+        "enunciado": "Assinale a alternativa em que a concordância verbal está em perfeita conformidade com a norma-padrão da língua portuguesa:",
+        "alternativas": {
+          "A": "Faltou recursos financeiros para a conclusão das obras do prédio administrativo da Câmara Municipal.",
+          "B": "Devem existir mecanismos mais eficientes de controle na tramitação das proposições legislativas.",
+          "C": "Faz muitos anos que os servidores públicos aguardam a revisão do plano de carreira.",
+          "D": "Bateu duas horas no relógio da torre quando encerrou-se a sessão ordinária."
+        },
+        "gabarito": "B",
+        "comentario_tecnico": "O verbo 'existir' é pessoal e concorda com o sujeito paciente ('mecanismos mais eficientes...'). Na alternativa A, o correto seria 'Faltaram recursos'; na C, 'Faz muitos anos' (verbo fazer indicando tempo decorrido é impessoal); na D, 'Bateram duas horas' (o verbo bateu concorda com horas, indicando contagem).",
+        "fundamentacao_legal": "Gramática Normativa da Língua Portuguesa - Regras de Concordância Verbal.",
+        "fonte_url": "https://selecon-mt.selecao.net.br/informacoes/102/"
+      },
+      {
+        "numero": 2,
+        "topico": "LINGUA_PORTUGUESA",
+        "enunciado": "Analise as frases abaixo quanto à concordância nominal e assinale a opção correta:",
+        "alternativas": {
+          "A": "É proibido entrada de pessoas não autorizadas no plenário durante as deliberações.",
+          "B": "A diretoria encaminhou anexo os relatórios de gestão financeira da Casa.",
+          "C": "Seguem inclusos os documentos solicitados pela Comissão Permanente.",
+          "D": "Os técnicos elaboraram os pareceres o mais rápido possível."
+        },
+        "gabarito": "C",
+        "comentario_tecnico": "O adjetivo 'incluso' concorda com o substantivo a que se refere ('os documentos', masculino plural). Na A, o correto seria 'É proibida a entrada' (com artigo determinando); na B, 'encaminhou anexo' (anexo concorda com o termo, devendo ser 'anexos' ou 'em anexo'); a D está correta na expressão 'o mais rápido possível', mas a C apresenta concordância nominal exemplar e direta.",
+        "fundamentacao_legal": "Gramática Normativa da Língua Portuguesa - Concordância Nominal.",
+        "fonte_url": "https://selecon-mt.selecao.net.br/informacoes/102/"
+      },
+      {
+        "numero": 3,
+        "topico": "REDACAO_OFICIAL_PR",
+        "enunciado": "De acordo com as normas de redação oficial relativas ao emprego de pronomes de tratamento, o endereçamento e o tratamento adequado dirigido aos membros do Poder Legislativo Municipal (Vereadores) é:",
+        "alternativas": {
+          "A": "Vossa Santidade",
+          "B": "Vossa Excelência",
+          "C": "Vossa Magnificência",
+          "D": "Vossa Senhoria"
+        },
+        "gabarito": "B",
+        "comentario_tecnico": "O pronome de tratamento adequado para autoridades dos poderes legislativos municipais (Vereadores) é 'Vossa Excelência', conforme o Manual de Redação da Presidência da República.",
+        "fundamentacao_legal": "Manual de Redação da Presidência da República - Pronomes de Tratamento.",
+        "fonte_url": "https://selecon-mt.selecao.net.br/informacoes/102/"
+      },
+      {
+        "numero": 4,
+        "topico": "LINGUA_PORTUGUESA",
+        "enunciado": "Assinale a alternativa em que o uso da vírgula atende rigorosamente às regras de pontuação da norma-padrão:",
+        "alternativas": {
+          "A": "O Presidente da Câmara, assinou a resolução na presença dos líderes partidários.",
+          "B": "Os servidores do setor legislativo, entregaram os documentos dentro do prazo regimental.",
+          "C": "Em Cuiabá, a sessão ordinária foi realizada na manhã desta terça-feira.",
+          "D": "Aprovaram o projeto de lei, que institui o novo plano diretor do município."
+        },
+        "gabarito": "C",
+        "comentario_tecnico": "A vírgula em 'Em Cuiabá,' isola adjunto adverbial de lugar antecipado de Pequena extensão (o uso é facultativo, mas gramaticalmente correto). Nas alternativas A e B, a vírgula separa incorretamente o sujeito do predicado. Na D, a vírgula antes de 'que' restritivo é inadequada.",
+        "fundamentacao_legal": "Gramática Normativa da Língua Portuguesa - Emprego da Vírgula.",
+        "fonte_url": "https://selecon-mt.selecao.net.br/informacoes/102/"
+      },
+      {
+        "numero": 5,
+        "topico": "REDACAO_OFICIAL_PR",
+        "enunciado": "No que tange à formalidade e padronização na redação de expedientes oficiais, assinale a alternativa correta:",
+        "alternativas": {
+          "A": "O uso de linguagem coloquial e gírias regionais é permitido em comunicações internas entre gabinetes.",
+          "B": "A impessoalidade impede o uso de pronomes de tratamento nas comunicações administrativas.",
+          "C": "A padronização dos atos oficiais garante a uniformidade documental e facilita a compreensão imediata pelos cidadãos.",
+          "D": "Os documentos oficiais devem privilegiar o subjetivismo e a expressão artística do redator."
+        },
+        "gabarito": "C",
+        "comentario_tecnico": "A formalidade e a padronização na redação oficial asseguram a uniformidade dos documentos, facilitando a leitura e consolidando a impessoalidade e a clareza da Administração Pública.",
+        "fundamentacao_legal": "Manual de Redação da Presidência da República (Atributos da Redação Oficial).",
+        "fonte_url": "https://selecon-mt.selecao.net.br/informacoes/102/"
+      }
+    ],
+    "radar_atualidades": {
+      "gancho_noticia": "A modernização dos processos administrativos e a digitalização das atas e proposições nas câmaras municipais brasileiras reforçam a necessidade de capacitação técnica dos servidores.",
+      "conexao_edital": "Conexão direta com a técnica legislativa, o Regimento Interno da CMC e os atributos de clareza, concisão e padronização na redação de documentos oficiais.",
+      "fonte_url": "https://legislativo.camaracuiaba.mt.gov.br/Arquivo/Documents/legislacao/html/R82016.html"
+    },
+    "proposta_discursiva": {
+      "modo": "discursiva_completa",
+      "enunciado": "A importancia da tecnica legislativa (LC 95/1998) e dos atributos da redacao oficial na producao normativa municipal."
+    }
+  }
+}

@@ -1,0 +1,286 @@
+{
+  "dia": 12,
+  "ato": "ATO IV: Seguranca e Revisao Tatica",
+  "data_prevista": "2026-12-18",
+  "sessao_1": {
+    "titulo_narrativo": "Revisao Final de Vespera: Prazos, Quoruns e Pontos Criticos",
+    "topicos_edital": [
+      "LEI_ORGANICA_CUIABA",
+      "LC_93_2003",
+      "LRF_LC101",
+      "REDACAO_OFICIAL_PR"
+    ],
+    "texto_aquecimento_markdown": "### Revisao Estrategica de Normas e Processos Legislativos\n\nEsta sessao de aquecimento foi meticulosamente desenhada para consolidar o conhecimento do candidato ao cargo de Tecnico Legislativo da Câmara Municipal de Cuiabá (CMC). A banca Instituto Selecon é reconhecida por cobrar a letra da lei associada a situações práticas da administração pública municipal. Nesta reta final, revisitaremos pilares fundamentais como o Estatuto dos Servidores Públicos do Município de Cuiabá (Lei Complementar nº 093/2003), a Lei de Responsabilidade Fiscal (LC nº 101/2000) e as diretrizes de governança administrativa aplicadas ao poder legislativo local.\n\nPara o sucesso na prova, o candidato deve dominar os institutos de controle interno e externo, bem como os procedimentos disciplinares previstos na legislação municipal. O Artigo 183 da LC nº 093/2003, por exemplo, estabelece que o processo disciplinar poderá ser revisto a qualquer tempo, a pedido ou de ofício, quando surgirem fatos novos ou circunstâncias capazes de justificar a inocência do punido ou a inadequação da penalidade aplicada. A banca costuma tentar confundir o candidato ao sugerir que a simples alegação de injustiça baste para a revisão, o que é expressamente vedado pelo parágrafo primeiro do mesmo artigo.\n\nOutro ponto crucial refere-se à gestão fiscal responsável, regida pela LC nº 101/2000 (LRF). O planejamento e a transparência são obrigações intransigíveis dos gestores públicos. A demonstração da estimativa e compensação da renúncia de receita, bem como a avaliação da situação financeira e atuarial dos regimes próprios de previdência social, exigem rigor técnico na elaboração dos anexos das leis orçamentárias. No âmbito da Câmara Municipal, a conformidade com tais exigências garante a lisura dos atos legislativos e evita responsabilizações perante os órgãos de controle externo.\n\nPor fim, recomendamos atenção redobrada aos prazos, competências e quóruns exigidos nas normativas locais e federais. Utilize este momento de estudo intensivo para revisar seus resumos, fixar os artigos de incidência recorrente e treinar a resolução rápida de questões de múltipla escolha. A disciplina e a atenção aos detalhes cobrados pelo Instituto Selecon serão seus maiores diferenciais para conquistar a vaga de Tecnico Legislativo.",
+    "fontes_originais": [
+      {
+        "titulo": "Lei Complementar n. 093, de 23 de junho de 2003",
+        "url": "https://legislativo.camaracuiaba.mt.gov.br/Arquivo/Documents/legislacao/html/C932003.html"
+      },
+      {
+        "titulo": "Lei Complementar n. 101/2000 (Lei de Responsabilidade Fiscal)",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp101.htm"
+      }
+    ],
+    "tempo_limite_segundos": 1200,
+    "peso_unitario_edital": 1.75,
+    "questoes": [
+      {
+        "numero": 1,
+        "topico": "LC_93_2003",
+        "enunciado": "Conforme o Estatuto dos Servidores Públicos do Município de Cuiabá (LC nº 093/2003), o processo disciplinar poderá ser revisto a qualquer tempo, a pedido ou de ofício. Sobre os requisitos para essa revisão, assinale a alternativa correta:",
+        "alternativas": {
+          "A": "A simples alegação de injustiça da penalidade constitui fundamento suficiente para a abertura imediata da revisão.",
+          "B": "A revisão requer elementos novos ou circunstâncias ainda não apreciadas no processo originário, suscetíveis de justificar a inocência do punido ou a inadequação da penalidade.",
+          "C": "A revisão do processo disciplinar somente pode ser solicitada dentro do prazo decadencial de cento e oitenta dias da aplicação da pena.",
+          "D": "O pedido de revisão suspende automaticamente os efeitos da penalidade de demissão aplicada ao servidor, independentemente de análise da autoridade competente."
+        },
+        "gabarito": "B",
+        "comentario_tecnico": "O art. 183 da LC 093/2003 estabelece que o processo disciplinar poderá ser revisto a qualquer tempo, a pedido ou de ofício, quando se aduzirem fatos novos ou circunstâncias suscetíveis de justificar a inocência do punido ou a inadequação da penalidade aplicada. O parágrafo primeiro ressalta expressamente que a simples alegação de injustiça não constitui fundamento para a revisão.",
+        "fundamentacao_legal": "Lei Complementar n. 093/2003, Art. 183",
+        "fonte_url": "https://legislativo.camaracuiaba.mt.gov.br/Arquivo/Documents/legislacao/html/C932003.html"
+      },
+      {
+        "numero": 2,
+        "topico": "LC_93_2003",
+        "enunciado": "De acordo com a Lei Complementar nº 093/2003 de Cuiabá, quando os membros da comissão de processo disciplinar e o respectivo secretário forem obrigados a se deslocarem para outro município para a realização de missão essencial ao esclarecimento dos fatos, ser-lhes-ão assegurados:",
+        "alternativas": {
+          "A": "Apenas o transporte oficial, vedada a concessão de diárias.",
+          "B": "Apenas diárias para custeio de hospedagem, arcando os membros com as passagens.",
+          "C": "Transporte e diárias.",
+          "D": "Gratificação extraordinária de desempenho por missão externa."
+        },
+        "gabarito": "C",
+        "comentario_tecnico": "O art. 182 da LC nº 093/2003 determina expressamente que serão assegurados transporte e diárias aos membros da comissão e ao secretário, quando obrigados a se deslocarem para outro município para a realização de missão essencial ao esclarecimento dos fatos.",
+        "fundamentacao_legal": "Lei Complementar n. 093/2003, Art. 182",
+        "fonte_url": "https://legislativo.camaracuiaba.mt.gov.br/Arquivo/Documents/legislacao/html/C932003.html"
+      },
+      {
+        "numero": 3,
+        "topico": "LRF_LC101",
+        "enunciado": "A Lei Complementar nº 101/2000 (Lei de Responsabilidade Fiscal) estabelece normas de finanças públicas voltadas para a responsabilidade na gestão fiscal. No que tange aos demonstrativos e anexos que acompanham o projeto de lei orçamentária, a LRF exige a avaliação da situação financeira e atuarial de determinados fundos e regimes. Assinale a alternativa que contempla corretamente essa exigência:",
+        "alternativas": {
+          "A": "Dos regimes geral de previdência social e próprio dos servidores públicos e do Fundo de Amparo ao Trabalhador.",
+          "B": "Apenas dos fundos de investimento imobiliário geridos pelo Poder Executivo municipal.",
+          "C": "Exclusivamente do orçamento fiscal da União, sendo isentos os municípios.",
+          "D": "Somente do regime próprio de previdência social, vedada a inclusão de fundos estatais."
+        },
+        "gabarito": "A",
+        "comentario_tecnico": "Conforme o art. 4º, inciso IV, alínea 'a' da LRF, o projeto de lei orçamentária deve conter avaliação da situação financeira e atuarial dos regimes geral de previdência social e próprio dos servidores públicos e do Fundo de Amparo ao Trabalhador.",
+        "fundamentacao_legal": "Lei Complementar n. 101/2000, Art. 4º, IV, 'a'",
+        "fonte_url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp101.htm"
+      },
+      {
+        "numero": 4,
+        "topico": "LRF_LC101",
+        "enunciado": "Ainda com base nas diretrizes da Lei Complementar nº 101/2000 (LRF), analise os elementos exigidos na demonstração da evolução patrimonial e orçamentária. A lei determina a apresentação da evolução do patrimônio líquido, também nos últimos três exercícios, destacando a origem e a aplicação dos recursos obtidos com:",
+        "alternativas": {
+          "A": "A arrecadação de tributos municipais extraordinários.",
+          "B": "A alienação de ativos.",
+          "C": "A contratação de operações de crédito externas de curto prazo.",
+          "D": "A emissão de títulos da dívida pública municipal."
+        },
+        "gabarito": "B",
+        "comentario_tecnico": "O art. 4º, inciso III da LRF estipula que a lei orçamentária deve evidenciar a evolução do patrimônio líquido, nos últimos três exercícios, destacando expressamente a origem e a aplicação dos recursos obtidos com a alienação de ativos.",
+        "fundamentacao_legal": "Lei Complementar n. 101/2000, Art. 4º, III",
+        "fonte_url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp101.htm"
+      },
+      {
+        "numero": 5,
+        "topico": "LEI_ORGANICA_CUIABA",
+        "enunciado": "No exercício das atribuições institucionais da Câmara Municipal de Cuiabá, o controle da legalidade e da moralidade administrativa é preceito fundamental. Considerando a estrutura do Poder Legislativo municipal prevista na Lei Orgânica, assinale a alternativa que caracteriza adequadamente uma prerrogativa típica do vereador:",
+        "alternativas": {
+          "A": "Promulgar leis ordinárias rejeitadas pelo Prefeito sem a necessidade de apreciação plenária.",
+          "B": "Apresentar proposições legislativas, respeitadas as limitações constitucionais e regimentais de iniciativa.",
+          "C": "Executar diretamente obras públicas de reparo em vias urbanas do município.",
+          "D": "Nomear secretários municipais e dirigentes de autarquias sem prévia aprovação."
+        },
+        "gabarito": "B",
+        "comentario_tecnico": "A iniciativa legislativa e a apresentação de proposições (projetos de lei, requerimentos, indicações) constituem prerrogativas fundamentais dos membros do Poder Legislativo municipal, observadas as normas regimentais da Câmara de Cuiabá.",
+        "fundamentacao_legal": "Lei Orgânica do Município de Cuiabá - Prerrogativas do Legislativo",
+        "fonte_url": "https://legislativo.camaracuiaba.mt.gov.br/Arquivo/Documents/legislacao/html/C932003.html"
+      },
+      {
+        "numero": 6,
+        "topico": "REDACAO_OFICIAL_PR",
+        "enunciado": "A redação oficial na administração pública exige clareza, concisão, impessoalidade e formalidade. No âmbito do processo legislativo da Câmara Municipal de Cuiabá, os atos oficiais devem observar padrões rígidos de comunicação. Assinale a alternativa que apresenta um atributo essencial da redação oficial:",
+        "alternativas": {
+          "A": "Emprego de linguagem figurada e expressiva para comover o leitor.",
+          "B": "Uso predominante de opiniões pessoais e subjetivas do redator do documento.",
+          "C": "Impessoalidade, garantindo que o teor do documento reflita a vontade e a finalidade do Estado.",
+          "D": "Utilização exclusiva de gírias e regionalismos para aproximar o texto da população."
+        },
+        "gabarito": "C",
+        "comentario_tecnico": "A impessoalidade é um dos pilares da redação oficial. Ela assegura que a comunicação administrativa e legislativa seja impessoal, transparente e voltada ao interesse público, sem marcas de subjetividade ou cunho pessoal do agente emissor.",
+        "fundamentacao_legal": "Manual de Redação Oficial e Princípios da Administração Pública",
+        "fonte_url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp101.htm"
+      },
+      {
+        "numero": 7,
+        "topico": "LEI_ORGANICA_CUIABA",
+        "enunciado": "A fiscalização contábil, financeira, orçamentária, operacional e patrimonial do Município de Cuiabá é exercida pela Câmara Municipal, mediante controle externo, com o auxílio do:",
+        "alternativas": {
+          "A": "Tribunal de Contas do Estado de Mato Grosso.",
+          "B": "Conselho Regional de Engenharia e Agronomia.",
+          "C": "Ministério da Economia federal.",
+          "D": "Sindicato dos Servidores Públicos Municipais."
+        },
+        "gabarito": "A",
+        "comentario_tecnico": "Conforme o modelo constitucional brasileiro replicado nas Leis Orgânicas Municipais, o controle externo exercido pela Câmara Municipal conta com o auxílio técnico do Tribunal de Contas do Estado (TCE-MT).",
+        "fundamentacao_legal": "Lei Orgânica do Município de Cuiabá - Controle Externo",
+        "fonte_url": "https://legislativo.camaracuiaba.mt.gov.br/Arquivo/Documents/legislacao/html/C932003.html"
+      },
+      {
+        "numero": 8,
+        "topico": "LC_93_2003",
+        "enunciado": "De acordo com o Estatuto dos Servidores Públicos de Cuiabá (LC nº 093/2003), o servidor público municipal responde civil, penal e administrativamente pelo exercício irregular de suas atribuições. Sobre a responsabilidade administrativa, é correto afirmar que ela:",
+        "alternativas": {
+          "A": "Acarreta apenas sanções pecuniárias, independentemente de apuração em processo administrativo.",
+          "B": "Resulta em penalidades como advertência, suspensão e demissão, aplicadas após o devido processo legal.",
+          "C": "Extingue-se automaticamente caso o servidor obtenha aposentadoria voluntária no curso da sindicância.",
+          "D": "Pode ser aplicada de forma sumária pela chefia imediata, sem direito a ampla defesa."
+        },
+        "gabarito": "B",
+        "comentario_tecnico": "A responsabilidade administrativa do servidor público decorre de atos omissos ou comissivos praticados no desempenho do cargo, sendo apurada mediante processo administrativo disciplinar que assegura a ampla defesa e pode culminar em penalidades como advertência, suspensão e demissão.",
+        "fundamentacao_legal": "Lei Complementar n. 093/2003 - Regime Disciplinar",
+        "fonte_url": "https://legislativo.camaracuiaba.mt.gov.br/Arquivo/Documents/legislacao/html/C932003.html"
+      },
+      {
+        "numero": 9,
+        "topico": "LRF_LC101",
+        "enunciado": "A Lei Complementar nº 101/2000 impõe limites e condições para a realização de despesas públicas. Em relação à metodologia de cálculo exigida para o planejamento fiscal, as previsões de receitas e despesas devem ser acompanhadas de:",
+        "alternativas": {
+          "A": "Metodologia de cálculo e premissas que justifiquem os resultados pretendidos, comparando-as com as fixadas nos três exercícios anteriores.",
+          "B": "Estimativas genéricas baseadas exclusivamente na inflação projetada para o mês seguinte.",
+          "C": "Apenas a assinatura do ordenador de despesa, dispensando justificativas técnicas.",
+          "D": "Projeções baseadas em dados empíricos de arrecadação de países vizinhos."
+        },
+        "gabarito": "A",
+        "comentario_tecnico": "O art. 4º, § 2º, inciso II da LRF exige a apresentação de metodologia de cálculo e premissas que justifiquem os resultados pretendidos, comparando-as com as fixadas nos três exercícios anteriores e evidenciando a consistência com a política econômica.",
+        "fundamentacao_legal": "Lei Complementar n. 101/2000, Art. 4º",
+        "fonte_url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp101.htm"
+      },
+      {
+        "numero": 10,
+        "topico": "LEI_ORGANICA_CUIABA",
+        "enunciado": "A publicidade das leis e atos oficiais da Câmara Municipal de Cuiabá constitui preceito de observância obrigatória para garantir a eficácia jurídica e a transparência pública. Conforme os princípios que regem a administração municipal, a publicação dos atos normativos deve ocorrer:",
+        "alternativas": {
+          "A": "Apenas em mural interno restrito aos servidores do gabinete da presidência.",
+          "B": "Nos órgãos oficiais de imprensa do município ou meios eletrônicos legalmente previstos para assegurar ampla divulgação.",
+          "C": "Exclusivamente em boletins informativos distribuídos semestralmente aos munícipes.",
+          "D": "Mediante comunicação verbal aos líderes partidários na sessão ordinária subsequente."
+        },
+        "gabarito": "B",
+        "comentario_tecnico": "A eficácia dos atos administrativos e legislativos depende da devida publicidade oficial, realizada nos veículos de comunicação institucional ou imprensa oficial do município, garantindo o conhecimento público e o princípio da transparência.",
+        "fundamentacao_legal": "Lei Orgânica do Município de Cuiabá - Princípios da Administração",
+        "fonte_url": "https://legislativo.camaracuiaba.mt.gov.br/Arquivo/Documents/legislacao/html/C932003.html"
+      }
+    ]
+  },
+  "sessao_2": {
+    "titulo_narrativo": "Revisao Final: Mato Grosso, LGPD e Seguranca do Trabalho",
+    "topicos_edital": [
+      "HISTORIA_GEOGRAFIA_MT",
+      "LGPD_13709",
+      "SEGURANCA_TRABALHO_NRS"
+    ],
+    "texto_aquecimento_markdown": "### Governança de Dados, Segurança Ocupacional e Contexto Regional\n\nNesta segunda etapa da revisão tática para o concurso da Câmara Municipal de Cuiabá, direcionamos o foco para temas transversais de extrema relevância cobrados pelo Instituto Selecon: a Lei Geral de Proteção de Dados (LGPD - Lei nº 13.709/2018), as Normas Regulamentadoras de Segurança e Saúde no Trabalho (com destaque para a NR-01) e aspectos fundamentais da realidade histórica e geográfica do Estado de Mato Grosso. O Tecnico Legislativo atua diretamente na gestão documental e no suporte operacional, tornando imperativo o conhecimento dessas diretrizes.\n\nNo que tange à LGPD, a atuação da Autoridade Nacional de Proteção de Dados (ANPD) é basilar. O Artigo 55-J da Lei nº 13.709/2018 confere à ANPD atribuições cruciais, como a edição de regulamentos e procedimentos sobre proteção de dados pessoais e privacidade, além da elaboração de relatórios de gestão anuais e relatórios de impacto para tratamentos de alto risco. No âmbito da administração pública legislativa, o tratamento de dados pessoais de munícipes e servidores deve seguir estritamente os princípios de segurança, finalidade e prevenção, evitando vazamentos e garantindo os direitos dos titulares.\n\nEm paralelo, a NR-01 (Disposições Gerais e Gerenciamento de Riscos Ocupacionais) estabelece obrigações severas quanto à preservação da memória técnica de segurança. O subitem 1.5.7.3.3.1 da NR-01 determina que o histórico das atualizações do PGR (Programa de Gerenciamento de Riscos) deve ser mantido por um período mínimo de 20 (vinte) anos ou pelo período estabelecido em normatização específica. Essa exigência reflete o compromisso com a integridade física dos trabalhadores e a rastreabilidade das medidas preventivas adotadas pelas organizações contratantes e contratadas.\n\nFinalmente, o contexto socioeconômico e geográfico de Mato Grosso completa o ciclo de cobranças. Compreender a formação territorial, a expansão das fronteiras agrícolas, a dinâmica dos biomas (Cerrado, Pantanal e Amazônia) e a infraestrutura do Estado capacita o candidato a responder com precisão às questões regionalizadas da banca Selecon. Aproveite este aquecimento para fixar os prazos, artigos e conceitos essenciais que farão a diferença na sua aprovação.",
+    "fontes_originais": [
+      {
+        "titulo": "Lei n. 13.709/2018 (Lei Geral de Protecao de Dados)",
+        "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm"
+      },
+      {
+        "titulo": "NR-01 (Disposicoes Gerais e Gerenciamento de Riscos Ocupacionais)",
+        "url": "https://www.gov.br/trabalho-e-emprego/pt-br/acesso-a-informacao/participacao-social/conselhos-e-orgaos-colegiados/comissao-tripartite-partitaria-permanente/normas-regulamentadora/normas-regulamentadoras-vigentes/nr-01-atualizada-2024-ii.pdf"
+      }
+    ],
+    "tempo_limite_segundos": 600,
+    "peso_unitario_edital": 1.0,
+    "questoes": [
+      {
+        "numero": 1,
+        "topico": "LGPD_13709",
+        "enunciado": "Nos termos da Lei Geral de Proteção de Dados (Lei nº 13.709/2018), compete à Autoridade Nacional de Proteção de Dados (ANPD), entre outras atribuições previstas no Artigo 55-J:",
+        "alternativas": {
+          "A": "Aplicar penalidades de suspensão do exercício de cargos públicos federais.",
+          "B": "Editar regulamentos e procedimentos sobre proteção de dados pessoais e privacidade, bem como sobre relatórios de impacto à proteção de dados pessoais para casos de alto risco.",
+          "C": "Promover investigações criminais de interceptação telefônica sem autorização judicial.",
+          "D": "Fixar alíquotas de tributos estaduais incidentes sobre operações com dados digitais."
+        },
+        "gabarito": "B",
+        "comentario_tecnico": "O art. 55-J, inciso XIII, da Lei nº 13.709/2018 estabelece expressamente a competência da ANPD para editar regulamentos e procedimentos sobre proteção de dados pessoais e privacidade, bem como relatórios de impacto à proteção de dados pessoais nos casos de alto risco.",
+        "fundamentacao_legal": "Lei n. 13.709/2018, Art. 55-J, XIII",
+        "fonte_url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm"
+      },
+      {
+        "numero": 2,
+        "topico": "SEGURANCA_TRABALHO_NRS",
+        "enunciado": "De acordo com a Norma Regulamentadora nº 01 (NR-01), que trata das Disposições Gerais e Gerenciamento de Riscos Ocupacionais, o histórico das atualizações do gerenciamento de riscos deve ser mantido por um período mínimo específico. Assinale a alternativa que indica corretamente esse prazo:",
+        "alternativas": {
+          "A": "5 (cinco) anos.",
+          "B": "10 (dez) anos.",
+          "C": "20 (vinte) anos.",
+          "D": "30 (trinta) anos."
+        },
+        "gabarito": "C",
+        "comentario_tecnico": "O subitem 1.5.7.3.3.1 da NR-01 determina que o histórico das atualizações deve ser mantido por um período mínimo de 20 (vinte) anos ou pelo período estabelecido em normatização específica.",
+        "fundamentacao_legal": "NR-01, subitem 1.5.7.3.3.1",
+        "fonte_url": "https://www.gov.br/trabalho-e-emprego/pt-br/acesso-a-informacao/participacao-social/conselhos-e-orgaos-colegiados/comissao-tripartite-partitaria-permanente/normas-regulamentadora/normas-regulamentadoras-vigentes/nr-01-atualizada-2024-ii.pdf"
+      },
+      {
+        "numero": 3,
+        "topico": "HISTORIA_GEOGRAFIA_MT",
+        "enunciado": "O Estado de Mato Grosso apresenta uma rica diversidade geográfica, abrigando três grandes biomas continentais de expressiva relevância ambiental e econômica. Assinale a alternativa que indica corretamente esses três biomas predominantes no território mato-grossense:",
+        "alternativas": {
+          "A": "Amazônia, Cerrado e Pantanal.",
+          "B": "Mata Atlântica, Pampa e Caatinga.",
+          "C": "Pantanal, Caatinga e Amazônia.",
+          "D": "Cerrado, Pampa e Floresta Equatorial."
+        },
+        "gabarito": "A",
+        "comentario_tecnico": "O território do Estado de Mato Grosso é caracterizado pela transição e presença marcante de três biomas fundamentais: a Floresta Amazônica ao norte, o Cerrado no centro e leste, e o Pantanal ao sul.",
+        "fundamentacao_legal": "Geografia de Mato Grosso - Biomas Estaduais",
+        "fonte_url": "https://www.gov.br/trabalho-e-emprego/pt-br/acesso-a-informacao/participacao-social/conselhos-e-orgaos-colegiados/comissao-tripartite-partitaria-permanente/normas-regulamentadora/normas-regulamentadoras-vigentes/nr-01-atualizada-2024-ii.pdf"
+      },
+      {
+        "numero": 4,
+        "topico": "LGPD_13709",
+        "enunciado": "A Lei Geral de Proteção de Dados (Lei nº 13.709/2018) estabelece em seu Artigo 55-J diversas competências fiscalizadoras e educativas para a ANPD. Entre as atribuições legalmente previstas, consta:",
+        "alternativas": {
+          "A": "Difundir na sociedade o conhecimento sobre as normas e as políticas públicas de proteção de dados pessoais e sobre as medidas de segurança.",
+          "B": "Substituir os tribunais judiciais no julgamento de ações de indenização por danos morais.",
+          "C": "Gerenciar diretamente o orçamento financeiro de empresas privadas de tecnologia.",
+          "D": "Emitir patentes de invenção para softwares de criptografia comercial."
+        },
+        "gabarito": "A",
+        "comentario_tecnico": "O art. 55-J, inciso IX (acrescentado pela Lei nº 13.853/2019), estabelece como competência da ANPD difundir na sociedade o conhecimento sobre as normas e as políticas públicas de proteção de dados pessoais e sobre as medidas de segurança.",
+        "fundamentacao_legal": "Lei n. 13.709/2018, Art. 55-J, IX",
+        "fonte_url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm"
+      },
+      {
+        "numero": 5,
+        "topico": "SEGURANCA_TRABALHO_NRS",
+        "enunciado": "No âmbito do Gerenciamento de Riscos Ocupacionais regulamentado pela NR-01, quando uma organização contratante utiliza os programas de organizações contratadas que atuem em suas dependências, estas últimas devem fornecer obrigatoriamente:",
+        "alternativas": {
+          "A": "Apenas o balanço patrimonial anual auditado.",
+          "B": "O inventário de riscos ocupacionais e o plano de ação referente às atividades.",
+          "C": "A certidão negativa de débitos trabalhistas de todos os sócios.",
+          "D": "O projeto arquitetônico completo das instalações fabris."
+        },
+        "gabarito": "B",
+        "comentario_tecnico": "O subitem 1.5.8.1.1 da NR-01 estipula que, no caso de utilização dos programas das organizações contratadas, estas devem fornecer à organização contratante o inventário de riscos ocupacionais e o plano de ação referente às atividades.",
+        "fundamentacao_legal": "NR-01, subitem 1.5.8.1.1",
+        "fonte_url": "https://www.gov.br/trabalho-e-emprego/pt-br/acesso-a-informacao/participacao-social/conselhos-e-orgaos-colegiados/comissao-tripartite-partitaria-permanente/normas-regulamentadora/normas-regulamentadoras-vigentes/nr-01-atualizada-2024-ii.pdf"
+      }
+    ],
+    "radar_atualidades": {
+      "gancho_noticia": "A crescente digitalização dos serviços públicos municipais e a exigência de conformidade com a LGPD e normas de segurança ocupacional nos órgãos legislativos.",
+      "conexao_edital": "Interface entre a proteção de dados pessoais na administração legislativa, o cumprimento das diretrizes da ANPD e a gestão de riscos ocupacionais (NR-01).",
+      "fonte_url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm"
+    },
+    "proposta_discursiva": {
+      "modo": "discursiva_completa",
+      "enunciado": "Transparencia, protecao de dados pessoais (LGPD) e eficiencia administrativa no Legislativo Municipal."
+    }
+  }
+}

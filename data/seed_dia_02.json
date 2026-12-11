@@ -1,0 +1,276 @@
+{
+  "dia": 2,
+  "ato": "ATO I: A Casa e o Servidor",
+  "data_prevista": "2026-12-08",
+  "sessao_1": {
+    "titulo_narrativo": "Atos Administrativos, Poderes e Processo Administrativo",
+    "topicos_edital": [
+      "PROCESSO_ADMIN_9784",
+      "DIREITO_ADMINISTRATIVO_DL200"
+    ],
+    "texto_aquecimento_markdown": "### Fundamentos do Processo Administrativo e Atuação na Administração Pública\n\nO estudo do processo administrativo constitui pilar fundamental para o exercício das funções no âmbito da Câmara Municipal de Cuiabá (CMC). A Lei Federal nº 9.784/1999 estabelece normas básicas sobre o processo administrativo no âmbito da Administração Pública, visando primordialmente à proteção dos direitos dos administrados e ao melhor cumprimento dos fins da Administração. É imperioso destacar que os preceitos desta lei aplicam-se também aos órgãos dos Poderes Legislativo e Judiciário da União, quando no desempenho de função administrativa, servindo de diretriz interpretativa para o direito público brasileiro.\n\nPara a compreensão adequada da matéria, o operador do direito e o técnico legislativo devem dominar os conceitos fundamentais trazidos pela norma. Nos termos do art. 1º, § 2º, da Lei nº 9.784/1999, considera-se órgão a unidade de atuação integrante da estrutura da Administração direta e da estrutura da Administração indireta; entidade a unidade de atuação dotada de personalidade jurídica; e autoridade o servidor ou agente público dotado de poder de decisão. Tais distinções evitam confusões comuns em provas da banca Instituto Selecon, que costuma cobrar a diferenciação exata entre a personalidade jurídica das entidades e a mera atuação orgânica.\n\nOutrossim, os direitos dos administrados perante a Administração Pública encontram expressa garantia no artigo 3º da referida lei. Dentre tais direitos, destacam-se: o direito de ser tratado com respeito pelas autoridades e servidores; o direito de ter ciência da tramitação dos processos administrativos em que tenha a condição de interessado, ter vista dos autos, obter cópias de documentos neles contidos e conhecer as decisões proferidas; bem como formular alegações e apresentar documentos antes da decisão, os quais serão obrigatoriamente considerados pelo órgão competente. A inobservância dessas garantias acarreta a nulidade dos atos praticados, ferindo de morte os princípios constitucionais do contraditório e da ampla defesa.\n\nNo contexto prático da Câmara Municipal de Cuiabá, o conhecimento aprofundado dessas regras garante que o Técnico Legislativo atue com rigor técnico, assegurando a lisura na tramitação de requerimentos, indicações, projetos de lei e demais expedientes. A atuação administrativa pautada na legalidade, finalidade, motivação e razoabilidade protege o erário e o cidadão cuiabano contra abusos e desvios de poder, consolidando um serviço público de excelência e alinhado aos ditames republicanos.",
+    "fontes_originais": [
+      {
+        "titulo": "Lei n. 9.784/1999 (Processo Administrativo Federal)",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/l9784.htm"
+      }
+    ],
+    "tempo_limite_segundos": 1200,
+    "peso_unitario_edital": 1.75,
+    "questoes": [
+      {
+        "numero": 1,
+        "topico": "PROCESSO_ADMIN_9784",
+        "enunciado": "Segundo a Lei nº 9.784/1999, que rege o processo administrativo no âmbito da Administração Pública, assinale a alternativa que apresenta corretamente a definição legal de 'órgão'.",
+        "alternativas": {
+          "A": "A unidade de atuação dotada de personalidade jurídica própria.",
+          "B": "A unidade de atuação integrante da estrutura da Administração direta e da estrutura da Administração indireta.",
+          "C": "O servidor ou agente público exclusivamente dotado de poder de veto e decisão.",
+          "D": "A entidade autônoma criada por lei específica para desempenhar função legislativa típica."
+        },
+        "gabarito": "B",
+        "comentario_tecnico": "Nos termos do art. 1º, § 2º, inciso I, da Lei nº 9.784/1999, órgão é a unidade de atuação integrante da estrutura da Administração direta e da estrutura da Administração indireta. A alternativa 'A' define entidade, e não órgão.",
+        "fundamentacao_legal": "Lei nº 9.784/1999, art. 1º, § 2º, I.",
+        "fonte_url": "https://www.planalto.gov.br/ccivil_03/leis/l9784.htm"
+      },
+      {
+        "numero": 2,
+        "topico": "PROCESSO_ADMIN_9784",
+        "enunciado": "Conforme expressamente previsto na Lei nº 9.784/1999, os preceitos normativos estabelecidos por esta lei aplicam-se também aos órgãos dos Poderes Legislativo e Judiciário da União:",
+        "alternativas": {
+          "A": "exclusivamente quando houver homologação prévia pelo Tribunal de Contas da União.",
+          "B": "em qualquer hipótese, independentemente da atividade desenvolvida por referidos órgãos.",
+          "C": "quando no desempenho de função administrativa.",
+          "D": "apenas nas matérias de natureza estritamente orçamentária e financeira."
+        },
+        "gabarito": "C",
+        "comentario_tecnico": "O art. 1º, § 1º, da Lei nº 9.784/1999 estabelece que os preceitos da lei também se aplicam aos órgãos dos Poderes Legislativo e Judiciário da União, mas restritivamente quando estiverem no desempenho de função administrativa.",
+        "fundamentacao_legal": "Lei nº 9.784/1999, art. 1º, § 1º.",
+        "fonte_url": "https://www.planalto.gov.br/ccivil_03/leis/l9784.htm"
+      },
+      {
+        "numero": 3,
+        "topico": "PROCESSO_ADMIN_9784",
+        "enunciado": "De acordo com o art. 3º da Lei nº 9.784/1999, são direitos do administrado perante a Administração, EXCETO:",
+        "alternativas": {
+          "A": "Ser tratado com respeito pelas autoridades e servidores, que deverão facilitar o exercício de seus direitos e o cumprimento de suas obrigações.",
+          "B": "Fazer-se obrigatoriamente assistir por advogado em qualquer fase do processo administrativo.",
+          "C": "Ter ciência da tramitação dos processos administrativos em que tenha a condição de interessado, ter vista dos autos e obter cópias.",
+          "D": "Formular alegações e apresentar documentos antes da decisão, os quais serão objeto de consideração pelo órgão competente."
+        },
+        "gabarito": "B",
+        "comentario_tecnico": "O art. 3º, inciso IV, da Lei nº 9.784/1999 garante ao administrado o direito de fazer-se assistir, facultativamente, por advogado, salvo quando obrigatória a representação por força de lei. A alternativa 'B' erra ao afirmar que a assistência é obrigatória em qualquer fase.",
+        "fundamentacao_legal": "Lei nº 9.784/1999, art. 3º, IV.",
+        "fonte_url": "https://www.planalto.gov.br/ccivil_03/leis/l9784.htm"
+      },
+      {
+        "numero": 4,
+        "topico": "PROCESSO_ADMIN_9784",
+        "enunciado": "A finalidade principal da Lei nº 9.784/1999, de acordo com o seu artigo 1º, consiste em estabelecer normas básicas sobre o processo administrativo visando, em especial:",
+        "alternativas": {
+          "A": "a arrecadação de tributos municipais e estaduais.",
+          "B": "a proteção dos direitos dos administrados e ao melhor cumprimento dos fins da Administração.",
+          "C": "a punição sumária de servidores públicos faltosos.",
+          "D": "a desburocratização exclusiva do Poder Judiciário federal."
+        },
+        "gabarito": "B",
+        "comentario_tecnico": "O caput do art. 1º da Lei nº 9.784/1999 define claramente que o objetivo da norma é estabelecer normas básicas sobre o processo administrativo visando, em especial, à proteção dos direitos dos administrados e ao melhor cumprimento dos fins da Administração.",
+        "fundamentacao_legal": "Lei nº 9.784/1999, art. 1º, caput.",
+        "fonte_url": "https://www.planalto.gov.br/ccivil_03/leis/l9784.htm"
+      },
+      {
+        "numero": 5,
+        "topico": "PROCESSO_ADMIN_9784",
+        "enunciado": "Nos termos da Lei nº 9.784/1999, o conceito de 'entidade' difere do conceito de 'órgão' por corresponder à unidade de atuação:",
+        "alternativas": {
+          "A": "integrante da estrutura interna sem personalidade jurídica.",
+          "B": "dotada de personalidade jurídica.",
+          "C": "composta exclusivamente por membros do Poder Legislativo.",
+          "D": "responsável pelo controle externo das contas públicas."
+        },
+        "gabarito": "B",
+        "comentario_tecnico": "Segundo o art. 1º, § 2º, inciso II, da Lei nº 9.784/1999, entidade é a unidade de atuação dotada de personalidade jurídica, enquanto o órgão (inciso I) integra a estrutura sem possuir personalidade jurídica própria.",
+        "fundamentacao_legal": "Lei nº 9.784/1999, art. 1º, § 2º, II.",
+        "fonte_url": "https://www.planalto.gov.br/ccivil_03/leis/l9784.htm"
+      },
+      {
+        "numero": 6,
+        "topico": "PROCESSO_ADMIN_9784",
+        "enunciado": "A definição legal de 'autoridade', segundo a Lei nº 9.784/1999, refere-se especificamente a:",
+        "alternativas": {
+          "A": "qualquer cidadão inscrito no cadastro eleitoral do município.",
+          "B": "o servidor ou agente público dotado de poder de decisão.",
+          "C": "o magistrado investido em cargo no Poder Judiciário.",
+          "D": "o parlamentar municipal em exercício de mandato legislativo."
+        },
+        "gabarito": "B",
+        "comentario_tecnico": "O art. 1º, § 2º, inciso III, da Lei nº 9.784/1999 estabelece que autoridade é o servidor ou agente público dotado de poder de decisão.",
+        "fundamentacao_legal": "Lei nº 9.784/1999, art. 1º, § 2º, III.",
+        "fonte_url": "https://www.planalto.gov.br/ccivil_03/leis/l9784.htm"
+      },
+      {
+        "numero": 7,
+        "topico": "PROCESSO_ADMIN_9784",
+        "enunciado": "Considerando os direitos perante a Administração previstos na Lei nº 9.784/1999, assinale a opção correta quanto à apresentação de documentos:",
+        "alternativas": {
+          "A": "O administrado pode formular alegações e apresentar documentos antes da decisão, os quais serão objeto de consideração pelo órgão competente.",
+          "B": "A apresentação de documentos só é admitida se chancelada por cartório notarial.",
+          "C": "Os documentos apresentados pelo administrado possuem caráter meramente ilustrativo e dispensam análise técnica.",
+          "D": "É vedada a juntada de documentos após a abertura oficial da instrução processual."
+        },
+        "gabarito": "A",
+        "comentario_tecnico": "O art. 3º, inciso III, da Lei nº 9.784/1999 garante expressamente o direito de formular alegações e apresentar documentos antes da decisão, exigindo que sejam considerados pelo órgão competente.",
+        "fundamentacao_legal": "Lei nº 9.784/1999, art. 3º, III.",
+        "fonte_url": "https://www.planalto.gov.br/ccivil_03/leis/l9784.htm"
+      },
+      {
+        "numero": 8,
+        "topico": "PROCESSO_ADMIN_9784",
+        "enunciado": "O direito de conhecer as decisões proferidas, obter cópias de documentos e ter vista dos autos em processos administrativos nos quais o administrado seja interessado encontra amparo legal na:",
+        "alternativas": {
+          "A": "Lei nº 9.784/1999, art. 3º, inciso II.",
+          "B": "Lei Orgânica do Município de Cuiabá exclusivamente.",
+          "C": "Constituição Federal de 1988, sem previsão na legislação processual federal.",
+          "D": "Lei Complementar nº 093/2003 em seu artigo inaugural."
+        },
+        "gabarito": "A",
+        "comentario_tecnico": "O art. 3º, inciso II, da Lei nº 9.784/1999 assegura o direito de ter ciência da tramitação, ter vista dos autos, obter cópias e conhecer as decisões proferidas nos processos administrativos.",
+        "fundamentacao_legal": "Lei nº 9.784/1999, art. 3º, II.",
+        "fonte_url": "https://www.planalto.gov.br/ccivil_03/leis/l9784.htm"
+      },
+      {
+        "numero": 9,
+        "topico": "PROCESSO_ADMIN_9784",
+        "enunciado": "A atuação administrativa no âmbito da Câmara Municipal de Cuiabá deve observar estritamente as normas da Lei nº 9.784/1999 quando o órgão estiver exercendo:",
+        "alternativas": {
+          "A": "função eminentemente legislativa de elaboração de leis ordinárias.",
+          "B": "função típica de fiscalização financeira e orçamentária do Executivo.",
+          "C": "função administrativa, aplicando subsidiariamente ou diretamente os preceitos da norma.",
+          "D": "julgamento político de contas de gestão do prefeito."
+        },
+        "gabarito": "C",
+        "comentario_tecnico": "Conforme o art. 1º, § 1º, da Lei nº 9.784/1999, os preceitos aplicam-se aos Poderes Legislativo e Judiciário quando no desempenho de função administrativa.",
+        "fundamentacao_legal": "Lei nº 9.784/1999, art. 1º, § 1º.",
+        "fonte_url": "https://www.planalto.gov.br/ccivil_03/leis/l9784.htm"
+      },
+      {
+        "numero": 10,
+        "topico": "PROCESSO_ADMIN_9784",
+        "enunciado": "Dentre os princípios e diretrizes que norteiam o processo administrativo federal e balizam a atuação dos servidores públicos, o respeito aos administrados é tratado como:",
+        "alternativas": {
+          "A": "mera diretriz moral sem obrigatoriedade jurídica.",
+          "B": "direito fundamental perante a Administração, conforme art. 3º, I, da Lei nº 9.784/1999.",
+          "C": "norma aplicável exclusivamente aos órgãos federais do Poder Executivo.",
+          "D": "condicionamento discricionário da chefia imediata."
+        },
+        "gabarito": "B",
+        "comentario_tecnico": "O art. 3º, inciso I, da Lei nº 9.784/1999 elenca como direito do administrado ser tratado com respeito pelas autoridades e servidores, impondo o dever correlato de facilitar o exercício de seus direitos.",
+        "fundamentacao_legal": "Lei nº 9.784/199, art. 3º, I.",
+        "fonte_url": "https://www.planalto.gov.br/ccivil_03/leis/l9784.htm"
+      }
+    ]
+  },
+  "sessao_2": {
+    "titulo_narrativo": "Estatuto dos Servidores de Cuiaba e Interpretacao de Texto",
+    "topicos_edital": [
+      "LC_93_2003",
+      "LINGUA_PORTUGUESA",
+      "ETICA_1171"
+    ],
+    "texto_aquecimento_markdown": "### O Regime Jurídico dos Servidores Municipais de Cuiabá e a Responsabilidade Funcional\n\nA Lei Complementar nº 093, de 23 de junho de 2003, institui o Regime Jurídico dos Servidores Públicos da Administração Pública Direta, Autárquica e Fundacional do Município de Cuiabá. Para o candidato ao cargo de Técnico Legislativo da CMC, o domínio desta lei é indispensável, pois ela define a estrutura de cargos, carreiras e as responsabilidades inerentes ao exercício da função pública municipal. Conforme o art. 1º da referida norma, suas disposições alcançam diretamente os servidores da administração direta, autárquica e fundacional, estabelecendo bases sólidas para a gestão de pessoal no âmbito municipal.\n\nUm dos pontos nevrálgicos do Estatuto diz respeito às responsabilidades funcionais, tratadas a partir do art. 133. O servidor público municipal responde civil, penal e administrativamente pelo exercício irregular de suas atribuições. A responsabilidade civil, por sua vez, decorre de ato omissivo ou comissivo, doloso ou culposo, que resulte em prejuízo ao erário ou a terceiros. O § 1º do art. 134 determina que a indenização de prejuízo dolosamente causado ao erário será liquidada na forma prevista no art. 53 na falta de outros bens que assegurem a execução dos débitos pela via judicial, evidenciando o rigor da legislação na proteção do patrimônio público.\n\nAdemais, a evolução legislativa do Estatuto trouxe importantes modificações remuneratórias e estruturais, a exemplo da criação do subsídio como retribuição pecuniária em parcela única (art. 194) e a regulamentação de conceitos essenciais como quadro, carreira e classe (art. 5º). Compreender essas definições permite ao servidor identificar sua posição na hierarquia funcional da Câmara Municipal de Cuiabá, zelando pela ética, pela legalidade e pela correta aplicação dos recursos públicos em prol da sociedade cuiabana.",
+    "fontes_originais": [
+      {
+        "titulo": "Lei Complementar n. 093, de 23 de junho de 2003 (Estatuto dos Servidores de Cuiaba)",
+        "url": "https://legislativo.camaracuiaba.mt.gov.br/Arquivo/Documents/legislacao/html/C932003.html"
+      }
+    ],
+    "tempo_limite_segundos": 600,
+    "peso_unitario_edital": 1.0,
+    "questoes": [
+      {
+        "numero": 1,
+        "topico": "LC_93_2003",
+        "enunciado": "Nos termos da Lei Complementar nº 093/2003 (Estatuto dos Servidores Públicos do Município de Cuiabá), o servidor público municipal responde civil, penal e administrativamente:",
+        "alternativas": {
+          "A": "apenas nos casos de dolo devidamente comprovado em inquérito policial.",
+          "B": "pelo exercício irregular de suas atribuições.",
+          "C": "exclusivamente quando estiver em gozo de licença prêmio.",
+          "D": "mediante prévia autorização da Procuradoria-Geral do Município."
+        },
+        "gabarito": "B",
+        "comentario_tecnico": "O art. 133 da Lei Complementar nº 093/2003 estabelece de forma direta que o servidor responde civil, penal e administrativamente pelo exercício irregular de suas atribuições.",
+        "fundamentacao_legal": "Lei Complementar nº 093/2003, art. 133.",
+        "fonte_url": "https://legislativo.camaracuiaba.mt.gov.br/Arquivo/Documents/legislacao/html/C932003.html"
+      },
+      {
+        "numero": 2,
+        "topico": "LC_93_2003",
+        "enunciado": "Conforme o art. 134 do Estatuto dos Servidores de Cuiabá (LC nº 093/2003), a responsabilidade civil do servidor decorre de ato omissivo ou comissivo, doloso ou culposo, que resulte em:",
+        "alternativas": {
+          "A": "apenas advertência verbal por escrito.",
+          "B": "prejuízo ao erário ou a terceiros.",
+          "C": "progressão automática na carreira.",
+          "D": "extinção do vínculo estatutário sem direito de defesa."
+        },
+        "gabarito": "B",
+        "comentario_tecnico": "O art. 134 da LC nº 093/2003 define que a responsabilidade civil decorre de ato omissivo ou comissivo, doloso ou culposo, que resulte em prejuízo ao erário ou a terceiros.",
+        "fundamentacao_legal": "Lei Complementar nº 093/2003, art. 134.",
+        "fonte_url": "https://legislativo.camaracuiaba.mt.gov.br/Arquivo/Documents/legislacao/html/C932003.html"
+      },
+      {
+        "numero": 3,
+        "topico": "LC_93_2003",
+        "enunciado": "Segundo o art. 5º da Lei Complementar nº 093/2003 de Cuiabá, o conjunto hierarquizado de cargos, subdivididos em classes dispostas de acordo com o grau de dificuldade das atribuições, denomina-se:",
+        "alternativas": {
+          "A": "Quadro.",
+          "B": "Classe.",
+          "C": "Carreira.",
+          "D": "Função pública."
+        },
+        "gabarito": "C",
+        "comentario_tecnico": "O art. 5º, inciso II, da LC nº 093/2003 define carreira como o conjunto hierarquizado de cargos, subdivididos em classes dispostas hierarquicamente de acordo com o grau de dificuldade das atribuições.",
+        "fundamentacao_legal": "Lei Complementar nº 093/2003, art. 5º, II.",
+        "fonte_url": "https://legislativo.camaracuiaba.mt.gov.br/Arquivo/Documents/legislacao/html/C932003.html"
+      },
+      {
+        "numero": 4,
+        "topico": "LC_93_2003",
+        "enunciado": "De acordo com o art. 1º da Lei Complementar nº 093/2003, o Regime Jurídico instituído aplica-se aos servidores públicos da Administração Pública:",
+        "alternativas": {
+          "A": "Direta, Autárquica e Fundacional do Município de Cuiabá.",
+          "B": "Federal e Estadual que atuem em regime de cooperação técnica.",
+          "C": "Indireta sob o regime exclusivo de empresas públicas.",
+          "D": "Privada concessionária de serviços públicos municipais."
+        },
+        "gabarito": "A",
+        "comentario_tecnico": "O art. 1º da LC nº 093/2003 estipula que a lei institui o Regime Jurídico dos Servidores Públicos da Administração Pública Direta, Autárquica e Fundacional do Município de Cuiabá.",
+        "fundamentacao_legal": "Lei Complementar nº 093/2003, art. 1º.",
+        "fonte_url": "https://legislativo.camaracuiaba.mt.gov.br/Arquivo/Documents/legislacao/html/C932003.html"
+      },
+      {
+        "numero": 5,
+        "topico": "LC_93_2003",
+        "enunciado": "Nos termos do art. 194 da Lei Complementar nº 093/2003 de Cuiabá, fica criado o subsídio como retribuição pecuniária no serviço público municipal, fixado em:",
+        "alternativas": {
+          "A": "parcelas variáveis mensais acrescidas de gratificações de produtividade.",
+          "B": "duas partes distintas, sendo uma fixa e outra variável por desempenho.",
+          "C": "parcela única, a que tem direito o servidor pelo exercício do cargo público.",
+          "D": "tabela progressiva vinculada exclusivamente ao salário mínimo nacional."
+        },
+        "gabarito": "C",
+        "comentario_tecnico": "O art. 194 da LC nº 093/2003 estabelece a criação do subsídio como retribuição pecuniária no serviço público municipal de Cuiabá, fixado em parcela única.",
+        "fundamentacao_legal": "Lei Complementar nº 093/2003, art. 194.",
+        "fonte_url": "https://legislativo.camaracuiaba.mt.gov.br/Arquivo/Documents/legislacao/html/C932003.html"
+      }
+    ],
+    "radar_atualidades": {
+      "gancho_noticia": "A modernização da gestão pública municipal em Cuiabá exige o fortalecimento dos controles internos e da transparência administrativa na Câmara Municipal.",
+      "conexao_edital": "Vinculação direta com o regime jurídico dos servidores e as normas de processo administrativo aplicadas ao legislativo municipal.",
+      "fonte_url": "https://legislativo.camaracuiaba.mt.gov.br/Arquivo/Documents/legislacao/html/C932003.html"
+    },
+    "proposta_discursiva": {
+      "modo": "micro_escrita",
+      "enunciado": "Explique a responsabilidade civil, penal e administrativa do servidor público municipal prevista no Estatuto dos Servidores de Cuiabá (LC nº 093/2003), destacando as consequências patrimoniais do dano ao erário."
+    }
+  }
+}

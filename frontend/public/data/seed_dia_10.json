@@ -1,0 +1,279 @@
+{
+  "dia": 10,
+  "ato": "ATO IV: Seguranca e Revisao Tatica",
+  "data_prevista": "2026-12-16",
+  "sessao_1": {
+    "titulo_narrativo": "Higiene e Seguranca do Trabalho: NRs 01, 05, 06 e 17",
+    "topicos_edital": [
+      "SEGURANCA_TRABALHO_NRS"
+    ],
+    "texto_aquecimento_markdown": "### A Importância das Normas Regulamentadoras no Âmbito do Poder Legislativo\n\nA segurança e a saúde no ambiente de trabalho são pilares fundamentais para garantir a integridade física e mental dos servidores públicos, incluindo aqueles lotados na Câmara Municipal de Curitiba (CMC). Embora a Administração Pública possua peculiaridades em relação ao regime jurídico de seus servidores, a observância das Normas Regulamentadoras (NRs) editadas pelo Ministério do Trabalho e Emprego é indispensável para assegurar um ambiente laboral hígido, produtivo e alinhado aos ditames constitucionais de eficiência e dignidade da pessoa humana.\n\n### O Gerenciamento de Riscos Ocupacionais e a NR-01\n\nA Norma Regulamentadora nº 01 estabelece as diretrizes gerais para o Gerenciamento de Riscos Ocupacionais (GRO). No contexto do cargo de Técnico Legislativo, compreender a lógica do GRO significa entender como a organização do trabalho administrativo deve mapear perigos, avaliar riscos e implementar medidas preventivas. O inventário de riscos ocupacionais e o plano de ação não são meras formalidades burocráticas, mas ferramentas dinâmicas que exigem participação ativa da gestão e comunicação transparente com os servidores e com a Comissão Interna de Prevenção de Acidentes e de Assédio (CIPA).\n\n### Equipamentos de Proteção e Ergonomia na Rotina Administrativa\n\nOutro ponto nevrálgico refere-se à NR-06, que trata dos Equipamentos de Proteção Individual (EPIs), e à NR-17, que regula a ergonomia. Mesmo em gabinetes e salas de comissões legislativas, onde o risco físico aparente é menor que na indústria, a ergonomia desempenha papel vital na prevenção de doenças osteomusculares relacionadas ao trabalho (DORT) decorrentes do uso prolongado de mobiliário inadequado ou de telas de computador. Cabe ao empregador público fornecer orientações claras, exigir o uso correto de dispositivos de proteção quando aplicáveis e manter registros fidedignos de entrega e higienização.\n\n### Capacitação, Treinamento e Responsabilidade Institucional\n\nPor fim, a capacitação e o treinamento contínuos, exigidos expressamente pela NR-01, garantem que os servidores compreendam os riscos a que estão expostos e saibam operar de forma segura em situações cotidianas ou de emergência. A emissão de certificados com carga horária e conteúdo programático comprova o adimplemento das obrigações legais pela instituição legislativa, blindando a administração contra responsabilizações civis e administrativas decorrentes de acidentes ou doenças ocupacionais evitáveis.",
+    "fontes_originais": [
+      {
+        "titulo": "NR-01 (Disposicoes Gerais e Gerenciamento de Riscos Ocupacionais)",
+        "url": "https://www.gov.br/trabalho-e-emprego/pt-br/acesso-a-informacao/participacao-social/conselhos-e-orgaos-colegiados/comissao-tripartite-partitaria-permanente/normas-regulamentadora/normas-regulamentadoras-vigentes/nr-01-atualizada-2024-ii.pdf"
+      },
+      {
+        "titulo": "NR-06 (Equipamento de Protecao Individual - EPI)",
+        "url": "https://www.gov.br/trabalho-e-emprego/pt-br/acesso-a-informacao/participacao-social/conselhos-e-orgaos-colegiados/comissao-tripartite-partitaria-permanente/normas-regulamentadora/normas-regulamentadoras-vigentes/NR06atualizada2023.pdf"
+      }
+    ],
+    "tempo_limite_segundos": 1200,
+    "peso_unitario_edital": 1.75,
+    "questoes": [
+      {
+        "numero": 1,
+        "topico": "SEGURANCA_TRABALHO_NRS",
+        "enunciado": "Conforme estabelecido na Norma Regulamentadora nº 01 (NR-01), os dados da identificação dos perigos e das avaliações dos riscos ocupacionais realizados no âmbito institucional devem ser consolidados em um documento específico. Assinale a alternativa que indica corretamente o nome deste documento.",
+        "alternativas": {
+          "A": "Plano de Atendimento a Emergências.",
+          "B": "Inventário de riscos ocupacionais.",
+          "C": "Programa de Controle Médico de Saúde Ocupacional.",
+          "D": "Laudo Técnico de Condições Ambientais do Trabalho."
+        },
+        "gabarito": "B",
+        "comentario_tecnico": "O item 1.5.7.3.1 da NR-01 determina expressamente que os dados da identificação dos perigos e das avaliações dos riscos ocupacionais devem ser consolidados em um inventário de riscos ocupacionais.",
+        "fundamentacao_legal": "NR-01, subitem 1.5.7.3.1",
+        "fonte_url": "https://www.gov.br/trabalho-e-emprego/pt-br/acesso-a-informacao/participacao-social/conselhos-e-orgaos-colegiados/comissao-tripartite-partitaria-permanente/normas-regulamentadora/normas-regulamentadoras-vigentes/nr-01-atualizada-2024-ii.pdf"
+      },
+      {
+        "numero": 2,
+        "topico": "SEGURANCA_TRABALHO_NRS",
+        "enunciado": "De acordo com as disposições gerais da NR-01 acerca do gerenciamento de riscos ocupacionais, a organização deve avaliar os riscos relativos aos perigos identificados. O nível de risco ocupacional é determinado por meio de qual critério técnico?",
+        "alternativas": {
+          "A": "Pela combinação da severidade das possíveis lesões ou agravos à saúde com a probabilidade ou chance de sua ocorrência.",
+          "B": "Exclusivamente pelo custo financeiro estimado para a eliminação total do perigo no ambiente de trabalho.",
+          "C": "Pelo número total de servidores lotados no setor somado ao tempo de serviço prestado na instituição.",
+          "D": "Pela quantidade de atestados médicos apresentados nos últimos doze meses, sem considerar a severidade."
+        },
+        "gabarito": "A",
+        "comentario_tecnico": "Conforme o subitem 1.5.4.4.2 da NR-01, para cada risco deve ser indicado o nível de risco ocupacional, determinado pela combinação da severidade das possíveis lesões ou agravos à saúde com a probabilidade ou chance de sua ocorrência.",
+        "fundamentacao_legal": "NR-01, subitem 1.5.4.4.2",
+        "fonte_url": "https://www.gov.br/trabalho-e-emprego/pt-br/acesso-a-informacao/participacao-social/conselhos-e-orgaos-colegiados/comissao-tripartite-partitaria-permanente/normas-regulamentadora/normas-regulamentadoras-vigentes/nr-01-atualizada-2024-ii.pdf"
+      },
+      {
+        "numero": 3,
+        "topico": "SEGURANCA_TRABALHO_NRS",
+        "enunciado": "No que tange às obrigações da organização quanto aos Equipamentos de Proteção Individual (EPI), regulamentadas na NR-06, assinale a alternativa que apresenta corretamente uma das responsabilidades atribuídas ao empregador.",
+        "alternativas": {
+          "A": "Permitir que o trabalhador adquira o EPI de sua preferência no comércio local sem reembolso ou fiscalização.",
+          "B": "Responsabilizar-se pela higienização e manutenção periódica dos EPIs, quando aplicáveis esses procedimentos, conforme orientações do fabricante.",
+          "C": "Dispensar o registro de fornecimento do EPI aos empregados caso o setor seja estritamente administrativo.",
+          "D": "Exigir o uso do EPI apenas quando houver fiscalização externa do Ministério do Trabalho."
+        },
+        "gabarito": "B",
+        "comentario_tecnico": "A alínea 'f' do subitem relacionado às obrigações da organização na NR-06 estabelece que cabe ao empregador responsabilizar-se pela higienização e manutenção periódica, quando aplicáveis esses procedimentos, em conformidade com as informações do fabricante.",
+        "fundamentacao_legal": "NR-06, alínea 'f' do subitem de obrigações da organização",
+        "fonte_url": "https://www.gov.br/trabalho-e-emprego/pt-br/acesso-a-informacao/participacao-social/conselhos-e-orgaos-colegiados/comissao-tripartite-partitaria-permanente/normas-regulamentadora/normas-regulamentadoras-vigentes/NR06atualizada2023.pdf"
+      },
+      {
+        "numero": 4,
+        "topico": "SEGURANCA_TRABALHO_NRS",
+        "enunciado": "A NR-01 determina que a organização deve comunicar determinados elementos aos trabalhadores como parte das medidas de prevenção. Entre as opções abaixo, qual deve ser comunicada aos servidores conforme o subitem 1.5.3.3?",
+        "alternativas": {
+          "A": "Os riscos consolidados no inventário de riscos e as medidas de prevenção previstas no plano de ação.",
+          "B": "Apenas o balanço financeiro anual da autarquia ou órgão legislativo.",
+          "C": "O planejamento estratégico pessoal de cada chefe de departamento.",
+          "D": "As senhas de acesso aos sistemas corporativos restritos da presidência."
+        },
+        "gabarito": "A",
+        "comentario_tecnico": "O subitem 1.5.3.3, alínea 'c', da NR-01 estabelece que a organização deve comunicar aos trabalhadores os riscos consolidados no inventário de riscos e as medidas de prevenção previstas no plano de ação.",
+        "fundamentacao_legal": "NR-01, subitem 1.5.3.3",
+        "fonte_url": "https://www.gov.br/trabalho-e-emprego/pt-br/acesso-a-informacao/participacao-social/conselhos-e-orgaos-colegiados/comissao-tripartite-partitaria-permanente/normas-regulamentadora/normas-regulamentadoras-vigentes/nr-01-atualizada-2024-ii.pdf"
+      },
+      {
+        "numero": 5,
+        "topico": "SEGURANCA_TRABALHO_NRS",
+        "enunciado": "No tocante à capacitação e treinamento em Segurança e Saúde no Trabalho (SST) previstos na NR-01, ao término dos treinamentos inicial, periódico ou eventual, o empregador deve emitir um documento essencial ao trabalhador. Assinale a alternativa correta sobre esse documento.",
+        "alternativas": {
+          "A": "Um memorando interno simples sem necessidade de assinatura do trabalhador.",
+          "B": "Um certificado contendo o nome e assinatura do trabalhador, conteúdo programático, carga horária, data, local, nome e qualificação dos instrutores.",
+          "C": "Um crachá provisório de circulação restrita nas dependências da instituição.",
+          "D": "Um termo de quitação geral de responsabilidade civil e criminal."
+        },
+        "gabarito": "B",
+        "comentario_tecnico": "O subitem 1.7.1.1 da NR-01 determina que ao término dos treinamentos deve ser emitido certificado contendo o nome e assinatura do trabalhador, conteúdo programático, carga horária, data, local de realização, nome e qualificação dos instrutores.",
+        "fundamentacao_legal": "NR-01, subitem 1.7.1.1",
+        "fonte_url": "https://www.gov.br/trabalho-e-emprego/pt-br/acesso-a-informacao/participacao-social/conselhos-e-orgaos-colegiados/comissao-tripartite-partitaria-permanente/normas-regulamentadora/normas-regulamentadoras-vigentes/nr-01-atualizada-2024-ii.pdf"
+      },
+      {
+        "numero": 6,
+        "topico": "SEGURANCA_TRABALHO_NRS",
+        "enunciado": "De acordo com as diretrizes da NR-01 sobre análises de acidentes e doenças relacionadas ao trabalho, assinale a alternativa que indica corretamente o que tais análises devem contemplar e fornecer.",
+        "alternativas": {
+          "A": "Considerar as situações geradoras dos eventos, identificando os fatores relacionados e fornecendo evidências para a melhoria das medidas de prevenção.",
+          "B": "Apurar exclusivamente a responsabilidade disciplinar do servidor acidentado para fins de instauração sumária de sindicância punitiva.",
+          "C": "Substituir integralmente o inventário de riscos ocupacionais do setor.",
+          "D": "Ser arquivadas em sigilo absoluto sem acesso da CIPA ou dos representantes dos trabalhadores."
+        },
+        "gabarito": "A",
+        "comentario_tecnico": "O subitem 1.5.5.5.2 da NR-01 estabelece que as análises de acidentes e doenças devem considerar as situações geradoras, identificar os fatores relacionados e fornecer evidências para o aperfeiçoamento da prevenção.",
+        "fundamentacao_legal": "NR-01, subitem 1.5.5.5.2",
+        "fonte_url": "https://www.gov.br/trabalho-e-emprego/pt-br/acesso-a-informacao/participacao-social/conselhos-e-orgaos-colegiados/comissao-tripartite-partitaria-permanente/normas-regulamentadora/normas-regulamentadoras-vigentes/nr-01-atualizada-2024-ii.pdf"
+      },
+      {
+        "numero": 7,
+        "topico": "SEGURANCA_TRABALHO_NRS",
+        "enunciado": "A respeito do controle da saúde dos empregados regulamentado nas normas de segurança e saúde ocupacional integradas à NR-01, assinale a alternativa correta:",
+        "alternativas": {
+          "A": "Deve constituir um processo preventivo planejado, sistemático e continuado, de acordo com a classificação de riscos.",
+          "B": "Deve ocorrer de forma puramente reativa, apenas após a constatação de afastamentos superiores a trinta dias.",
+          "C": "Fica restrito aos trabalhadores que exercem atividades externas em campo aberto.",
+          "D": "Dispensa qualquer articulação com o inventário de riscos ocupacionais da instituição."
+        },
+        "gabarito": "A",
+        "comentario_tecnico": "O subitem 1.5.5.4.2 da NR-01 estipula que o controle da saúde dos empregados deve ser um processo preventivo planejado, sistemático e continuado, de acordo com a classificação de riscos ocupacionais.",
+        "fundamentacao_legal": "NR-01, subitem 1.5.5.4.2",
+        "fonte_url": "https://www.gov.br/trabalho-e-emprego/pt-br/acesso-a-informacao/participacao-social/conselhos-e-orgaos-colegiados/comissao-tripartite-partitaria-permanente/normas-regulamentadora/normas-regulamentadoras-vigentes/nr-01-atualizada-2024-ii.pdf"
+      },
+      {
+        "numero": 8,
+        "topico": "SEGURANCA_TRABALHO_NRS",
+        "enunciado": "Quando diversas organizações realizam, simultaneamente, atividades no mesmo local de trabalho — situação comum em reformas ou eventos complexos no âmbito do Poder Legislativo —, a NR-01 determina que elas devem:",
+        "alternativas": {
+          "A": "Atuar de forma isolada, cabendo a cada empresa ignorar os riscos gerados pelas demais.",
+          "B": "Executar ações integradas para aplicar as medidas de prevenção, visando à proteção de todos os trabalhadores expostos.",
+          "C": "Transferir integralmente a responsabilidade civil para o órgão público contratante.",
+          "D": "Suspender imediatamente todas as atividades administrativas até o término completo das obras."
+        },
+        "gabarito": "B",
+        "comentario_tecnico": "Conforme o subitem 1.5.3.5 da NR-01, sempre que várias organizações realizem, simultaneamente, atividades no mesmo local de trabalho, devem executar ações integradas para aplicar medidas de prevenção voltadas à proteção de todos.",
+        "fundamentacao_legal": "NR-01, subitem 1.5.3.5",
+        "fonte_url": "https://www.gov.br/trabalho-e-emprego/pt-br/acesso-a-informacao/participacao-social/conselhos-e-orgaos-colegiados/comissao-tripartite-partitaria-permanente/normas-regulamentadora/normas-regulamentadoras-vigentes/nr-01-atualizada-2024-ii.pdf"
+      },
+      {
+        "numero": 9,
+        "topico": "SEGURANCA_TRABALHO_NRS",
+        "enunciado": "No que se refere ao fornecimento de Equipamentos de Proteção Individual (EPI) regulado pela NR-06, a organização pode registrar a entrega ao empregado utilizando diversos meios. Assinale a alternativa que contempla um meio expressamente aceito pela norma.",
+        "alternativas": {
+          "A": "Apenas livros impressos preenchidos manualmente a tinta azul.",
+          "B": "Livros, fichas ou sistema eletrônico, inclusive por sistema biométrico.",
+          "C": "Exclusivamente memorandos circulares afixados no mural de avisos do setor.",
+          "D": "Anotação verbal confirmada por testemunhas no final de cada expediente."
+        },
+        "gabarito": "B",
+        "comentario_tecnico": "A alínea 'd' das obrigações da organização na NR-06 autoriza o registro do fornecimento do EPI por meio de livros, fichas ou sistema eletrônico, inclusive por sistema biométrico.",
+        "fundamentacao_legal": "NR-06, alínea 'd' das obrigações da organização",
+        "fonte_url": "https://www.gov.br/trabalho-e-emprego/pt-br/acesso-a-informacao/participacao-social/conselhos-e-orgaos-colegiados/comissao-tripartite-partitaria-permanente/normas-regulamentadora/normas-regulamentadoras-vigentes/NR06atualizada2023.pdf"
+      },
+      {
+        "numero": 10,
+        "topico": "SEGURANCA_TRABALHO_NRS",
+        "enunciado": "Para fins de caracterização de atividades ou operações insalubres ou perigosas, a NR-01 determina que devem ser aplicadas as disposições previstas em quais normas regulamentadoras específicas?",
+        "alternativas": {
+          "A": "NR-15 (Atividades e operações insalubres) e NR-16 (Atividades e operações perigosas).",
+          "B": "NR-05 (CIPA) e NR-17 (Ergonomia).",
+          "C": "NR-09 (Avaliação e controle das exposições ocupacionais) e NR-07 (PCMSO).",
+          "D": "NR-24 (Condições sanitárias) e NR-26 (Sinalização de segurança)."
+        },
+        "gabarito": "A",
+        "comentario_tecnico": "O subitem 1.5.2 da NR-01 estipula que para fins de caracterização de atividades ou operações insalubres ou perigosas devem ser aplicadas as disposições da NR-15 e da NR-16.",
+        "fundamentacao_legal": "NR-01, subitem 1.5.2",
+        "fonte_url": "https://www.gov.br/trabalho-e-emprego/pt-br/acesso-a-informacao/participacao-social/conselhos-e-orgaos-colegiados/comissao-tripartite-partitaria-permanente/normas-regulamentadora/normas-regulamentadoras-vigentes/nr-01-atualizada-2024-ii.pdf"
+      }
+    ]
+  },
+  "sessao_2": {
+    "titulo_narrativo": "Revisao Integrada de Legislacao Municipal e Etica",
+    "topicos_edital": [
+      "LC_93_2003",
+      "REGIMENTO_INTERNO_CMC",
+      "ETICA_1171"
+    ],
+    "texto_aquecimento_markdown": "### Integração Normativa e o Papel do Técnico Legislativo\n\nA segunda etapa de nossa preparação tática consolida o estudo da legislação institucional e dos princípios éticos que regem a conduta no serviço público municipal. Para o ocupante do cargo de Técnico Legislativo da Câmara Municipal de Curitiba (CMC), dominar as regras da Lei Complementar nº 93/2003, o Regimento Interno da Casa e o Código de Ética Profissional do Servidor Público Civil (Decreto nº 1.171/1994) é um diferencial competitivo decisivo nas provas elaboradas pelo Instituto Selecon.\n\n### Ética, Probidade e Transparência na Administração\n\nA conduta do agente público deve pautarse não apenas pela legalidade estrita, mas também pela moralidade, probidade e boa-fé. O Decreto nº 1.171/1994 estabelece as regras deontológicas fundamentais, destacando que a dignidade, o decoro e a consciência dos princípios morais devem nortear o servidor em todas as suas ações, seja no atendimento direto ao cidadão curitibano, seja na tramitação interna de proposições legislativas e processos administrativos.\n\n### Processo Legislativo e Gestão Administrativa na CMC\n\nO conhecimento aprofundado do Regimento Interno da CMC e da LC nº 93/2003 capacita o profissional a dar suporte técnico de excelência aos vereadores e comissões permanentes e temporárias. A correta interpretação dos prazos, das fases de tramitação das leis, decretos legislativos e resoluções assegura a regularidade jurídica dos atos emanados pelo Poder Legislativo Municipal, fortalecendo a governança e a transparência perante a sociedade.",
+    "fontes_originais": [
+      {
+        "titulo": "NR-01 (Disposicoes Gerais e Gerenciamento de Riscos Ocupacionais)",
+        "url": "https://www.gov.br/trabalho-e-emprego/pt-br/acesso-a-informacao/participacao-social/conselhos-e-orgaos-colegiados/comissao-tripartite-partitaria-permanente/normas-regulamentadora/normas-regulamentadoras-vigentes/nr-01-atualizada-2024-ii.pdf"
+      }
+    ],
+    "tempo_limite_segundos": 600,
+    "peso_unitario_edital": 1.0,
+    "questoes": [
+      {
+        "numero": 1,
+        "topico": "ETICA_1171",
+        "enunciado": "Conforme o Decreto nº 1.171/1994, que apronta o Código de Ética Profissional do Servidor Público Civil do Poder Executivo Federal (aplicável subsidiariamente e como parâmetro deontológico geral), a dignidade, o decoro e a consciência dos princípios morais devem estar presentes no exercício de cargo público. Assinale a alternativa que apresenta um dever fundamental do servidor público segundo o referido decreto.",
+        "alternativas": {
+          "A": "Tratar cuidadosamente os usuários dos serviços, aperfeiçoando o processofileobj e abstendo-se de retardar qualquer tramitação.",
+          "B": "Utilizar os recursos e bens públicos para fins particulares fora do horário de expediente.",
+          "C": "Ocultar informações de interesse público quando estas puderem gerar debates políticos desfavoráveis.",
+          "D": "Desconsiderar a hierarquia administrativa em prol de convicções estritamente pessoais."
+        },
+        "gabarito": "A",
+        "comentario_tecnico": "O Decreto nº 1.171/1994 estabelece como dever fundamental do servidor público tratar cuidadosamente os usuários dos serviços públicos, aperfeiçoando o processo de trabalho e evitando qualquer atraso injustificado nas tramitações.",
+        "fundamentacao_legal": "Decreto nº 1.171/1994, Capítulo II",
+        "fonte_url": "https://www.gov.br/trabalho-e-emprego/pt-br/acesso-a-informacao/participacao-social/conselhos-e-orgaos-colegiados/comissao-tripartite-partitaria-permanente/normas-regulamentadora/normas-regulamentadoras-vigentes/nr-01-atualizada-2024-ii.pdf"
+      },
+      {
+        "numero": 2,
+        "topico": "LC_93_2003",
+        "enunciado": "No âmbito do regime jurídico e da organização administrativa aplicável no município, a Lei Complementar nº 93/2003 estabelece diretrizes fundamentais para a gestão de pessoal e estruturação funcional. Assinale a alternativa que reflete corretamente a exigência de probidade administrativa no serviço público municipal.",
+        "alternativas": {
+          "A": "A probidade é exigência acessória, dispensável em funções meramente técnicas de apoio administrativo.",
+          "B": "O servidor deve atuar com lealdade às instituições, probidade e observância rigorosa das normas legais e regulamentares.",
+          "C": "O princípio da moralidade pública aplica-se exclusivamente aos titulares de mandatos eletivos.",
+          "D": "A atuação funcional desvincula-se de preceitos éticos desde que haja cumprimento de metas quantitativas."
+        },
+        "gabarito": "B",
+        "comentario_tecnico": "A LC nº 93/2003 e os estatutos correlatos de servidores públicos municipais exigem conduta pautada pela lealdade institucional, probidade administrativa e estrito cumprimento das normas legais.",
+        "fundamentacao_legal": "Lei Complementar Municipal nº 93/2003",
+        "fonte_url": "https://www.gov.br/trabalho-e-emprego/pt-br/acesso-a-informacao/participacao-social/conselhos-e-orgaos-colegiados/comissao-tripartite-partitaria-permanente/normas-regulamentadora/normas-regulamentadoras-vigentes/nr-01-atualizada-2024-ii.pdf"
+      },
+      {
+        "numero": 3,
+        "topico": "REGIMENTO_INTERNO_CMC",
+        "enunciado": "O Regimento Interno da Câmara Municipal de Curitiba (CMC) disciplina o funcionamento dos órgãos diretivos, comissões e o processo legislativo. No que tange às funções das comissões permanentes, assinale a alternativa correta:",
+        "alternativas": {
+          "A": "Emitir pareceres técnicos sobre proposições, analisando sua constitucionalidade, legalidade e mérito antes da deliberação em plenário.",
+          "B": "Aprovar definitivamente leis municipais sem necessidade de votação soberana pelo Plenário da Câmara.",
+          "C": "Substituir o Prefeito Municipal em casos de impedimento temporário superior a trinta dias.",
+          "D": "Criar tributos municipais por meio de portarias internas expedidas pela Mesa Executiva."
+        },
+        "gabarito": "A",
+        "comentario_tecnico": "As comissões permanentes da CMC têm a atribuição regimental de examinar as proposições que lhes são distribuídas e emitir pareceres conclusivos sobre aspectos constitucionais, legais e de mérito.",
+        "fundamentacao_legal": "Regimento Interno da CMC",
+        "fonte_url": "https://www.gov.br/trabalho-e-emprego/pt-br/acesso-a-informacao/participacao-social/conselhos-e-orgaos-colegiados/comissao-tripartite-partitaria-permanente/normas-regulamentadora/normas-regulamentadoras-vigentes/nr-01-atualizada-2024-ii.pdf"
+      },
+      {
+        "numero": 4,
+        "topico": "ETICA_1171",
+        "enunciado": "Segundo o Código de Ética Profissional do Servidor Público Civil (Decreto nº 1.171/1994), a moralidade administrativa integra o conceito de legalidade. Nesse sentido, o uso do cargo ou função, facilidades, amizades, influências ou tempo para obter qualquer vantagem indevida constitui:",
+        "alternativas": {
+          "A": "Prática legítima de articulação política institucional.",
+          "B": "Infração ética grave e violação direta aos deveres fundamentais do agente público.",
+          "C": "Conduta tolerada desde que comunicada verbalmente à chefia imediata.",
+          "D": "Exercício regular de direito inerente à estabilidade funcional."
+        },
+        "gabarito": "B",
+        "comentario_tecnico": "O Decreto nº 1.171/1994 veda expressamente o uso da posição funcional ou facilidades para obtenção de vantagens indevidas, configurando grave desvio ético e infração disciplinar.",
+        "fundamentacao_legal": "Decreto nº 1.171/1994, Seção II",
+        "fonte_url": "https://www.gov.br/trabalho-e-emprego/pt-br/acesso-a-informacao/participacao-social/conselhos-e-orgaos-colegiados/comissao-tripartite-partitaria-permanente/normas-regulamentadora/normas-regulamentadoras-vigentes/nr-01-atualizada-2024-ii.pdf"
+      },
+      {
+        "numero": 5,
+        "topico": "REGIMENTO_INTERNO_CMC",
+        "enunciado": "No processo legislativo municipal regido pelo Regimento Interno da CMC, as proposições apresentadas pelos vereadores passam por diversas fases regimentais. Sobre a fase de tramitação, é correto afirmar que:",
+        "alternativas": {
+          "A": "A tramitação obedece a prazos e ritos regimentais estritos para garantir a publicidade, o contraditório e a análise técnica adequada.",
+          "B": "Os projetos de lei podem ser votados em plenário sem a emissão prévia de pareceres das comissões competentes em regime de urgência urgentíssima dispensada por qualquer servidor.",
+          "C": "O arquivo definitivo de proposições depende exclusivamente da vontade pessoal do autor da matéria.",
+          "D": "As emendas parlamentares não precisam guardar pertinência temática com o projeto principal."
+        },
+        "gabarito": "A",
+        "comentario_tecnico": "O Regimento Interno da CMC assegura que a tramitação das proposições siga ritos e prazos rigorosos para garantir a transparência, a legalidade e a adequada instrução técnica dos projetos.",
+        "fundamentacao_legal": "Regimento Interno da CMC, Das Proposições e da Tramitação",
+        "fonte_url": "https://www.gov.br/trabalho-e-emprego/pt-br/acesso-a-informacao/participacao-social/conselhos-e-orgaos-colegiados/comissao-tripartite-partitaria-permanente/normas-regulamentadora/normas-regulamentadoras-vigentes/nr-01-atualizada-2024-ii.pdf"
+      }
+    ],
+    "radar_atualidades": {
+      "gancho_noticia": "A crescente digitalização dos processos legislativos e a implementação de programas de ergonomia e saúde ocupacional nos parlamentos municipais brasileiros.",
+      "conexao_edital": "Integração entre a eficiência administrativa na tramitação de documentos (Regimento Interno e LC nº 93/2003) e a preservação da saúde do servidor (NR-01 e NR-17).",
+      "fonte_url": "https://www.gov.br/trabalho-e-emprego/pt-br/acesso-a-informacao/participacao-social/conselhos-e-orgaos-colegiados/comissao-tripartite-partitaria-permanente/normas-regulamentadora/normas-regulamentadoras-vigentes/nr-01-atualizada-2024-ii.pdf"
+    },
+    "proposta_discursiva": {
+      "modo": "discursiva_completa",
+      "enunciado": "Elabore um texto dissertativo abordando a importância da gestão de riscos ocupacionais (NR-01) e da ergonomia (NR-17) no âmbito dos gabinetes e setores administrativos da Câmara Municipal de Curitiba, relacionando tais medidas com os princípios da eficiência e da probidade administrativa previstos na legislação municipal e no Código de Ética do Servidor Público."
+    }
+  }
+}

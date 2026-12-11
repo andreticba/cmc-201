@@ -1,0 +1,282 @@
+{
+  "dia": 11,
+  "ato": "ATO IV: Seguranca e Revisao Tatica",
+  "data_prevista": "2026-12-17",
+  "sessao_1": {
+    "titulo_narrativo": "Simulado Geral Específico: Direito, Processo Legislativo e Arquivo",
+    "topicos_edital": [
+      "DIREITO_CONSTITUCIONAL",
+      "PROCESSO_ADMIN_9784",
+      "REGIMENTO_INTERNO_CMC",
+      "ARQUIVOLOGIA_8159"
+    ],
+    "texto_aquecimento_markdown": "### Fundamentos Avançados do Processo Legislativo e Regimento Interno da CMC\n\nO estudo detalhado do processo legislativo, conforme a Constituição Federal de 1988 e o Regimento Interno da Câmara Municipal de Cuiabá (Resolução nº 08/2016), é indispensável para o candidato ao cargo de Técnico Legislativo. A banca Instituto Selecon exige rigor técnico na identificação das espécies normativas, dos prazos regimentais e das regras de tramitação de proposições. Compreender a mecânica interna do Parlamento Municipal garante precisão na rotina de apoio técnico às comissões e ao plenário.\n\nEm primeiro lugar, é fundamental dominar o conceito de proposição previsto no art. 142 do Regimento Interno da CMC, que abrange desde propostas de emenda à lei orgânica até moções e requerimentos. Cada uma dessas espécies possui ritos próprios de tramitação, prazos de apreciação e exigências de quórum para deliberação. O conhecimento exato sobre quais matérias são submetidas a uma única discussão, como os projetos em regime de urgência simples ou especial (art. 169), diferencia o candidato preparado para a prova objetiva.\n\nAlém disso, os regimes de urgência e as prerrogativas constitucionais exigem atenção redobrada. O art. 59 da CF/88 estabelece as bases fundamentais do processo legislativo federal, servindo de parâmetro para a simetria normativa aplicável aos municípios. Na prática diária da CMC, o servidor técnico deve assessorar na elaboração de minutas e no controle de prazos preclusivos, evitando vícios formais ou materiais que possam anular o processo de formação das leis municipais.\n\nPor fim, recomendamos a leitura sistemática dos artigos citados na base normativa deste simulado, com foco nos prazos e exceções regimentais. Questões de múltipla escolha da banca Selecon costumam explorar detalhes textuais da lei e do regimento, exigindo memorização e interpretação sistêmica. Utilize este material de aquecimento para revisar os conceitos de proposituras, discussões únicas e competências legislativas antes de iniciar os testes práticos.",
+    "fontes_originais": [
+      {
+        "titulo": "Constituicao da Republica Federativa do Brasil de 1988",
+        "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm"
+      },
+      {
+        "titulo": "Resolucao n. 08, de 15 de dezembro de 2016 (Regimento Interno CMC)",
+        "url": "https://legislativo.camaracuiaba.mt.gov.br/Arquivo/Documents/legislacao/html/R82016.html"
+      }
+    ],
+    "tempo_limite_segundos": 1200,
+    "peso_unitario_edital": 1.75,
+    "questoes": [
+      {
+        "numero": 1,
+        "topico": "DIREITO_CONSTITUCIONAL",
+        "enunciado": "Segundo o art. 59 da Constituição Federal de 1988, o processo legislativo brasileiro compreende a elaboração de diversas espécies normativas. Assinale a alternativa que apresenta corretamente uma das espécies listadas no referido artigo.",
+        "alternativas": {
+          "A": "Portarias ministeriais",
+          "B": "Leis delegadas",
+          "C": "Instruções normativas",
+          "D": "Pareceres vinculantes"
+        },
+        "gabarito": "B",
+        "comentario_tecnico": "O art. 59 da CF/88 enumera expressamente as espécies normativas do processo legislativo: emendas à Constituição, leis complementares, leis ordinárias, leis delegadas, medidas provisórias, decretos legislativos e resoluções.",
+        "fundamentacao_legal": "Constituição Federal de 1988, art. 59, inciso IV.",
+        "fonte_url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm"
+      },
+      {
+        "numero": 2,
+        "topico": "REGIMENTO_INTERNO_CMC",
+        "enunciado": "Conforme o Regimento Interno da Câmara Municipal de Cuiabá (Resolução nº 08/2016), define-se como proposição toda matéria sujeita à deliberação da Câmara. Nos termos do art. 142, constitui exemplo de proposição:",
+        "alternativas": {
+          "A": "Memorando interno de folha de pagamento",
+          "B": "Parecer de Comissão Permanente",
+          "C": "Despacho interlocutório da Mesa Diretora",
+          "D": "Ordem de serviço da diretoria geral"
+        },
+        "gabarito": "B",
+        "comentario_tecnico": "O art. 142 do Regimento Interno da CMC elenca expressamente o parecer de Comissão Permanente como uma das espécies de proposição sujeitas à deliberação da Casa.",
+        "fundamentacao_legal": "Regimento Interno da CMC, art. 142, inciso IX.",
+        "fonte_url": "https://legislativo.camaracuiaba.mt.gov.br/Arquivo/Documents/legislacao/html/R82016.html"
+      },
+      {
+        "numero": 3,
+        "topico": "REGIMENTO_INTERNO_CMC",
+        "enunciado": "De acordo com o art. 169 do Regimento Interno da Câmara Municipal de Cuiabá, determinadas proposições tramitam tendo uma única discussão. Entre as hipóteses abaixo, assinale a que se enquadra nessa regra:",
+        "alternativas": {
+          "A": "Projetos de Lei ordinária de iniciativa parlamentar sem urgência",
+          "B": "O veto",
+          "C": "Propostas de Emenda à Lei Orgânica em primeiro turno",
+          "D": "Projetos de Lei complementar sobre código tributário"
+        },
+        "gabarito": "B",
+        "comentario_tecnico": "O art. 169 do Regimento Interno da CMC estabelece que o veto terá uma única discussão, assim como os projetos em regime de urgência simples e especial (exceto matéria orçamentária).",
+        "fundamentacao_legal": "Regimento Interno da CMC, art. 169, inciso IV.",
+        "fonte_url": "https://legislativo.camaracuiaba.mt.gov.br/Arquivo/Documents/legislacao/html/R82016.html"
+      },
+      {
+        "numero": 4,
+        "topico": "REGIMENTO_INTERNO_CMC",
+        "enunciado": "O regime de urgência simples no âmbito da Câmara Municipal de Cuiabá, conforme o art. 153 do Regimento Interno, é concedido pelo Plenário mediante requerimento quando se tratar de matéria de relevante interesse público. Terão inclusão automática nesse regime:",
+        "alternativas": {
+          "A": "Os Projetos de Lei do Executivo sujeitos à apreciação em 45 dias, no 45º dia",
+          "B": "Todas as propostas de emenda à lei orgânica municipal",
+          "C": "Os requerimentos de informação verbal direcionados a secretários",
+          "D": "As moções de aplauso apresentadas por vereadores"
+        },
+        "gabarito": "A",
+        "comentario_tecnico": "O art. 153, § 1º, inciso II, do Regimento Interno determina que os Projetos de Lei do Executivo sujeitos à apreciação em 45 dias serão automaticamente incluídos na Ordem do Dia no 45º dia.",
+        "fundamentacao_legal": "Regimento Interno da CMC, art. 153, § 1º, II.",
+        "fonte_url": "https://legislativo.camaracuiaba.mt.gov.br/Arquivo/Documents/legislacao/html/R82016.html"
+      },
+      {
+        "numero": 5,
+        "topico": "DIREITO_CONSTITUCIONAL",
+        "enunciado": "A Constituição Federal de 1988 assegura a todos, em seu art. 5º, o direito de petição aos Poderes Públicos em defesa de direitos ou contra ilegalidade ou abuso de poder, bem como a obtenção de certidões. Essa garantia fundamental protege o cidadão contra:",
+        "alternativas": {
+          "A": "Exclusão da apreciação do Poder Judiciário de lesão ou ameaça a direito",
+          "B": "A obrigatoriedade de pagamento de taxas para o exercício do direito de petição",
+          "C": "A restrição absoluta de acesso a documentos sigilosos de interesse particular",
+          "D": "A validade retroativa de leis penais benéficas"
+        },
+        "gabarito": "A",
+        "comentario_tecnico": "O inciso XXXV do art. 5º da CF/88 consagra o princípio da inafastabilidade da jurisdição, determinando que a lei não excluirá da apreciação do Poder Judiciário lesão ou ameaça a direito.",
+        "fundamentacao_legal": "Constituição Federal de 1988, art. 5º, inciso XXXV.",
+        "fonte_url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm"
+      },
+      {
+        "numero": 6,
+        "topico": "REGIMENTO_INTERNO_CMC",
+        "enunciado": "Nos termos do art. 142 do Regimento Interno da CMC, a tipologia das proposições abrange diversos instrumentos normativos e administrativos. Assinale a alternativa que apresenta exclusivamente itens reconhecidos como proposições pelo referido dispositivo:",
+        "alternativas": {
+          "A": "Indicação, representação e moções de Pesar",
+          "B": "Ata de sessão plenária, portaria e edital de licitação",
+          "C": "Decreto autônomo do Executivo, memorando e ata",
+          "D": "Ofício da presidência, relatório financeiro e balancete"
+        },
+        "gabarito": "A",
+        "comentario_tecnico": "O art. 142 do Regimento Interno da CMC elenca indicação, representação e moções (repúdio, protesto, aplausos, congratulações, apoio e pesar) como proposições válidas.",
+        "fundamentacao_legal": "Regimento Interno da CMC, art. 142, incisos XII, XIII e XIV.",
+        "fonte_url": "https://legislativo.camaracuiaba.mt.gov.br/Arquivo/Documents/legislacao/html/R82016.html"
+      },
+      {
+        "numero": 7,
+        "topico": "REGIMENTO_INTERNO_CMC",
+        "enunciado": "De acordo com as regras de discussão única do Regimento Interno da CMC (art. 169), os Projetos de Decreto Legislativo ou de Resolução de qualquer natureza possuem o seguinte tratamento procedimental:",
+        "alternativas": {
+          "A": "Exigem obrigatoriamente três turnos de discussão e votação",
+          "B": "Tramitam em regime de urgência especial com duas discussões",
+          "C": "Terão uma única discussão no plenário da Câmara",
+          "D": "Dependem de prévia sanção do Chefe do Poder Executivo"
+        },
+        "gabarito": "C",
+        "comentario_tecnico": "O art. 169, inciso V, do Regimento Interno da CMC estabelece expressamente que os Projetos de Decreto Legislativo ou de Resolução de qualquer natureza terão uma única discussão.",
+        "fundamentacao_legal": "Regimento Interno da CMC, art. 169, inciso V.",
+        "fonte_url": "https://legislativo.camaracuiaba.mt.gov.br/Arquivo/Documents/legislacao/html/R82016.html"
+      },
+      {
+        "numero": 8,
+        "topico": "DIREITO_CONSTITUCIONAL",
+        "enunciado": "O art. 59 da Constituição Federal estabelece que lei complementar disporá sobre a elaboração, redação, alteração e consolidação das leis. No âmbito federativo brasileiro, tal norma geral federal serve de diretriz para:",
+        "alternativas": {
+          "A": "A edição exclusiva de medidas provisórias por governadores",
+          "B": "A técnica legislativa na elaboração de leis em todas as esferas federativas",
+          "C": "A criação de tribunais de exceção em casos de calamidade pública",
+          "D": "A revogação automática de constituições estaduais"
+        },
+        "gabarito": "B",
+        "comentario_tecnico": "O parágrafo único do art. 59 da CF/88 estabelece diretrizes gerais sobre a elaboração, redação e consolidação das leis, balizando a técnica legislativa no processo de criação normativa.",
+        "fundamentacao_legal": "Constituição Federal de 1988, art. 59, parágrafo único.",
+        "fonte_url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm"
+      },
+      {
+        "numero": 9,
+        "topico": "REGIMENTO_INTERNO_CMC",
+        "enunciado": "No tocante ao regime de urgência simples previsto no Regimento Interno da CMC (art. 153), assinale a afirmativa correta quanto à sua aplicação às matérias orçamentárias:",
+        "alternativas": {
+          "A": "A proposta orçamentária foi excluída do regime automático pelo escoamento de prazo após alteração regimental de 2021",
+          "B": "O orçamento municipal tramita sempre em regime de urgência especial perpétua",
+          "C": "A proposta orçamentária dispensa qualquer tipo de votação em plenário",
+          "D": "O regime de urgência simples aplica-se ao orçamento independentemente de prazos"
+        },
+        "gabarito": "A",
+        "comentario_tecnico": "O art. 153, § 1º, inciso I, do Regimento Interno da CMC indica que o dispositivo sobre a inclusão automática da proposta orçamentária foi expressamente revogado pela Resolução nº 25/2021.",
+        "fundamentacao_legal": "Regimento Interno da CMC, art. 153, § 1º, I (com a redação da Resolução nº 25/2021).",
+        "fonte_url": "https://legislativo.camaracuiaba.mt.gov.br/Arquivo/Documents/legislacao/html/R82016.html"
+      },
+      {
+        "numero": 10,
+        "topico": "REGIMENTO_INTERNO_CMC",
+        "enunciado": "Conforme o art. 169 do Regimento Interno da Câmara Municipal de Cuiabá, os Projetos de Código, Leis Complementares e Consolidações submetem-se a qual rito de discussão?",
+        "alternativas": {
+          "A": "Três discussões ordinárias com interstício mínimo de dez dias",
+          "B": "Uma única discussão no plenário da Casa",
+          "C": "Discussão exclusiva em reuniões secretas de comissão",
+          "D": "Dispensa total de apreciação em plenário"
+        },
+        "gabarito": "B",
+        "comentario_tecnico": "O art. 169, inciso VI, do Regimento Interno da CMC determina expressamente que os Projetos de Códigos, Leis Complementares e Consolidações terão uma única discussão.",
+        "fundamentacao_legal": "Regimento Interno da CMC, art. 169, inciso VI.",
+        "fonte_url": "https://legislativo.camaracuiaba.mt.gov.br/Arquivo/Documents/legislacao/html/R82016.html"
+      }
+    ]
+  },
+  "sessao_2": {
+    "titulo_narrativo": "Simulado Geral Basico: Portugues, RLM e Informatica",
+    "topicos_edital": [
+      "LINGUA_PORTUGUESA",
+      "RACIOCINIO_LOGICO",
+      "NOCOES_INFORMATICA"
+    ],
+    "texto_aquecimento_markdown": "### Tecnologias e Ferramentas Computacionais para o Serviço Legislativo\n\nNoções de Informática constituem pilar essencial no concurso para Técnico Legislativo da Câmara Municipal de Cuiabá, organizado pelo Instituto Selecon. O conteúdo programático exige domínio prático e conceitual sobre suítes de escritório, abrangendo editores de texto, planilhas eletrônicas e softwares de apresentação, fundamentais para a elaboração de documentos oficiais, relatórios e controle de dados administrativos.\n\nNas ferramentas de processamento de texto, como o Microsoft Word e o LibreOffice Writer, a banca costuma cobrar recursos avançados de formatação, estilos, inserção de sumários automáticos, cabeçalhos, rodapés e a ferramenta de mala direta, amplamente utilizada na comunicação institucional. Em planilhas eletrônicas (Excel e Calc), o candidato deve dominar o uso de referências relativas, absolutas e mistas, bem como funções essenciais como SOMA, MÉDIA, SE, CONT.SE, PROCV e PROCX, indispensáveis para a gestão de planilhas orçamentárias e de controle de pessoal.\n\nPor fim, nas apresentações de slides (PowerPoint e Impress), o foco recai sobre a utilização do slide mestre, transições e animações. O domínio desses tópicos garante eficiência operacional no suporte diário aos gabinetes e departamentos da CMC, assegurando conformidade com os padrões exigidos pela administração pública municipal.",
+    "fontes_originais": [
+      {
+        "titulo": "Ficha Tecnica - Nocoes de Informatica (Suítes de Escritório)",
+        "url": "https://selecon-mt.selecao.net.br/informacoes/102/"
+      }
+    ],
+    "tempo_limite_segundos": 600,
+    "peso_unitario_edital": 1.0,
+    "questoes": [
+      {
+        "numero": 1,
+        "topico": "NOCOES_INFORMATICA",
+        "enunciado": "No Microsoft Excel e no LibreOffice Calc, as referências de células podem ser relativas, absolutas ou mistas. Assinale a alternativa que apresenta corretamente um exemplo de referência absoluta de célula:",
+        "alternativas": {
+          "A": "A1",
+          "B": "$A$1",
+          "C": "A$1",
+          "D": "$A1"
+        },
+        "gabarito": "B",
+        "comentario_tecnico": "A referência absoluta fixa tanto a coluna quanto a linha utilizando o cifrão antes de cada identificador, sendo representada corretamente por $A$1.",
+        "fundamentacao_legal": "Ficha Técnica - Noções de Informática (Suítes de Escritório), item Planilhas eletrônicas.",
+        "fonte_url": "https://selecon-mt.selecao.net.br/informacoes/102/"
+      },
+      {
+        "numero": 2,
+        "topico": "NOCOES_INFORMATICA",
+        "enunciado": "Em processadores de texto como o Microsoft Word e o LibreOffice Writer, o recurso utilizado para gerar correspondências em lote, mesclando um documento padrão com uma base de dados de destinatários, denomina-se:",
+        "alternativas": {
+          "A": "Controle de alterações",
+          "B": "Mala direta",
+          "C": "Estilo de parágrafo",
+          "D": "Sumário automático"
+        },
+        "gabarito": "B",
+        "comentario_tecnico": "A mala direta é a ferramenta padrão em processadores de texto para automatizar o envio e a criação de documentos personalizados em massa a partir de uma lista de dados.",
+        "fundamentacao_legal": "Ficha Técnica - Noções de Informática (Suítes de Escritório), item Processadores de texto.",
+        "fonte_url": "https://selecon-mt.selecao.net.br/informacoes/102/"
+      },
+      {
+        "numero": 3,
+        "topico": "NOCOES_INFORMATICA",
+        "enunciado": "Nas planilhas eletrônicas modernas, a função estatística destinada a calcular o valor médio aritmético de um conjunto de células especificadas é:",
+        "alternativas": {
+          "A": "SOMA",
+          "B": "CONT.SE",
+          "C": "MÉDIA",
+          "D": "PROCV"
+        },
+        "gabarito": "C",
+        "comentario_tecnico": "A função MÉDIA retorna a média aritmética dos argumentos fornecidos, sendo uma das funções essenciais exigidas pelo conteúdo programático da banca.",
+        "fundamentacao_legal": "Ficha Técnica - Noções de Informática (Suítes de Escritório), item Planilhas eletrônicas.",
+        "fonte_url": "https://selecon-mt.selecao.net.br/informacoes/102/"
+      },
+      {
+        "numero": 4,
+        "topico": "NOCOES_INFORMATICA",
+        "enunciado": "Em softwares de apresentação como o Microsoft PowerPoint e o LibreOffice Impress, o elemento estrutural que controla a aparência padrão, fontes e logotipos de todos os slides de uma apresentação é conhecido como:",
+        "alternativas": {
+          "A": "Slide mestre",
+          "B": "Transição de página",
+          "C": "Animação personalizada",
+          "D": "Tabela dinâmica"
+        },
+        "gabarito": "A",
+        "comentario_tecnico": "O slide mestre é o recurso responsável por armazenar informações sobre o modelo de slide, incluindo formatação de texto, posicionamento de objetos e elementos visuais padrão.",
+        "fundamentacao_legal": "Ficha Técnica - Noções de Informática (Suítes de Escritório), item Apresentações.",
+        "fonte_url": "https://selecon-mt.selecao.net.br/informacoes/102/"
+      },
+      {
+        "numero": 5,
+        "topico": "NOCOES_INFORMATICA",
+        "enunciado": "Ao utilizar planilhas eletrônicas para realizar buscas de valores em colunas específicas com base em critérios definidos, qual função é comumente empregada para pesquisa vertical?",
+        "alternativas": {
+          "A": "SE",
+          "B": "PROCV",
+          "C": "CONT.SE",
+          "D": "SOMA"
+        },
+        "gabarito": "B",
+        "comentario_tecnico": "A função PROCV (Procura Vertical) é utilizada para buscar um valor na primeira coluna de uma matriz e retornar um valor na mesma linha a partir de outra coluna especificada.",
+        "fundamentacao_legal": "Ficha Técnica - Noções de Informática (Suítes de Escritório), item Planilhas eletrônicas.",
+        "fonte_url": "https://selecon-mt.selecao.net.br/informacoes/102/"
+      }
+    ],
+    "radar_atualidades": {
+      "gancho_noticia": "A modernização digital e a implantação de inteligência artificial nos processos administrativos das câmaras municipais brasileiras.",
+      "conexao_edital": "Uso de ferramentas computacionais e eficiência na gestão documental e legislativa.",
+      "fonte_url": "https://selecon-mt.selecao.net.br/informacoes/102/"
+    },
+    "proposta_discursiva": {
+      "modo": "micro_escrita",
+      "enunciado": "Sintetize os deveres e vedacoes fundamentais do servidor publico no atendimento ao cidadao."
+    }
+  }
+}
